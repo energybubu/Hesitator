@@ -1,0 +1,5384 @@
+[
+  {
+    "user_id": "AFW2PDT3AMT4X3PYQG7FJZH5FXFA",
+    "user_idx": 0,
+    "review_cnt": 23,
+    "Preference": "I generally prefer games that immerse me in richly detailed, atmospheric settings with strong narratives, varied puzzles, good music and voice acting, and deep exploration of culture and mystery. I dislike repetitive or overly time‑consuming puzzles, poor inventory or interface design, weak dialogue or voice work, and games that feel rushed or lack replay value.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Unknown",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      17.15,
+      39.5
+    ],
+    "Current Needs": {
+      "product_name": "Detective Game",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Number of Cases": {
+          "description": "6 full-length investigative cases",
+          "weight": 0.5
+        },
+        "Number of Mini-games": {
+          "description": "4 distinct mini-games (boxing, archery, chemical analysis, lockpicking)",
+          "weight": 0.3
+        },
+        "Number of Environments": {
+          "description": "4 unique settings (London alleys, Roman ruins, Chinese temples, stately manor)",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Looking for immersive, story-rich detective adventures with varied challenges and multiple endings to keep gameplay engaging and replayable."
+    },
+    "Purchase History": [
+      "B001ELJE9W",
+      "B001EYUP1A",
+      "B00004SPRK",
+      "B000088NQP",
+      "B000066ST3",
+      "B003DNSR4C",
+      "B003DKJAXW",
+      "B0000A3442",
+      "B001EYUONY",
+      "B0009X6QJM",
+      "B003DNSR56",
+      "B000088NQB",
+      "B000KMCF0G",
+      "B003DNSR4M",
+      "B003DKJAZA",
+      "B0017AJMX8",
+      "B001ESNNI8",
+      "B001AH7VZE",
+      "B003DNSR3S",
+      "B007XJ448A",
+      "B00C9UND8U",
+      "B00O2GW3EO"
+    ],
+    "Last Bought Item": "B00LINQ1HY"
+  },
+  {
+    "user_id": "AHATA6X6MYTC3VNBFJ3WIYVK257A",
+    "user_idx": 1,
+    "review_cnt": 8,
+    "Preference": "I generally prefer products that are lightweight, comfortable, and offer high-quality audio or tactile feedback, especially when they include adjustable sound settings or customizable lighting. I value wireless convenience, ergonomic design, and features that allow personalization such as remappable buttons or interchangeable components. I also appreciate clear, reliable connectivity and good build quality. Conversely, I dislike items that have compatibility problems, poor fit or fit issues, lack of noise isolation, or that feel overpriced for the features they provide. Overall, I look for well‑balanced, user‑friendly gear that delivers performance without compromising comfort or value.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      11.75,
+      36.99
+    ],
+    "Current Needs": {
+      "product_name": "Power Supply Adapter",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Input Voltage Range": {
+          "description": "Suitable for global use, 110-240V AC",
+          "weight": 0.25
+        },
+        "Output Voltage": {
+          "description": "Matches console requirement, 12V DC",
+          "weight": 0.35
+        },
+        "Output Current": {
+          "description": "Sufficient for console operation, 3.7A",
+          "weight": 0.4
+        }
+      },
+      "vague_descriptions": "Looking for a reliable power adapter that matches the console’s power requirements and ensures smooth gameplay."
+    },
+    "Purchase History": [
+      "B00H862HXC",
+      "B0BH98D8GL",
+      "B074RNL1RX",
+      "B089QYP649",
+      "B07H2BHLGX",
+      "B07DHNX192",
+      "B07DHNX18W"
+    ],
+    "Last Bought Item": "B07G7CG9LM"
+  },
+  {
+    "user_id": "AHV6QCNBJNSGLATP56JAWJ3C4G2A",
+    "user_idx": 2,
+    "review_cnt": 21,
+    "Preference": "I generally prefer high‑performance mechanical keyboards that combine tactile or linear switches with comfortable wrist rests, customizable RGB lighting, and solid build quality. I value devices that are quiet enough for programming yet still give satisfying feedback. For headsets and controllers, I look for good sound quality, a comfortable fit, long battery life, and easy customization options. I tend to dislike overly loud click sounds, lack of comfort for extended use, insufficient battery life, poor sound quality, and limited customization or durability features.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      25.2,
+      95.0
+    ],
+    "Current Needs": {
+      "product_name": "Gaming Keyboard",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Form Factor": {
+          "description": "Compact 60% layout for portability.",
+          "weight": 0.3
+        },
+        "Switch Actuation Distance": {
+          "description": "1.0 mm actuation distance for rapid response.",
+          "weight": 0.25
+        },
+        "Keycap Material": {
+          "description": "Oil-resistant PBT keycaps for durability.",
+          "weight": 0.2
+        },
+        "Backlight Colors": {
+          "description": "16.8 million RGB colors for customization.",
+          "weight": 0.15
+        },
+        "Construction Material": {
+          "description": "Aluminum frame for structural integrity.",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a portable, high-performance gaming keyboard with fast response and customizable lighting for on-the-go play."
+    },
+    "Purchase History": [
+      "B019WRM1IA",
+      "B07YQN6HRQ",
+      "B07D3N7JTY",
+      "B08DHTZNNF",
+      "B07M9XQ9LW",
+      "B0882TR2WY",
+      "B0C3MZ128V",
+      "B0BL3CW73P",
+      "B07NZX84HB",
+      "B07SBX48TY",
+      "B0B3XNR8YM",
+      "B07XTXXQ5K",
+      "B08XQLWT9V",
+      "B0CGY5ZT55",
+      "B09LY2F7J4",
+      "B07SW1PC5K",
+      "B08GS7MG3W",
+      "B08CW2M37L",
+      "B0C3JWTK1L",
+      "B09JYH4F31"
+    ],
+    "Last Bought Item": "B0BZ8GZW38"
+  },
+  {
+    "user_id": "AFDMZ4TRX3HXQQUGWAHJQTIF65BQ",
+    "user_idx": 3,
+    "review_cnt": 5,
+    "Preference": "I generally prefer interactive, motion‑based gaming experiences that are intuitive and compatible with existing systems. I value accessories that enhance gameplay with features like gyroscope or analog stick control, and I enjoy games that offer a wide variety of engaging content—such as dance tracks, online multiplayer, and customizable modes. I also appreciate simulation elements that allow creative control, like pet personalities and mischievous interactions, which add depth and fun to the overall experience.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      26.85,
+      49.99
+    ],
+    "Current Needs": {
+      "product_name": "Dance Game",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Number of Songs": {
+          "description": "Over 400 songs",
+          "weight": 0.35
+        },
+        "Platform": {
+          "description": "Nintendo Switch",
+          "weight": 0.25
+        },
+        "Number of Players": {
+          "description": "Up to 6 players",
+          "weight": 0.2
+        },
+        "Trial Included": {
+          "description": "1 month trial of Just Dance Unlimited",
+          "weight": 0.15
+        },
+        "ESRB Rating": {
+          "description": "E (Everyone)",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a multiplayer dance game on Nintendo Switch with a large song library and a free trial to keep the fun going."
+    },
+    "Purchase History": [
+      "B0039QJKZ8",
+      "B002XVUT3M",
+      "B00DB2BI00",
+      "B0055VHUAM"
+    ],
+    "Last Bought Item": "B07DDDB4BK"
+  },
+  {
+    "user_id": "AHCKACFQHPP4VYO6KQSDONCSSYXQ",
+    "user_idx": 4,
+    "review_cnt": 11,
+    "Preference": "I generally prefer engaging, fun, and interactive games that are easy to pick up, often featuring puzzle mechanics, popular franchises like Pokémon, and the convenience of handheld platforms such as the Nintendo DS, and I appreciate games that offer multiplayer or unique gameplay twists.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      20.71,
+      59.99
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 6,
+      "precise_attributes": {
+        "Platform": {
+          "description": "Game Boy",
+          "weight": 0.25
+        },
+        "Number of Tables": {
+          "description": "2",
+          "weight": 0.2
+        },
+        "Number of Pokemon": {
+          "description": "150",
+          "weight": 0.2
+        },
+        "Rumble Feature": {
+          "description": "Built-in rumble pack",
+          "weight": 0.15
+        },
+        "Release Year": {
+          "description": "1999",
+          "weight": 0.1
+        },
+        "Graphics Style": {
+          "description": "Color",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a handheld game with engaging pinball mechanics, multiple tables, and collectible features, possibly with tactile feedback."
+    },
+    "Purchase History": [
+      "B000HVVO98",
+      "B004EW2PC6",
+      "B000046S41",
+      "B000DZJFZI",
+      "B001EYUPI8",
+      "B00009WAUN",
+      "B000Q6ZLH0",
+      "B000SH3XGS",
+      "B000O5I0F8",
+      "B0006B0O9U"
+    ],
+    "Last Bought Item": "B000031KJL"
+  },
+  {
+    "user_id": "AHBZRDFYB2FWUAO63DCSF2VSTJ2Q",
+    "user_idx": 5,
+    "review_cnt": 7,
+    "Preference": "I generally prefer ergonomic, comfortable controllers with advanced features such as motion sensors, multi‑touch pads, responsive buttons, and light bars, and I value immersive gaming experiences, community interaction, exclusive titles, fast‑paced action, and good value for money.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      15.38,
+      41.81
+    ],
+    "Current Needs": {
+      "product_name": "Wireless Gaming Controller",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Standby Current": {
+          "description": "50-70 µA",
+          "weight": 0.25
+        },
+        "Working Current": {
+          "description": "10-20 mA",
+          "weight": 0.25
+        },
+        "Wireless Range": {
+          "description": "30 feet (9 meters)",
+          "weight": 0.2
+        },
+        "Button Count": {
+          "description": "12 function keys",
+          "weight": 0.15
+        },
+        "Wireless Frequency": {
+          "description": "2.4 GHz",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for a versatile, low-power, long-range wireless controller with ample buttons for immersive gaming across multiple platforms."
+    },
+    "Purchase History": [
+      "B01LD7MR2C",
+      "B01LRLJV28",
+      "B077GG9D5D",
+      "B0764BLMJL",
+      "B01N6QKT7H",
+      "B07W1K72DN"
+    ],
+    "Last Bought Item": "B07X2G2R97"
+  },
+  {
+    "user_id": "AHPFHP43AXWRYZZ4HPNCW7I7J3ZQ",
+    "user_idx": 6,
+    "review_cnt": 7,
+    "Preference": "I generally prefer products that deliver high-quality visuals or tactile feedback, solid build quality, and easy, intuitive setup. I value adjustable features, good value for money, and engaging, varied gameplay or functionality—especially when there are multiplayer or social options. Ergonomic comfort, such as wrist rests or balanced weight, is important, and I appreciate when RGB lighting is subtle rather than overwhelming. I tend to dislike items that are overly expensive, require complex or cumbersome setup, lack multiplayer or social features, are too light or lack engaging content, or present difficulty levels that feel unfairly hard. Overall, I look for well-made, user-friendly products that offer variety, value, and a satisfying experience. ",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      25.2,
+      95.0
+    ],
+    "Current Needs": {
+      "product_name": "Gaming Mouse",
+      "attribute_count": 6,
+      "precise_attributes": {
+        "Weight": {
+          "description": "Base weight 95g with optional 10g add‑on for a total of 105g",
+          "weight": 0.25
+        },
+        "DPI": {
+          "description": "Adjustable sensitivity from 100 to 16,000 DPI",
+          "weight": 0.25
+        },
+        "Battery Life": {
+          "description": "Up to 35 hours of continuous play with Lightsync RGB enabled",
+          "weight": 0.2
+        },
+        "Wireless Latency": {
+          "description": "1 ms report rate for ultra‑fast response",
+          "weight": 0.15
+        },
+        "RGB Lighting": {
+          "description": "Lightsync RGB illumination with customizable colors",
+          "weight": 0.05
+        },
+        "Sensor Type": {
+          "description": "Hero 16K sensor with 1:1 tracking and 400+ IPS",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a lightweight, high‑performance wireless gaming mouse with excellent battery life and low latency for competitive play."
+    },
+    "Purchase History": [
+      "B001E56K5Y",
+      "B001CPFPJ8",
+      "B001GXI2N2",
+      "B0009J1IK8",
+      "B07FFCN3DJ",
+      "B07GRSVQ48"
+    ],
+    "Last Bought Item": "B0BXQH38S6"
+  },
+  {
+    "user_id": "AEWRZLS7FBAX3BXANLXDKVV33CCA",
+    "user_idx": 7,
+    "review_cnt": 8,
+    "Preference": "I generally prefer games that combine high‑quality graphics with deep, challenging single‑player campaigns and engaging action‑adventure gameplay. I value solid, responsive controls, durable hardware, and comfortable ergonomics, and I enjoy a robust online multiplayer component, though I still favor a strong single‑player experience. I dislike poor controls, shallow or movie‑like gameplay, subpar graphics, lack of online features, flimsy or uncomfortable accessories, and titles that feel like a rehash of previous releases without meaningful innovation.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 5
+    },
+    "Expected Price Range": [
+      19.97,
+      39.99
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Platform": {
+          "description": "PlayStation 4",
+          "weight": 0.4
+        },
+        "Genre": {
+          "description": "Action-Adventure",
+          "weight": 0.3
+        },
+        "ESRB Rating": {
+          "description": "Mature",
+          "weight": 0.2
+        },
+        "Content Description": {
+          "description": "Violence, Blood",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a challenging, high-quality action-adventure game with immersive single-player experience on PlayStation 4."
+    },
+    "Purchase History": [
+      "B007CM0K86",
+      "B00CEGCN76",
+      "B003NSLGW2",
+      "B00BGA9X9W",
+      "B00KSRV19E",
+      "B00SVVUOGU",
+      "B00W9DHUBS"
+    ],
+    "Last Bought Item": "B014R4KYMS"
+  },
+  {
+    "user_id": "AEICZD35OTDYVWA2KPYWN4PDZ2SA",
+    "user_idx": 8,
+    "review_cnt": 5,
+    "Preference": "I generally prefer products that are easy to use, especially for children, with simple gameplay or intuitive controls, and that support casual multiplayer. I value convenience features such as magnetic storage, detachable cases, and clear indicators, as well as good sound quality and durability. I am less fond of products that lack privacy or noise isolation, and I dislike short battery life or poor power retention.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Dependent",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      19.99,
+      39.99
+    ],
+    "Current Needs": {
+      "product_name": "Controller Charger",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Battery Capacity": {
+          "description": "Battery capacity of supplied rechargeable batteries: 1200mAh",
+          "weight": 0.35
+        },
+        "Number of Batteries Included": {
+          "description": "Number of rechargeable batteries supplied: 2",
+          "weight": 0.3
+        },
+        "Number of Charging Slots": {
+          "description": "Number of controller charging slots: 2",
+          "weight": 0.2
+        },
+        "LED Indicator Colors": {
+          "description": "LED indicator colors: Green (fully charged), Red (charging)",
+          "weight": 0.1
+        },
+        "Charging Method": {
+          "description": "Charging method: Wireless",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a convenient, dual controller charging solution that supports Xbox devices and offers clear charging status indicators."
+    },
+    "Purchase History": [
+      "B003ZHMMEM",
+      "B0051D8P26",
+      "B01NBYC7PZ",
+      "B087NN2K41"
+    ],
+    "Last Bought Item": "B08RL46K3N"
+  },
+  {
+    "user_id": "AG4COLOHCLHWUUYWCZ77TPJLE3EQ",
+    "user_idx": 9,
+    "review_cnt": 7,
+    "Preference": "I generally prefer products that are reliable, work as advertised, and offer good value for money without hidden costs or subscription fees. I also appreciate items that are enjoyable for family members, especially my son or husband, and I tend to favor straightforward, affordable options over premium or subscription-based models.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      19.97,
+      39.99
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 6,
+      "precise_attributes": {
+        "Platform": {
+          "description": "PlayStation 4",
+          "weight": 0.25
+        },
+        "Genre": {
+          "description": "Action-Adventure",
+          "weight": 0.2
+        },
+        "Game Length": {
+          "description": "50+ hours",
+          "weight": 0.2
+        },
+        "Storage Size": {
+          "description": "70 GB",
+          "weight": 0.15
+        },
+        "Language Support": {
+          "description": "English, Spanish, French",
+          "weight": 0.1
+        },
+        "Game Rating": {
+          "description": "Mature 17+",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a new immersive open-world adventure game that fits their PlayStation 4 console and offers extensive gameplay hours."
+    },
+    "Purchase History": [
+      "B0050SXI6K",
+      "B00W9DHUBS",
+      "B00W9DHUBS",
+      "B00Z9TM72Q",
+      "B077GG9D5D",
+      "B00VBZ3SGG"
+    ],
+    "Last Bought Item": "B0776YMQN1"
+  },
+  {
+    "user_id": "AGLQQCIS5V6EGUCS5SSNHWZHQM6Q",
+    "user_idx": 10,
+    "review_cnt": 10,
+    "Preference": "I generally prefer family‑friendly, easy‑to‑learn games that encourage social play and feature engaging graphics and good value. I value high‑quality, ergonomic controllers with reliable battery life and durability. I dislike excessive violence, lack of challenge or depth, limited customization or features, and hardware reliability issues.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      16.49,
+      40.69
+    ],
+    "Current Needs": {
+      "product_name": "Gamepad",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Supported Platforms": {
+          "description": "PC Windows XP/7/8/10, Android, PS3",
+          "weight": 0.35
+        },
+        "Dimensions": {
+          "description": "160x102x65mm",
+          "weight": 0.25
+        },
+        "Weight": {
+          "description": "272g",
+          "weight": 0.2
+        },
+        "Cable Length": {
+          "description": "1.8m",
+          "weight": 0.15
+        },
+        "Supported Interface": {
+          "description": "USB 2.0/3.0",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a more reliable, ergonomic controller that works across PC, Android, and consoles, with better joystick precision and longer cable for versatile gaming."
+    },
+    "Purchase History": [
+      "B001ELJDYS",
+      "B005UUOAOM",
+      "B00CD3V9CU",
+      "B01I3E7XAO",
+      "B09JT1ZKC3",
+      "B073WNQTYS",
+      "B078LJ6RPK",
+      "B087NMZMQ7",
+      "B09WWDTXPB"
+    ],
+    "Last Bought Item": "B07Z6NKZ1Q"
+  },
+  {
+    "user_id": "AGBOGNMAG3UCA6B4Z6VT62DVNOIA",
+    "user_idx": 11,
+    "review_cnt": 5,
+    "Preference": "I generally prefer games that are entertaining and colorful, with engaging puzzles or hidden object mechanics. I enjoy a variety of gameplay styles, from board games like Rummy to match‑3 and puzzle games such as Bejeweled, Peggle, and Zuma. I value clear, dynamic artwork, easy‑to‑read interfaces, and games that can be played casually to pass the time. I have not expressed any particular dislikes.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      6.99,
+      25.04
+    ],
+    "Current Needs": {
+      "product_name": "Puzzle Game",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Number of Games Included": {
+          "description": "3 games",
+          "weight": 0.25
+        },
+        "Game Modes Included": {
+          "description": "Classic, Quest, Zen, Lightning",
+          "weight": 0.25
+        },
+        "Platform Compatibility": {
+          "description": "PC, Mac",
+          "weight": 0.2
+        },
+        "Graphics Quality": {
+          "description": "High-definition",
+          "weight": 0.15
+        },
+        "Bundle Type": {
+          "description": "Digital Download",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for engaging puzzle titles with varied modes and high-quality visuals, suitable for PC and Mac, that offer a rich collection of games in a digital bundle."
+    },
+    "Purchase History": [
+      "B0028556EU",
+      "B0016Q00FC",
+      "B0038IZIBC",
+      "B00AWD16BC"
+    ],
+    "Last Bought Item": "B00495SS06"
+  },
+  {
+    "user_id": "AFQQQ5LGNSQUEBGDCYBAZZE5T3DA",
+    "user_idx": 12,
+    "review_cnt": 9,
+    "Preference": "I generally prefer products that deliver high‑quality, immersive experiences with low latency, comfortable ergonomics, and customizable features—especially when they include upgrade options or free add‑ons. I value clear audio, responsive controls, solid build quality, and easy setup, and I’m willing to accept a learning curve if the performance is top‑notch. I’m less inclined toward items that are difficult to configure or carry a high price that doesn’t justify the extra features.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      16.87,
+      67.99
+    ],
+    "Current Needs": {
+      "product_name": "Headset",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Battery Life": {
+          "description": "Up to 15 hours on a single charge",
+          "weight": 0.4
+        },
+        "Driver Size": {
+          "description": "Custom tuned 50mm drivers",
+          "weight": 0.35
+        },
+        "EQ Modes": {
+          "description": "Three EQ modes: Signature, Bass Boost, Neutral",
+          "weight": 0.25
+        }
+      },
+      "vague_descriptions": "Looking for a comfortable, high-quality gaming headset with long battery life and clear audio for immersive play."
+    },
+    "Purchase History": [
+      "B07SW1PC5K",
+      "B07SW1PC5K",
+      "B087XRWHHL",
+      "B08LPX54P8",
+      "B095482QG6",
+      "B086PBD1BV",
+      "B0BZVZVS72",
+      "B093XKT25J"
+    ],
+    "Last Bought Item": "B08MMSW147"
+  },
+  {
+    "user_id": "AFLX66DKF6R3H6OEOC3TIVAYXZIQ",
+    "user_idx": 13,
+    "review_cnt": 6,
+    "Preference": "I generally prefer products that offer deep customization, original and non‑linear content, balanced challenge, high‑quality graphics and performance, and intuitive, well‑designed interfaces. I dislike overly complex or confusing interfaces, poor graphics or polish, anticlimactic endings, and hardware that doesn’t fit ergonomically.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      12.99,
+      49.95
+    ],
+    "Current Needs": {
+      "product_name": "Gaming Mouse",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Weight": {
+          "description": "105g",
+          "weight": 0.25
+        },
+        "DPI": {
+          "description": "18,000 DPI",
+          "weight": 0.25
+        },
+        "Switch Durability": {
+          "description": "50 million clicks",
+          "weight": 0.2
+        },
+        "Programmable Buttons": {
+          "description": "7",
+          "weight": 0.15
+        },
+        "RGB Lighting Zones": {
+          "description": "Two-zone RGB",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for a comfortable, high-performance gaming mouse that fits large hands, offers precise control, durable switches, customizable buttons, and vibrant RGB lighting."
+    },
+    "Purchase History": [
+      "B00004TTHT",
+      "B0002H7UKO",
+      "B000FRTTZA",
+      "B001O50TOW",
+      "B01FSK99PS"
+    ],
+    "Last Bought Item": "B07YW3W8TK"
+  },
+  {
+    "user_id": "AE6YLEEPJ47WLVVHEJ4CSBONBVBA",
+    "user_idx": 14,
+    "review_cnt": 7,
+    "Preference": "I generally prefer family‑friendly, fast‑paced games that offer a large number of levels or creative challenges, are easy to pick up, and keep kids engaged for long periods. I value good graphics, smooth gameplay, and accessories that work reliably. I tend to dislike poor graphics, weak or confusing storylines, and compatibility issues with peripherals.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      26.85,
+      49.99
+    ],
+    "Current Needs": {
+      "product_name": "Nintendo Switch Game",
+      "attribute_count": 6,
+      "precise_attributes": {
+        "Platform": {
+          "description": "Nintendo Switch",
+          "weight": 0.25
+        },
+        "Genre": {
+          "description": "Farm Simulation",
+          "weight": 0.25
+        },
+        "Game Edition": {
+          "description": "Premium Edition",
+          "weight": 0.2
+        },
+        "Number of Unique Events": {
+          "description": "200",
+          "weight": 0.15
+        },
+        "Poster Dimensions": {
+          "description": "13.5 x 24 inches",
+          "weight": 0.1
+        },
+        "Plushie Dimensions": {
+          "description": "2.5 x 4 inches",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a new Nintendo Switch farm simulation game with a premium edition and collectible items."
+    },
+    "Purchase History": [
+      "B004O7BALI",
+      "B002I0HEI6",
+      "B07NDZZHPF",
+      "B09918MSTF",
+      "B078941YVV",
+      "B06XXLZFWX"
+    ],
+    "Last Bought Item": "B09YCVKMP6"
+  },
+  {
+    "user_id": "AECGR42H24LUU7DA7HEUMCRLTX7Q",
+    "user_idx": 15,
+    "review_cnt": 19,
+    "Preference": "I generally prefer products that offer depth, realistic simulation, educational value, and long‑term engagement, with high quality and good support, while providing good value for money. I dislike overpriced items, bugs, poor support, DRM, and features that add unnecessary complexity or frustration.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      12.99,
+      49.95
+    ],
+    "Current Needs": {
+      "product_name": "Gaming Mouse",
+      "attribute_count": 8,
+      "precise_attributes": {
+        "DPI range": {
+          "description": "Adjustable sensitivity from 200 to 16,000 DPI for precise aiming",
+          "weight": 0.2
+        },
+        "Button count": {
+          "description": "Eleven programmable buttons for macro and quick access",
+          "weight": 0.2
+        },
+        "Adjustable weight system": {
+          "description": "Up to five removable 3.6g weights for personalized balance",
+          "weight": 0.15
+        },
+        "Sensor type": {
+          "description": "HERO 25K optical sensor for high-accuracy tracking",
+          "weight": 0.1
+        },
+        "Report rate": {
+          "description": "1000Hz (1ms) polling rate for minimal input lag",
+          "weight": 0.1
+        },
+        "Onboard memory capacity": {
+          "description": "Stores up to five custom profiles directly on the mouse",
+          "weight": 0.1
+        },
+        "Microprocessor": {
+          "description": "32-bit ARM processor for efficient firmware operation",
+          "weight": 0.1
+        },
+        "RGB color count": {
+          "description": "Supports 16.8 million colors for lighting customization",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a high-performance gaming mouse with customizable buttons, adjustable weight, and fast response for competitive play."
+    },
+    "Purchase History": [
+      "B004AYCNQG",
+      "B00004T1M7",
+      "B00077VDS4",
+      "B000EHIXJY",
+      "B000HAWCFE",
+      "B000N24EO8",
+      "B0012GUAII",
+      "B001EYUO4I",
+      "B0019HXJ5Q",
+      "B001FRTK4O",
+      "B000U88UVS",
+      "B000GPXS94",
+      "B0012DPHKW",
+      "B001GGS6VW",
+      "B0045EPEAI",
+      "B0055VHUAM",
+      "B009KZUXNK",
+      "B072V478NR"
+    ],
+    "Last Bought Item": "B0BVVTQ5JP"
+  },
+  {
+    "user_id": "AEUAL3EJKUSTNB4YY6STLYGTJALA",
+    "user_idx": 16,
+    "review_cnt": 17,
+    "Preference": "I generally prefer well‑built, comfortable gaming peripherals that deliver high audio fidelity and offer extensive customization options (e.g., programmable buttons, weight tuning, adjustable DPI). I value ergonomic design that supports long sessions and tactile feedback (clicky switches, microswitches). I dislike devices that are overpriced for the quality they provide, have poor sound quality or lack essential features (such as vibration or wireless support), suffer from driver or software problems, or feel uncomfortable or poorly engineered for extended use.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      8.99,
+      39.71
+    ],
+    "Current Needs": {
+      "product_name": "Game Controller",
+      "attribute_count": 8,
+      "precise_attributes": {
+        "D-pad Design": {
+          "description": "low, straight corners",
+          "weight": 0.25
+        },
+        "Analog Stick Shape": {
+          "description": "octagonal gate",
+          "weight": 0.2
+        },
+        "Battery Life": {
+          "description": "10+ hours",
+          "weight": 0.15
+        },
+        "Wireless Range": {
+          "description": "30 feet",
+          "weight": 0.1
+        },
+        "Compatibility": {
+          "description": "GameCube, Switch, PC, Game Boy Player",
+          "weight": 0.1
+        },
+        "Material": {
+          "description": "plastic",
+          "weight": 0.05
+        },
+        "Charging Port": {
+          "description": "USB-C",
+          "weight": 0.05
+        },
+        "Button Layout": {
+          "description": "Dual Z shoulder buttons",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a high‑quality, ergonomic controller with excellent d‑pad and analog stick performance, long battery life, and versatile compatibility across multiple platforms."
+    },
+    "Purchase History": [
+      "B005FKT70O",
+      "B01F7S5NJW",
+      "B00A7Q9ZOY",
+      "B006VR689I",
+      "B00IRHE892",
+      "B085QJSSQZ",
+      "B01M26YUKO",
+      "B0BBBSLZB7",
+      "B07NVYR56H",
+      "B08TG138F1",
+      "B001DKDANA",
+      "B06ZY1JT3V",
+      "B0C3KYVDWT",
+      "B07GC2YSBG",
+      "B07L73KHYH",
+      "B075KJCML4"
+    ],
+    "Last Bought Item": "B0BSKM755C"
+  },
+  {
+    "user_id": "AF4WLLHTQLRPEZ33OJDYG23MFLKQ",
+    "user_idx": 17,
+    "review_cnt": 9,
+    "Preference": "I generally prefer products that are visually appealing, customizable, and functional, with good performance and durability, but I dislike features that hinder usability such as cramped key spacing or short battery life.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      12.99,
+      49.95
+    ],
+    "Current Needs": {
+      "product_name": "Gaming Keyboard",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Switch Type": {
+          "description": "Linear mechanical switches for smooth keystrokes",
+          "weight": 0.25
+        },
+        "Key Count": {
+          "description": "104 full-size keys including function keys",
+          "weight": 0.2
+        },
+        "RGB Lighting": {
+          "description": "Full RGB per-key illumination",
+          "weight": 0.2
+        },
+        "Onboard Memory": {
+          "description": "8GB onboard memory for profiles",
+          "weight": 0.2
+        },
+        "Programmable Keys": {
+          "description": "12 programmable macro keys",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for a high-performance mechanical keyboard with customizable lighting and extensive macro support for immersive gaming sessions."
+    },
+    "Purchase History": [
+      "B09BQ4ZDQZ",
+      "B07HHVF2XG",
+      "B0079PWFJS",
+      "B08N7PX4WX",
+      "B0BHTCQXVL",
+      "B0BWXXWVV6",
+      "B0929CLLPW",
+      "B094YHB1QK"
+    ],
+    "Last Bought Item": "B08RW9X3NF"
+  },
+  {
+    "user_id": "AEBEVCYY3HASVJ2Z5Q2Q36TENT2A",
+    "user_idx": 18,
+    "review_cnt": 5,
+    "Preference": "I generally prefer accessories that deliver precise, lag‑free performance and fit well with my gaming setup, while avoiding unnecessary features or complicated placement. I value functional design and good value, but I am wary of high prices and items that require extra effort to use.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      76.75,
+      314.96
+    ],
+    "Current Needs": {
+      "product_name": "Racing Wheel",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Force Feedback Strength": {
+          "description": "Dual-motor force feedback delivering realistic tire feel",
+          "weight": 0.35
+        },
+        "Rotation Range": {
+          "description": "900-degree lock-to-lock rotation for wide turns",
+          "weight": 0.25
+        },
+        "Pedal Sensitivity": {
+          "description": "Pressure-sensitive nonlinear brake pedal for accurate braking",
+          "weight": 0.2
+        },
+        "Build Material": {
+          "description": "Stainless steel paddle shifters and hand-stitched leather cover",
+          "weight": 0.15
+        },
+        "Weight": {
+          "description": "Wheel weight 4.96 lb (2.25 kg)",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a high-end racing wheel with realistic force feedback, wide rotation, responsive pedals, durable build, and manageable weight for immersive gaming."
+    },
+    "Purchase History": [
+      "B01D159YQQ",
+      "B08N7QBVBJ",
+      "B07WS6ZFTG",
+      "B01CEFEMFW"
+    ],
+    "Last Bought Item": "B0BKS1LJVL"
+  },
+  {
+    "user_id": "AFIILFLTBWOTZ5Y7FAHBU3IQDCMQ",
+    "user_idx": 19,
+    "review_cnt": 8,
+    "Preference": "I generally prefer products that are reliable, functional, and compatible with my existing devices. I value convenience, such as small size and portability, and I appreciate fast, hassle‑free shipping and pre‑order fulfillment. I also like items that are affordable yet durable, and I am not bothered by a slightly lower build quality if the product performs well.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      19.97,
+      39.99
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Platform": {
+          "description": "Compatible with PlayStation 4 console.",
+          "weight": 0.4
+        },
+        "Number of Players": {
+          "description": "Single-player only.",
+          "weight": 0.3
+        },
+        "ESRB Rating": {
+          "description": "E10+ rating for cartoon violence and comic mischief.",
+          "weight": 0.2
+        },
+        "Graphics Quality": {
+          "description": "High Definition (HD) remastered graphics.",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for more immersive, single-player action-adventure games with high-quality graphics on PlayStation 4."
+    },
+    "Purchase History": [
+      "B00VULDPCI",
+      "B07YBWT3PK",
+      "B07KRWJCQW",
+      "B07NKLWMNT",
+      "B002TJZUG4",
+      "B07235W2WM",
+      "B07YBXFF5C"
+    ],
+    "Last Bought Item": "B07BY1MB34"
+  },
+  {
+    "user_id": "AHHL5D5SMLN32VIDZQ6QEXUAZVRQ",
+    "user_idx": 20,
+    "review_cnt": 5,
+    "Preference": "I generally prefer products that deliver high quality, engaging experiences, and family-friendly fun. I value features that enhance comfort and customization—such as textured grips, swappable components, and easy-to-use customization tools—because they improve playability and personal fit. I also appreciate games and accessories that support multiplayer or collaborative play, allowing me to enjoy time with friends or family. Overall, I look for well-made, versatile items that combine enjoyment with practical, user-friendly design.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      12.59,
+      89.46
+    ],
+    "Current Needs": {
+      "product_name": "Game Controller",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Number of paddles": {
+          "description": "4 paddles",
+          "weight": 0.25
+        },
+        "Grip material": {
+          "description": "rubberized diamond",
+          "weight": 0.2
+        },
+        "Compatible platforms": {
+          "description": "Xbox One, Xbox One S, Windows 10",
+          "weight": 0.2
+        },
+        "Number of thumbstick options": {
+          "description": "3 thumbstick variants",
+          "weight": 0.2
+        },
+        "Number of D-pad options": {
+          "description": "2 D‑pad variants",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for a high‑performance, customizable controller with multiple paddles, a comfortable grip, and cross‑platform compatibility for competitive gaming."
+    },
+    "Purchase History": [
+      "B00ECOGM52",
+      "B004NBXRDE",
+      "B0088TN7BO",
+      "B07GHWHFR5"
+    ],
+    "Last Bought Item": "B01M4M9E2C"
+  },
+  {
+    "user_id": "AEBYEWLSJLC7OEDDSRZEQWY5WAZA",
+    "user_idx": 21,
+    "review_cnt": 10,
+    "Preference": "I generally prefer high‑quality, immersive gaming experiences that offer innovative features, extensive customization, and robust multiplayer options, and I value products that consistently deliver excellent performance and value.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      7.16,
+      15.51
+    ],
+    "Current Needs": {
+      "product_name": "Power Adapter",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Input Voltage": {
+          "description": "120V",
+          "weight": 0.5
+        },
+        "Compatibility": {
+          "description": "Nintendo 3DS, 3DS XL, 2DS, DSi, DSi XL, Wii Remote Charging Cradle",
+          "weight": 0.3
+        },
+        "Connector Type": {
+          "description": "Nintendo 3DS AC Adapter connector",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Looking for a reliable power solution for their Nintendo handheld, ensuring compatibility and portability for on-the-go gaming."
+    },
+    "Purchase History": [
+      "B07DPK5NPD",
+      "B00KTORA0K",
+      "B07DPK5NPD",
+      "B00DC7G2W8",
+      "B00YQ74LVM",
+      "B00YM7AKLG",
+      "B00RY3GIDE",
+      "B0086VPUHI",
+      "B00KVP76G0"
+    ],
+    "Last Bought Item": "B00L59D9HG"
+  },
+  {
+    "user_id": "AG6OZNFZE6P52PW2PA5WF2IAHKLA",
+    "user_idx": 22,
+    "review_cnt": 6,
+    "Preference": "I generally prefer immersive, long‑play, strategy and exploration experiences that offer challenge and variety, and I value convenience and effective hardware solutions. I tend to dislike games that feel too easy or lose my interest quickly.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      16.99,
+      24.24
+    ],
+    "Current Needs": {
+      "product_name": "Cooling Fan",
+      "attribute_count": 9,
+      "precise_attributes": {
+        "Operating Voltage": {
+          "description": "DC5V",
+          "weight": 0.1
+        },
+        "Current (Start)": {
+          "description": "<800mA",
+          "weight": 0.1
+        },
+        "Current (Work)": {
+          "description": "<500mA",
+          "weight": 0.1
+        },
+        "Working Power": {
+          "description": "<4W",
+          "weight": 0.1
+        },
+        "Quiescent Current": {
+          "description": "<1mA",
+          "weight": 0.05
+        },
+        "Weight": {
+          "description": "292 g",
+          "weight": 0.1
+        },
+        "Dimensions": {
+          "description": "16 x 19.5 x 3.5 cm",
+          "weight": 0.1
+        },
+        "Cable Length": {
+          "description": "16.5 cm",
+          "weight": 0.05
+        },
+        "Temperature Threshold": {
+          "description": "35°C",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Looking for a quiet, efficient cooling solution that fits easily on a console and operates on USB power, with precise temperature control."
+    },
+    "Purchase History": [
+      "B001ELJE9W",
+      "B000N5Z2L4",
+      "B003TQM4D8",
+      "B000WMEEAI",
+      "B07YBXFDYN"
+    ],
+    "Last Bought Item": "B00WU99A96"
+  },
+  {
+    "user_id": "AGODEE2NRFP5H2KRXIZPZPV5QSJQ",
+    "user_idx": 23,
+    "review_cnt": 6,
+    "Preference": "I generally prefer games that are fun, immersive, and authentic—especially sports titles that offer deep customization, personalization, and community sharing features. I enjoy fast‑paced gameplay, creative content creation, and a strong sense of atmosphere, and I have no particular dislikes expressed in my reviews.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      21.68,
+      52.51
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Platform": {
+          "description": "PlayStation 3",
+          "weight": 0.35
+        },
+        "Genre": {
+          "description": "Kart Racing",
+          "weight": 0.25
+        },
+        "Multiplayer Capacity": {
+          "description": "Up to 8 players online",
+          "weight": 0.2
+        },
+        "Control Support": {
+          "description": "PlayStation Move compatibility",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Looking for a new engaging racing game with online multiplayer and motion controls, likely to enjoy creative track building and community sharing."
+    },
+    "Purchase History": [
+      "B01953YZ0S",
+      "B00XY0IVK4",
+      "B00W435BL4",
+      "B00QO4NAOO",
+      "B00AY1ALVS"
+    ],
+    "Last Bought Item": "B0050SX00Y"
+  },
+  {
+    "user_id": "AHXOCRWNKC552ESFF3L32W4FJTLA",
+    "user_idx": 24,
+    "review_cnt": 6,
+    "Preference": "I generally prefer games that run smoothly without glitches, offer engaging action and multiplayer or cooperative play, and provide a variety of missions or activities. I dislike performance issues, lack of auto‑save, and limited content or missing features such as racing options.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      19.95,
+      49.99
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Number of Regions": {
+          "description": "The game features 3 distinct regions.",
+          "weight": 0.4
+        },
+        "Number of Multiplayer Maps": {
+          "description": "The game includes 9 multiplayer maps.",
+          "weight": 0.35
+        },
+        "Number of Playable Characters": {
+          "description": "The game offers 8 playable characters.",
+          "weight": 0.25
+        }
+      },
+      "vague_descriptions": "Seeking expansive open‑world action titles with robust multiplayer and diverse character rosters."
+    },
+    "Purchase History": [
+      "B00LEB790S",
+      "B00N5FA6X8",
+      "B004QM90KO",
+      "B0086VPUHI",
+      "B001EYUQNM"
+    ],
+    "Last Bought Item": "B005OGPTSS"
+  },
+  {
+    "user_id": "AGV5XLEMIEYQBKNM33RTOUZMJEHQ",
+    "user_idx": 25,
+    "review_cnt": 5,
+    "Preference": "I generally prefer family-friendly, easy-to-pick-up games that offer humor, variety, and multiplayer competition, and I dislike titles that are too difficult, lack long-term engagement, have poor graphics or low-quality hardware, or deviate too far from familiar gameplay expectations.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      17.79,
+      48.3
+    ],
+    "Current Needs": {
+      "product_name": "Bow and Arrow Set",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Material": {
+          "description": "Carbon fiber",
+          "weight": 0.5
+        },
+        "Draw Weight": {
+          "description": "30 lbs",
+          "weight": 0.3
+        },
+        "Arrow Material": {
+          "description": "Aluminum alloy",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Looking for a durable, high-quality bow and arrow set for Wii archery games, with reliable materials and suitable draw weight."
+    },
+    "Purchase History": [
+      "B001ECIU96",
+      "B001G605ZM",
+      "B001EYUQXM",
+      "B001TOQ8WU"
+    ],
+    "Last Bought Item": "B004AM65BM"
+  },
+  {
+    "user_id": "AEMBYDTSUE7CXNWBEC7WYNYRVZHA",
+    "user_idx": 26,
+    "review_cnt": 5,
+    "Preference": "I generally prefer engaging, family‑friendly games that combine music or dance with easy, intuitive controls. I value experiences that are easy to pick up, offer social interaction, and evoke a sense of nostalgia. I enjoy fitness or party games that motivate and entertain both adults and children, and I appreciate high‑quality, intuitive interfaces that make the gameplay feel natural and fun.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      14.9,
+      45.0
+    ],
+    "Current Needs": {
+      "product_name": "Dance Game",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Song Count": {
+          "description": "over 40 tracks",
+          "weight": 0.35
+        },
+        "Player Count": {
+          "description": "up to 4 concurrent players",
+          "weight": 0.25
+        },
+        "Battle Rounds": {
+          "description": "6 rounds per battle mode",
+          "weight": 0.15
+        },
+        "Calorie Counter": {
+          "description": "real calorie counter in workout mode",
+          "weight": 0.15
+        },
+        "Number of Modes": {
+          "description": "5 distinct gameplay modes",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Seeking a high-energy dance game that supports multiple players, offers a large song library, competitive battle rounds, and real-time workout tracking for a fun fitness experience."
+    },
+    "Purchase History": [
+      "B07NKT6VSD",
+      "B00NMV2F9I",
+      "B0050SWP96",
+      "B009GE437W"
+    ],
+    "Last Bought Item": "B0088TN7NW"
+  },
+  {
+    "user_id": "AF5PSFCS64I5CGSNI5Z5CJJB4QEA",
+    "user_idx": 27,
+    "review_cnt": 6,
+    "Preference": "I generally prefer products that arrive quickly, are brand new or sealed, and offer good value or deals. I value enjoyable features such as bonus content, engaging music, and overall fun experience. I dislike delays in shipping and poor customer communication.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      10.99,
+      16.0
+    ],
+    "Current Needs": {
+      "product_name": "Bluetooth Audio Adapter",
+      "attribute_count": 6,
+      "precise_attributes": {
+        "Transmission Distance": {
+          "description": "10 meters (33 feet)",
+          "weight": 0.25
+        },
+        "Dimensions": {
+          "description": "4 x 1.4 x 0.5 cm",
+          "weight": 0.2
+        },
+        "Weight": {
+          "description": "5 grams",
+          "weight": 0.15
+        },
+        "Bluetooth Version": {
+          "description": "5.0",
+          "weight": 0.15
+        },
+        "Input Port": {
+          "description": "USB Type C / USB A",
+          "weight": 0.15
+        },
+        "Material": {
+          "description": "ABS",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a compact, low-latency Bluetooth audio adapter to connect gaming consoles and PCs to wireless headphones."
+    },
+    "Purchase History": [
+      "B000035XLZ",
+      "B0029LJIFG",
+      "B003OAE79S",
+      "B07YBXFF99",
+      "B00Z9TM72Q"
+    ],
+    "Last Bought Item": "B08Y7LRFGX"
+  },
+  {
+    "user_id": "AFWRGOGF4AI2IHRX7KZ2IYL63RXA",
+    "user_idx": 28,
+    "review_cnt": 28,
+    "Preference": "I generally prefer high‑quality, immersive products that deliver strong content, good performance, durability, and value. I enjoy games with engaging stories and ample content, and hardware that works reliably, is easy to set up, and offers excellent audio. I dislike items that suffer from poor quality, compatibility problems, online‑only restrictions, low mic quality, or performance issues.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      14.74,
+      99.0
+    ],
+    "Current Needs": {
+      "product_name": "Gaming Headset",
+      "attribute_count": 2,
+      "precise_attributes": {
+        "Battery Life": {
+          "description": "Up to 12 hours of continuous wireless play",
+          "weight": 0.7
+        },
+        "Setup Time": {
+          "description": "Approximately 30 seconds to pair and configure",
+          "weight": 0.3
+        }
+      },
+      "vague_descriptions": "Seeking a comfortable, long‑lasting wireless headset that sets up quickly and delivers immersive 3D audio for gaming."
+    },
+    "Purchase History": [
+      "B00J5C3Z10",
+      "B0086VPUHI",
+      "B007KLQFYC",
+      "B0050FDDPE",
+      "B07YBXJ5FK",
+      "B07X56RNBY",
+      "B008CZN458",
+      "B07YBXFF5C",
+      "B07YBWT3PK",
+      "B07NPZZSRC",
+      "B00Z9TM72Q",
+      "B0141UD5T2",
+      "B073RTKFY4",
+      "B00Z9TIM3Y",
+      "B0C3KYVDWT",
+      "B081SL51F6",
+      "B076GZGY6Q",
+      "B07L6MJ6LD",
+      "B000N5Z2L4",
+      "B00DBDPOZ4",
+      "B07T85XHX6",
+      "B07F1HTGV1",
+      "B07H9L8JRV",
+      "B07V2BBMK4",
+      "B08588JHQH",
+      "B08GSL374K",
+      "B0BZFWMYSQ"
+    ],
+    "Last Bought Item": "B09GM4283G"
+  },
+  {
+    "user_id": "AHU2GG5RF6YAEWUFNLH3QH5RHDNQ",
+    "user_idx": 29,
+    "review_cnt": 27,
+    "Preference": "I generally prefer family‑friendly, multiplayer and creative games that are easy to pick up and keep kids engaged. I value colorful, interactive experiences with a strong social or cooperative element, and I enjoy accessories that protect and enhance gameplay. I tend to dislike items that lack softness or comfort, have limited or poor online features, or feel under‑upgraded for the current generation.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      26.85,
+      49.99
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Platform": {
+          "description": "Nintendo Switch",
+          "weight": 0.15
+        },
+        "Number of Minigames": {
+          "description": "100",
+          "weight": 0.4
+        },
+        "Number of Boards": {
+          "description": "5",
+          "weight": 0.25
+        },
+        "Number of Game Modes": {
+          "description": "7",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Looking for a fun, multiplayer party game with many minigames and board options for Nintendo Switch."
+    },
+    "Purchase History": [
+      "B0053BCP40",
+      "B006QRMR4S",
+      "B00MUMVV3G",
+      "B00KWIYPZG",
+      "B00KO4ULZ6",
+      "B00KGW52DM",
+      "B07BW77M9V",
+      "B00KWFCUNS",
+      "B00L3LQ1FI",
+      "B00BWBTJ4Y",
+      "B002BRZ7JE",
+      "B016PWS77E",
+      "B00SNS7TZA",
+      "B00Z9TKWQO",
+      "B00Z9LUGPE",
+      "B07NQDVZP7",
+      "B01BOFD6VO",
+      "B00BLGCG2W",
+      "B017W175Y8",
+      "B06ZYHGC9R",
+      "B01CKGI4XQ",
+      "B01CKGI0XA",
+      "B07M6RVMPJ",
+      "B08D3XL1KF",
+      "B07D62Y1KQ",
+      "B08HT4HF2J"
+    ],
+    "Last Bought Item": "B098815CMR"
+  },
+  {
+    "user_id": "AE747CPTU3RCQNGPY4OYSSKJHKQQ",
+    "user_idx": 30,
+    "review_cnt": 8,
+    "Preference": "I generally prefer games that are stable, offer deep strategic or adventure gameplay with meaningful choices, customization, and good graphics, but I dislike games with buggy or unbalanced AI, overly complex interfaces, or that lack long‑term engagement or depth. I also value reliable hardware accessories that work flawlessly.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      9.62,
+      59.74
+    ],
+    "Current Needs": {
+      "product_name": "Gamepad",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Battery Life": {
+          "description": "Up to 8 hours of continuous play",
+          "weight": 0.5
+        },
+        "Wireless Range": {
+          "description": "Up to 10 meters of wireless range",
+          "weight": 0.3
+        },
+        "Touchpad Size": {
+          "description": "2.5 inches in diameter",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Looking for a versatile, long‑lasting controller with responsive touch controls and reliable wireless connectivity."
+    },
+    "Purchase History": [
+      "B003LSUB4S",
+      "B001O50TOW",
+      "B004SJ5AKO",
+      "B008EYIQT6",
+      "B0048XAVC2",
+      "B0032GX47A",
+      "B08MBG5254"
+    ],
+    "Last Bought Item": "B077GG9D5D"
+  },
+  {
+    "user_id": "AHTBBASAHXHHOXKLSSZG2IPUDDFA",
+    "user_idx": 31,
+    "review_cnt": 7,
+    "Preference": "I generally prefer intuitive, responsive motion-based controls, comfortable ergonomics, high build quality, and accessories that enhance playability such as adjustable stands and stable wired internet, and I value games that offer smooth gameplay and engaging experiences.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      11.98,
+      24.98
+    ],
+    "Current Needs": {
+      "product_name": "Strategy Game",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Number of Characters": {
+          "description": "8",
+          "weight": 0.4
+        },
+        "Number of Worlds": {
+          "description": "4",
+          "weight": 0.3
+        },
+        "Platform": {
+          "description": "Nintendo Switch",
+          "weight": 0.2
+        },
+        "Game Format": {
+          "description": "Digital Code",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for engaging, challenging strategy games with multiple characters and worlds, playable solo or with friends on a portable console."
+    },
+    "Purchase History": [
+      "B000IMWK2G",
+      "B009GE437W",
+      "B002BSC54I",
+      "B08L6L6KQL",
+      "B01N6S068R",
+      "B087NN2K41"
+    ],
+    "Last Bought Item": "B07D3JSZ8F"
+  },
+  {
+    "user_id": "AHBCXD3IW2OEP3JZXKKEWCAQWYRQ",
+    "user_idx": 32,
+    "review_cnt": 7,
+    "Preference": "I generally prefer games that are fun, easy to play, and offer a lot of variety—whether that’s multiple characters, co‑op options, or a large number of levels and unlockable content. I value intuitive controls, good value, and family‑friendly humor, and I enjoy immersive action or realistic gameplay. I tend to dislike repetitive gameplay or a lack of character variety, especially when expected characters are missing.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      21.55,
+      43.38
+    ],
+    "Current Needs": {
+      "product_name": "Game Controller",
+      "attribute_count": 1,
+      "precise_attributes": {
+        "Color": {
+          "description": "White",
+          "weight": 1.0
+        }
+      },
+      "vague_descriptions": "Looking for a compatible Wii controller to enhance gameplay experience."
+    },
+    "Purchase History": [
+      "B001EHD8YI",
+      "B0015AARJI",
+      "B002JTX87C",
+      "B001EYUY4S",
+      "B07H9L8JRV",
+      "B087NN2K41"
+    ],
+    "Last Bought Item": "B009ACAK8G"
+  },
+  {
+    "user_id": "AEPITS5FDCSEKZLEH7VXFBJJIUEA",
+    "user_idx": 33,
+    "review_cnt": 5,
+    "Preference": "I generally prefer games that are polished with high‑quality graphics, engaging storylines, and a variety of content that is accessible to beginners. I dislike games with poor graphics, lack of new features, buggy performance, or steep progression that feels unfair.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 4
+    },
+    "Expected Price Range": [
+      21.68,
+      52.51
+    ],
+    "Current Needs": {
+      "product_name": "Flight Simulator",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Resolution Support": {
+          "description": "720p/1080i/1080p",
+          "weight": 0.25
+        },
+        "Number of Missions": {
+          "description": "20+ single-player missions",
+          "weight": 0.2
+        },
+        "Number of Aircraft": {
+          "description": "30+ accurately represented aircraft",
+          "weight": 0.2
+        },
+        "Multiplayer Capacity": {
+          "description": "up to 8 concurrent players",
+          "weight": 0.2
+        },
+        "Game Modes": {
+          "description": "Single-player, Co-op, Multiplayer",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Seeking a historically accurate flight combat game featuring many missions, diverse aircraft, robust multiplayer, and high-resolution graphics for an immersive experience."
+    },
+    "Purchase History": [
+      "B005A0MBR0",
+      "B0055CPCJ2",
+      "B005GISOVS",
+      "B006VR6AOQ"
+    ],
+    "Last Bought Item": "B007ZLLV4G"
+  },
+  {
+    "user_id": "AHPOHKN4PU4W3V5PGFL7AGTAD2AA",
+    "user_idx": 34,
+    "review_cnt": 5,
+    "Preference": "I generally prefer games that feature high‑quality, detailed graphics and engaging storylines, with a balanced difficulty that keeps me challenged but not frustrated. I value intuitive controls—whether stylus or motion—and enjoy cooperative play options that allow multiple players to share a single screen. I also appreciate games that increase in challenge as I progress. I tend to dislike titles that feel repetitive or lack new content on replay, or that offer trivial reward systems that make progression feel too easy.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      19.88,
+      59.99
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 6,
+      "precise_attributes": {
+        "Cooperative Multiplayer Capacity": {
+          "description": "Supports up to 4 players in cooperative mode",
+          "weight": 0.25
+        },
+        "Graphics Quality": {
+          "description": "High definition graphics",
+          "weight": 0.25
+        },
+        "Number of Campaigns": {
+          "description": "3 distinct campaigns",
+          "weight": 0.15
+        },
+        "Number of Missions": {
+          "description": "13 missions across campaigns",
+          "weight": 0.15
+        },
+        "Platform": {
+          "description": "PlayStation 2",
+          "weight": 0.1
+        },
+        "Genre": {
+          "description": "First-person shooter",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for an engaging, multiplayer-friendly shooter with rich campaigns and high-quality visuals for console play."
+    },
+    "Purchase History": [
+      "B001C58T5A",
+      "B001G605ZC",
+      "B000SH3XGS",
+      "B001TOMQVC"
+    ],
+    "Last Bought Item": "B001EYUQVE"
+  },
+  {
+    "user_id": "AFWWROMR2DK2PZKPFEQRAE6CSVZQ",
+    "user_idx": 35,
+    "review_cnt": 6,
+    "Preference": "I generally prefer games that combine vivid anime‑style visuals with engaging, character‑driven stories and deep item synthesis or crafting systems, especially in turn‑based RPGs that offer multiple endings and a clear sense of progression. I enjoy unique or quirky concepts and appreciate challenges that feel rewarding rather than tedious. I dislike repetitive or low‑quality audio, poor graphics, clunky controls or small buttons, and gameplay elements that feel overly tedious or punishing, such as excessive inventory management or losing progress after completion.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      21.68,
+      52.51
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Platform": {
+          "description": "PlayStation 3",
+          "weight": 0.4
+        },
+        "Number of Chapters": {
+          "description": "12",
+          "weight": 0.35
+        },
+        "Graphics Style": {
+          "description": "Cel-shaded 3D",
+          "weight": 0.25
+        }
+      },
+      "vague_descriptions": "Seeking an RPG with engaging story, streamlined inventory, and alchemy gameplay, preferably on a familiar console platform."
+    },
+    "Purchase History": [
+      "B000IONGU4",
+      "B0002IBEGO",
+      "B001ENPDJA",
+      "B005GISP94",
+      "B0BLLGRJQS"
+    ],
+    "Last Bought Item": "B003YVP5DE"
+  },
+  {
+    "user_id": "AGYAEIYXACDC4DFXFBVL544OEP3Q",
+    "user_idx": 36,
+    "review_cnt": 12,
+    "Preference": "I generally prefer games and expansions that offer rich, varied content with engaging storylines and interactive environments—especially those that add new locations, characters, and social activities such as nightlife or exploration. I value content that feels expansive and allows me to immerse myself in a world with many options. I dislike content that is glitchy, poorly installed, or adds little value—such as minimal new items, repetitive jobs, or purely cosmetic changes. I also get frustrated when a game feels like forced work or when the price doesn’t match the depth or quality of the experience.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 4
+    },
+    "Expected Price Range": [
+      6.99,
+      25.04
+    ],
+    "Current Needs": {
+      "product_name": "Video Game Expansion Pack",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Number of New Quests": {
+          "description": "Total count of new quests included in the expansion pack.",
+          "weight": 0.35
+        },
+        "Number of New Objects": {
+          "description": "Total count of new objects added to the game.",
+          "weight": 0.3
+        },
+        "Minimum RAM": {
+          "description": "Minimum required RAM for optimal performance.",
+          "weight": 0.15
+        },
+        "Minimum Video Card Memory": {
+          "description": "Minimum required video card memory for compatibility.",
+          "weight": 0.1
+        },
+        "Platform Compatibility": {
+          "description": "Supported operating systems and platforms.",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Seeking a richer medieval gaming experience with more adventures, items, and engaging content across multiple platforms."
+    },
+    "Purchase History": [
+      "B001EYUNXU",
+      "B001EYUWYU",
+      "B0086VPUHI",
+      "B004L4RFAE",
+      "B00C9DL1HC",
+      "B006VB2UQ4",
+      "B00ESGG2F4",
+      "B004LROV9O",
+      "B0049P1ZYW",
+      "B004AYCNR0",
+      "B004AYCNRU"
+    ],
+    "Last Bought Item": "B005IYV9BW"
+  },
+  {
+    "user_id": "AHIUDIC4IOC3TUWC25ISKZZ4W6JA",
+    "user_idx": 37,
+    "review_cnt": 9,
+    "Preference": "I generally prefer family-friendly, adventure and creative games that are fun for all ages, especially those that allow co‑op play and exploration, and I appreciate titles that are rated E and have high ratings.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Dependent",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      21.99,
+      59.91
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Platform": {
+          "description": "Nintendo 3DS",
+          "weight": 0.35
+        },
+        "Genre": {
+          "description": "Social Simulation",
+          "weight": 0.3
+        },
+        "Multiplayer Support": {
+          "description": "Yes",
+          "weight": 0.2
+        },
+        "Age Rating": {
+          "description": "E",
+          "weight": 0.1
+        },
+        "Game Length": {
+          "description": "10-20 hours",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a fun, social simulation game on the Nintendo 3DS that encourages creativity and multiplayer interaction."
+    },
+    "Purchase History": [
+      "B0753D38RB",
+      "B07DPKYRRL",
+      "B079Y44LDC",
+      "B07HGN2FMY",
+      "B00ELCHNDA",
+      "B00KWOSQC8",
+      "B07M6RVMPJ",
+      "B07MB4NPS4"
+    ],
+    "Last Bought Item": "B07NPYW85T"
+  },
+  {
+    "user_id": "AFEZH43XDG42KHOX4ZDOISHOJJMQ",
+    "user_idx": 38,
+    "review_cnt": 5,
+    "Preference": "I generally prefer products that are accurately described, affordable, delivered quickly, easy to purchase, and suitable for sharing with family and friends.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      19.88,
+      59.99
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Combat System": {
+          "description": "Turn-based",
+          "weight": 0.3
+        },
+        "Graphics": {
+          "description": "High-polygon 3D",
+          "weight": 0.25
+        },
+        "Platform": {
+          "description": "PlayStation 2",
+          "weight": 0.2
+        },
+        "Genre": {
+          "description": "Role-Playing Game",
+          "weight": 0.15
+        },
+        "Game Length": {
+          "description": "20-30 hours",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for an immersive RPG with strategic turn-based battles, rich 3D visuals, and a substantial playtime on a familiar console."
+    },
+    "Purchase History": [
+      "B00KVJ13B0",
+      "B00KPZKS8E",
+      "B0754LGLFP",
+      "B08MBMV3VG"
+    ],
+    "Last Bought Item": "B08VFQ3XJX"
+  },
+  {
+    "user_id": "AEQEFCHNH7RLRQC4TSBZ46DL6VJQ",
+    "user_idx": 39,
+    "review_cnt": 11,
+    "Preference": "I generally prefer immersive, long‑running RPGs with deep lore, open worlds, and character customization, especially from Bethesda, that offer many hours of gameplay and high replayability. I also enjoy action‑adventure titles that are fun, well‑crafted, and have strong story or iconic franchises, but I value depth, exploration, and narrative over short, linear experiences.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      17.15,
+      39.5
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Platform": {
+          "description": "Available on Xbox One",
+          "weight": 0.35
+        },
+        "Resolution": {
+          "description": "Supports up to 4K resolution",
+          "weight": 0.3
+        },
+        "Framerate": {
+          "description": "Runs at 60 FPS",
+          "weight": 0.25
+        },
+        "Number of new maps": {
+          "description": "Includes 6 new Echo maps",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for high-quality, graphically enhanced shooter games with smooth performance and additional content for immersive gameplay on their console."
+    },
+    "Purchase History": [
+      "B001EYURFO",
+      "B00005NZ1L",
+      "B001EYUQ8W",
+      "B09KTV12WR",
+      "B000087L4G",
+      "B0002ILSHO",
+      "B004CVKGSY",
+      "B07YBXFDYN",
+      "B07YBXNWXL",
+      "B002BSH3KE"
+    ],
+    "Last Bought Item": "B073SQ2S3K"
+  },
+  {
+    "user_id": "AGBQGWBWT3SXHTNFC2NCEU2W6HHA",
+    "user_idx": 40,
+    "review_cnt": 5,
+    "Preference": "I generally prefer games with deep, emotional narratives, well-developed characters, beautiful graphics and music, and replayable content. I value aesthetic design and immersive experiences. I dislike games with shallow or rushed stories, poor combat systems, repetitive or forced content, and I also avoid hardware that is fragile, poorly calibrated, or incompatible with my setup.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Rational",
+      "Pickiness": 4
+    },
+    "Expected Price Range": [
+      10.47,
+      44.99
+    ],
+    "Current Needs": {
+      "product_name": "Gaming Controller",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Connectivity": {
+          "description": "Bluetooth 5.0",
+          "weight": 0.35
+        },
+        "Battery Life": {
+          "description": "20 hours",
+          "weight": 0.25
+        },
+        "Audio Jack": {
+          "description": "3.5mm TRS",
+          "weight": 0.15
+        },
+        "Weight": {
+          "description": "0.3 kg",
+          "weight": 0.15
+        },
+        "Dimensions": {
+          "description": "15.5 x 10.5 x 4.5 cm",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a versatile, PC‑compatible controller with reliable wireless connectivity, long battery life, and a built‑in 3.5mm audio jack for headset use."
+    },
+    "Purchase History": [
+      "B07HGT7JC8",
+      "B0128UH1VU",
+      "B00DDILSBG",
+      "B077GG9D5D"
+    ],
+    "Last Bought Item": "B094YHB1QK"
+  },
+  {
+    "user_id": "AH7CYOTLQP66VONKM73LS3JKX7SQ",
+    "user_idx": 41,
+    "review_cnt": 23,
+    "Preference": "I generally prefer new, well‑packaged items that arrive quickly and in perfect condition. I value clear, accurate descriptions and the convenience of storage or organization features that keep my collection tidy. I also appreciate a wide variety of themed products that allow me to expand my collection. I dislike receiving incorrect or incomplete items, as this undermines the trust in the purchase process.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      17.01,
+      60.3
+    ],
+    "Current Needs": {
+      "product_name": "Video Game Expansion Pack",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Number of Figures Included": {
+          "description": "4 figures",
+          "weight": 0.4
+        },
+        "Game Compatibility": {
+          "description": "Skylanders Imaginators",
+          "weight": 0.3
+        },
+        "Included Portal": {
+          "description": "Imaginators Portal",
+          "weight": 0.2
+        },
+        "Included Accessories": {
+          "description": "1 sheet of all figures",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for additional Skylanders Imaginators adventure packs or new figure sets to expand gameplay."
+    },
+    "Purchase History": [
+      "B00KRWTAR0",
+      "B00W435BL4",
+      "B01GY3601E",
+      "B07G8T1QR1",
+      "B004R1QUIO",
+      "B00NCA8R32",
+      "B00JL6N3EO",
+      "B00NEU02JW",
+      "B00NCA8QUG",
+      "B00YOGZFCO",
+      "B01GH9MVWW",
+      "B009VUHVPM",
+      "B0039W7NKG",
+      "B014GWNTCI",
+      "B015GCU8XK",
+      "B013OW1LCQ",
+      "B013OW09WY",
+      "B013OW09WY",
+      "B00776UHG2",
+      "B014GWNTCI",
+      "B01LVTHWM9",
+      "B00NEU02JW"
+    ],
+    "Last Bought Item": "B01LW8THQ2"
+  },
+  {
+    "user_id": "AGVPDSR2YQTHBSZAE7BFYWEH7BYQ",
+    "user_idx": 42,
+    "review_cnt": 19,
+    "Preference": "I generally prefer products that arrive early, are well‑packaged, and function perfectly without any issues. I value reliability, quality, and a hassle‑free experience where the item matches its description exactly.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      13.05,
+      28.24
+    ],
+    "Current Needs": {
+      "product_name": "Controller Wall Mount",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Weight Capacity": {
+          "description": "Maximum load the mount can hold",
+          "weight": 0.4
+        },
+        "Number of Racks": {
+          "description": "Count of flexible W-shaped racks",
+          "weight": 0.25
+        },
+        "Number of Rings": {
+          "description": "Count of R-shaped rings for securing controllers",
+          "weight": 0.2
+        },
+        "Number of Screws": {
+          "description": "Count of screws required for wall mounting",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for a compact, flexible wall-mounted organizer to keep gaming controllers tidy and easily accessible."
+    },
+    "Purchase History": [
+      "B00006IJIW",
+      "B000E36ONK",
+      "B00008H2IS",
+      "B0045L3SNQ",
+      "B00000JRSB",
+      "B07DGH54HJ",
+      "B000GG8JDI",
+      "B001EYUOCU",
+      "B001EYUO3E",
+      "B0009HFWMU",
+      "B001M6AHHW",
+      "B001G605X4",
+      "B001ECIU5A",
+      "B003FP0XCC",
+      "B0009XEC0C",
+      "B00257CKTA",
+      "B00423JHCS",
+      "B0090E5QWY"
+    ],
+    "Last Bought Item": "B07MBSN41K"
+  },
+  {
+    "user_id": "AHR6RGZTLOMBD7EBF3OK43JWMGNQ",
+    "user_idx": 43,
+    "review_cnt": 11,
+    "Preference": "I generally prefer products that combine solid build quality, ergonomic comfort, and versatile customization options—such as programmable buttons, interchangeable faceplates, and long battery life—while maintaining a clean, modern aesthetic and a single, universal charging solution. I value compatibility across multiple platforms (PC, Switch, PS5) and straightforward pairing without the need for drivers or modifications. Cost‑effectiveness is important; I dislike items that add unnecessary expense or complexity, such as premium adapters that duplicate existing wireless functionality, micro‑USB cables that break the USB‑C standard, or accessories that lack essential features (e.g., missing top covers or universal charging cables). I also appreciate thoughtful packaging and brand reliability, but I’m wary of lightweight or cheap‑feeling designs that compromise durability or comfort.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      14.74,
+      99.0
+    ],
+    "Current Needs": {
+      "product_name": "Gaming Headset",
+      "attribute_count": 7,
+      "precise_attributes": {
+        "Driver size": {
+          "description": "50mm",
+          "weight": 0.25
+        },
+        "Driver material": {
+          "description": "titanium-coated diaphragms",
+          "weight": 0.2
+        },
+        "Connectivity": {
+          "description": "2.4GHz wireless + Bluetooth",
+          "weight": 0.2
+        },
+        "Mic type": {
+          "description": "Supercardioid",
+          "weight": 0.15
+        },
+        "Compatibility": {
+          "description": "PS5, PS4, PC, Mobile, Bluetooth devices",
+          "weight": 0.1
+        },
+        "Dongle type": {
+          "description": "USB-C dongle with Quick Connect",
+          "weight": 0.05
+        },
+        "RGB lighting": {
+          "description": "Chroma RGB",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a high‑quality wireless gaming headset with excellent sound, clear mic, and versatile connectivity for console and PC, plus customizable RGB lighting."
+    },
+    "Purchase History": [
+      "B07V6SNLHY",
+      "B0BD82JT3R",
+      "B09MFFTCX8",
+      "B08PFCDR3M",
+      "B094WQR3H3",
+      "B08M1RXLX7",
+      "B09779KGHY",
+      "B0B73F6DWG",
+      "B0BG2DPCKM",
+      "B09M59VVC7"
+    ],
+    "Last Bought Item": "B0C3JZVJ72"
+  },
+  {
+    "user_id": "AFKMX6JZ655VPVYHBTATZQS4IBOQ",
+    "user_idx": 44,
+    "review_cnt": 17,
+    "Preference": "I generally prefer lightweight, wireless gear that offers long battery life and a comfortable fit, especially for gaming. I value high‑quality audio—true stereo, immersive surround, and clear mic performance—along with responsive, ergonomic controls and customizable features such as RGB lighting and easy volume/mute access. Platform versatility is important; I like devices that work across multiple consoles and PCs. I tend to dislike missing quick‑mute or volume controls, limited platform compatibility, mic swivel or noise‑leakage issues, and a lack of brand recognition or perceived durability.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      16.82,
+      39.44
+    ],
+    "Current Needs": {
+      "product_name": "Gaming Controller",
+      "attribute_count": 10,
+      "precise_attributes": {
+        "Battery life": {
+          "description": "30 hours of wireless playtime",
+          "weight": 0.32
+        },
+        "Cable length": {
+          "description": "10 feet (3 meters) detachable braided cable",
+          "weight": 0.14
+        },
+        "Recharge time": {
+          "description": "2.5 hours to full charge",
+          "weight": 0.1
+        },
+        "Mappable buttons": {
+          "description": "2 quick‑action buttons that can be remapped",
+          "weight": 0.09
+        },
+        "Profiles": {
+          "description": "Supports up to 4 selectable profiles per button",
+          "weight": 0.09
+        },
+        "Rumble motors": {
+          "description": "Dual rumble motors in handles and triggers",
+          "weight": 0.07
+        },
+        "Audio presets": {
+          "description": "4 built‑in EQ presets",
+          "weight": 0.06
+        },
+        "Thumbsticks": {
+          "description": "2 analog thumbsticks",
+          "weight": 0.05
+        },
+        "Triggers": {
+          "description": "2 textured triggers",
+          "weight": 0.04
+        },
+        "D-pad": {
+          "description": "8‑way directional pad",
+          "weight": 0.04
+        }
+      },
+      "vague_descriptions": "Looking for a versatile, long‑lasting controller that works across consoles, PCs, and mobile devices, with customizable controls and immersive audio."
+    },
+    "Purchase History": [
+      "B0BWYZHH9D",
+      "B0B43ZNG1V",
+      "B085LDNMPP",
+      "B0BZVZVS72",
+      "B0BC8J7Y3B",
+      "B094B42RCJ",
+      "B09DVRNWLD",
+      "B08J5J6914",
+      "B0BKQPPD4T",
+      "B0C7M2XLMH",
+      "B09J22ZY9T",
+      "B0C3JZVJ72",
+      "B09ZQ4FG91",
+      "B09ZQ4FG91",
+      "B0B2GVRMQD",
+      "B08MMSW147"
+    ],
+    "Last Bought Item": "B0C6L9RG7G"
+  },
+  {
+    "user_id": "AGZMKHWSCB3UXDGFUPFRZSL4EAWQ",
+    "user_idx": 45,
+    "review_cnt": 9,
+    "Preference": "I generally prefer games and accessories that are engaging, interactive, and fun, especially those with social or cooperative elements, humor, and simple or cartoonish visuals. I enjoy open‑world or long‑play experiences that offer challenges and collectibles, and I value functional, comfortable gear. I dislike repetitive or overly difficult gameplay that leads to frustration, games that feel like a waste of time, or products that lack replayability or clear value.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      18.99,
+      89.95
+    ],
+    "Current Needs": {
+      "product_name": "Gaming Headset",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Driver Size": {
+          "description": "50mm directional drivers for high‑quality sound",
+          "weight": 0.25
+        },
+        "Surround Sound": {
+          "description": "Virtual 7.1 surround sound via Ngenuity software",
+          "weight": 0.2
+        },
+        "Microphone Type": {
+          "description": "Swivel‑to‑mute noise‑cancelling microphone",
+          "weight": 0.2
+        },
+        "Weight": {
+          "description": "Lightweight, approximately 1.5 lbs",
+          "weight": 0.2
+        },
+        "Connectivity": {
+          "description": "Wired connection",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for a comfortable, lightweight headset with immersive audio and a versatile mic for gaming and communication."
+    },
+    "Purchase History": [
+      "B001EYUOCU",
+      "B001ELJDYS",
+      "B006VR689I",
+      "B00BGHUS58",
+      "B00Z9TKRH8",
+      "B00CMQTTZ2",
+      "B09JT1ZKC3",
+      "B07DKYN13M"
+    ],
+    "Last Bought Item": "B0BTFX4STP"
+  },
+  {
+    "user_id": "AE7YYSYFEWAYIUCAK4W33CHPP4JQ",
+    "user_idx": 46,
+    "review_cnt": 7,
+    "Preference": "I generally prefer products that deliver solid performance and clear audio or gameplay, with reliable and responsive components. I value good value for money—mid‑range quality that works flawlessly without being overly expensive. Usability and ease of use are important; I enjoy items that are fun, inclusive, and easy to learn, especially for gaming and entertainment. I also appreciate well‑designed hardware with good feel and attractive colors. I tend to dislike items that are buggy, low quality, or overly expensive for the features they offer.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      14.98,
+      40.79
+    ],
+    "Current Needs": {
+      "product_name": "Game Expansion Pack",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Platform Compatibility": {
+          "description": "Xbox Series X|S, Xbox One",
+          "weight": 0.5
+        },
+        "DLC Count": {
+          "description": "3",
+          "weight": 0.3
+        },
+        "Delivery Method": {
+          "description": "Digital Code",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Looking for immersive action-adventure titles with expansive open worlds and multiple downloadable content packs for Xbox consoles."
+    },
+    "Purchase History": [
+      "B0BTFX4STP",
+      "B093XKT25J",
+      "B08GS7MG3W",
+      "B08GS7MG3W",
+      "B08H5DQTMY",
+      "B08KJRFFBZ"
+    ],
+    "Last Bought Item": "B08CW2M37L"
+  },
+  {
+    "user_id": "AGL66VJWJ5BXD7IRM2SA7T7HLJFQ",
+    "user_idx": 47,
+    "review_cnt": 5,
+    "Preference": "I generally prefer products that deliver smooth, high‑performance experiences with good graphics and comfortable ergonomics, and I value quiet, responsive controls and a nice scroll wheel. I appreciate convenience features like wireless operation and easy setup, but I dislike high price points, long installation times, cheap or flimsy materials, loud or glitchy controls, poor tracking or optics, low resolution, and lack of replaceable batteries or ongoing support.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 4
+    },
+    "Expected Price Range": [
+      12.99,
+      49.95
+    ],
+    "Current Needs": {
+      "product_name": "Gaming Mouse",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "DPI": {
+          "description": "20,000 DPI optical sensor for precise aiming",
+          "weight": 0.2
+        },
+        "Battery life": {
+          "description": "70 hours of battery life",
+          "weight": 0.35
+        },
+        "Weight": {
+          "description": "88g lightweight design",
+          "weight": 0.3
+        },
+        "RGB colors": {
+          "description": "16.8 million color RGB lighting",
+          "weight": 0.1
+        },
+        "Connection modes": {
+          "description": "3 modes of connectivity (wireless, Bluetooth, wired)",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a lightweight, high-performance wireless gaming mouse with long battery life, customizable RGB lighting, and versatile connectivity options."
+    },
+    "Purchase History": [
+      "B07YBXP45M",
+      "B07PTMKYS7",
+      "B01J6J8IRW",
+      "B07YN82X3B"
+    ],
+    "Last Bought Item": "B09M6M3M5B"
+  },
+  {
+    "user_id": "AGVXN42IKSKKBNVFGKCMKIZEBNSQ",
+    "user_idx": 48,
+    "review_cnt": 12,
+    "Preference": "I generally prefer games and accessories that offer extensive customization, rich content, and high‑quality visuals and design, especially when they include additional content or collectibles. I enjoy cooperative play, open‑world exploration, and bright, colorful aesthetics. I also value well‑designed physical items with good build quality and cute, functional accessories. I have not expressed any dislikes in the reviews.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      12.99,
+      24.99
+    ],
+    "Current Needs": {
+      "product_name": "Game Case",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Capacity": {
+          "description": "12 game cards and 12 micro SD cards",
+          "weight": 0.35
+        },
+        "Material": {
+          "description": "Hard ABS shell with soft silicone inner",
+          "weight": 0.3
+        },
+        "Magnetic Buckle": {
+          "description": "Magnetic buckle design for easy opening and closing",
+          "weight": 0.2
+        },
+        "Color": {
+          "description": "Pink with strawberry pattern",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for a compact, protective, and stylish storage solution for Switch game cards and micro SD cards."
+    },
+    "Purchase History": [
+      "B0055VHUAM",
+      "0744014298",
+      "B00B9775W4",
+      "B008B3QCJQ",
+      "B0053BCML6",
+      "B00EOAMRH6",
+      "B07NQV3X7K",
+      "B07YBWT3PK",
+      "B0037Z0HEE",
+      "B07XYPDH7T",
+      "B07WSTFWWY"
+    ],
+    "Last Bought Item": "B09WR3QQGK"
+  },
+  {
+    "user_id": "AFGLFLHKZQI35Z7UIJWNUCTFSGXQ",
+    "user_idx": 49,
+    "review_cnt": 21,
+    "Preference": "I generally prefer immersive, story-rich RPGs with deep lore, engaging quests, realistic combat, and humor, especially when they offer choice and crafting, and I value high-quality, comfortable controllers and convenient accessories; I dislike awkward or clunky mechanics, poor story, lack of respawn, and poor customer support.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      40.23,
+      323.74
+    ],
+    "Current Needs": {
+      "product_name": "Gaming Console",
+      "attribute_count": 7,
+      "precise_attributes": {
+        "Storage Capacity": {
+          "description": "1TB internal storage",
+          "weight": 0.25
+        },
+        "Resolution Support": {
+          "description": "Native 4K (3840x2160) HDR",
+          "weight": 0.2
+        },
+        "Network Connectivity": {
+          "description": "Xbox Live network support",
+          "weight": 0.15
+        },
+        "Wireless Controller": {
+          "description": "Wireless controller included",
+          "weight": 0.1
+        },
+        "Backward Compatibility": {
+          "description": "Supports all previous Xbox generations",
+          "weight": 0.1
+        },
+        "4K Blu-ray Playback": {
+          "description": "4K Blu-ray playback capability",
+          "weight": 0.1
+        },
+        "Streaming Services": {
+          "description": "Supports Netflix, Amazon Prime Video, YouTube",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a powerful, high‑resolution gaming system with extensive media and online play capabilities."
+    },
+    "Purchase History": [
+      "B005OGL766",
+      "B07YBX5FVF",
+      "B002JTX9US",
+      "B000A0EFHY",
+      "B001QCWS9M",
+      "B000R0SS3Y",
+      "B003NHRDPW",
+      "B0041HROGG",
+      "B019WRM1IA",
+      "B007H2W2SC",
+      "B006FTLEAK",
+      "B00B7UNO4Q",
+      "B00KUY3DBE",
+      "B0883P3VSH",
+      "B00YJJ0P1C",
+      "B00LNG6B94",
+      "B07YBX4VQN",
+      "B015VP5EOK",
+      "B00DBDPOZ4",
+      "B01LPZM7VI"
+    ],
+    "Last Bought Item": "B07WDGB9P5"
+  },
+  {
+    "user_id": "AGZZXSMMS4WRHHJRBUJZI4FZDHKQ",
+    "user_idx": 50,
+    "review_cnt": 23,
+    "Preference": "I generally prefer high‑performance, responsive, and comfortable gaming peripherals that are easy to use, durable, and offer good value. I value features such as customizable RGB lighting, multiple programmable buttons, high‑DPI sensors, and noise‑cancelling audio. I also appreciate family‑friendly designs that work well for kids and general use. I dislike products that lack sufficient button options or require additional accessories (like a specific charger) to function properly.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      18.99,
+      89.95
+    ],
+    "Current Needs": {
+      "product_name": "Headset",
+      "attribute_count": 6,
+      "precise_attributes": {
+        "Battery Life": {
+          "description": "12-hour rechargeable battery",
+          "weight": 0.25
+        },
+        "Speaker Size": {
+          "description": "40mm drivers",
+          "weight": 0.2
+        },
+        "Mic Sensitivity": {
+          "description": "high-sensitivity flip-to-mute mic",
+          "weight": 0.2
+        },
+        "Comfort": {
+          "description": "memory foam ear cushions with athletic fabric",
+          "weight": 0.15
+        },
+        "Connectivity": {
+          "description": "3.5mm wired connection",
+          "weight": 0.1
+        },
+        "Spatial Audio Support": {
+          "description": "supports Windows Sonic, Dolby Atmos, DTS Headphone:X, Sony 3D Audio",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a versatile headset that offers long battery life, powerful audio, clear mic, comfortable fit, and multi-platform support for gaming and online use."
+    },
+    "Purchase History": [
+      "B00DB2BI00",
+      "B07Q63K8QY",
+      "B01MS6C7HT",
+      "B0C1W4WV2B",
+      "B09JY72CNG",
+      "B07HYY6HNW",
+      "B072V478NR",
+      "B07HKX4ZV9",
+      "B07HY67GZL",
+      "B09NY9G8LB",
+      "B07V4FYHDJ",
+      "B0B3XNR8YM",
+      "B08VT6K1CM",
+      "B081LM5BW2",
+      "B0C7DFZNTY",
+      "B08LPX54P8",
+      "B0BC8LWZ6J",
+      "B094B42RCJ",
+      "B08V1RH65M",
+      "B0BQN294S5",
+      "B09YRCVGLZ",
+      "B08MWP39SJ"
+    ],
+    "Last Bought Item": "B082R1HG51"
+  },
+  {
+    "user_id": "AHGZX4XSJUP5YNAEKCZOXX3FRKNQ",
+    "user_idx": 51,
+    "review_cnt": 6,
+    "Preference": "I generally prefer games that are engaging and imaginative, suitable for a wide age range from young children to teens. I value titles that encourage creativity, such as sandbox or building games, and those that feature beloved characters or themes (e.g., superheroes, fantasy adventures, or iconic franchises). Family-friendly content with good graphics, easy-to-use interfaces, and the ability for multiple players to enjoy together are key. I also appreciate bundles or deals that offer several games or additional content, providing more value and variety for a household with many kids. Overall, I look for fun, accessible, and versatile gaming experiences that keep both younger and older children entertained.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Dependent",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      17.15,
+      39.5
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 8,
+      "precise_attributes": {
+        "Platform": {
+          "description": "Xbox One",
+          "weight": 0.2
+        },
+        "Co-op Capacity": {
+          "description": "Up to 3 players online",
+          "weight": 0.25
+        },
+        "Genre": {
+          "description": "Action-Adventure",
+          "weight": 0.15
+        },
+        "Game Length": {
+          "description": "25 hours of gameplay",
+          "weight": 0.1
+        },
+        "Historical Setting": {
+          "description": "18th-century Paris",
+          "weight": 0.1
+        },
+        "Open World Scale": {
+          "description": "Full-scale city",
+          "weight": 0.08
+        },
+        "Game Engine": {
+          "description": "Next-gen engine",
+          "weight": 0.07
+        },
+        "Release Year": {
+          "description": "2014",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a family-friendly, multiplayer action-adventure game set in a historical open world with cooperative play."
+    },
+    "Purchase History": [
+      "B00I6E6SH6",
+      "B00GY4OB8S",
+      "B00DUARDFC",
+      "B00TY9KYKE",
+      "B07YBWT3PK"
+    ],
+    "Last Bought Item": "B00J48C36S"
+  },
+  {
+    "user_id": "AFDNLNTANUGENK62RSTAQALJOWPQ",
+    "user_idx": 52,
+    "review_cnt": 30,
+    "Preference": "I generally prefer games that are easy to set up and play, with built‑in content that eliminates the need for extra media, and that support multiplayer or co‑op for family or friends. I value simple, intuitive controls, good but not overly demanding graphics, and a variety of gameplay options that keep the experience fresh—whether that’s classic titles, open‑ended simulation, or action‑packed racing. I also appreciate strong value for money and a clear, engaging story. I tend to dislike games that feel repetitive or lack variety, have poor or overly complex controls, require large downloads or patches, or suffer from subpar graphics or a weak narrative. Overall, I look for accessible, family‑friendly titles that offer both fun and depth without unnecessary friction.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      19.97,
+      39.99
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Co-op Mode": {
+          "description": "Local couch co‑op",
+          "weight": 0.4
+        },
+        "Cutscene Length": {
+          "description": "90 minutes of cutscenes",
+          "weight": 0.25
+        },
+        "Platform": {
+          "description": "PlayStation 4",
+          "weight": 0.2
+        },
+        "Genre": {
+          "description": "Platformer",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for engaging, cooperative platform adventures with immersive storytelling and local multiplayer fun."
+    },
+    "Purchase History": [
+      "B001EYUNVC",
+      "B002BS47L2",
+      "B001EYUXFS",
+      "B001ELJFFA",
+      "B002JTX8CM",
+      "B002JTX9XA",
+      "B002JTX7PA",
+      "B002HGE308",
+      "B001EHD9N8",
+      "B000N60GTG",
+      "B06XWBY3YP",
+      "B001E8WR94",
+      "B001EYUX7G",
+      "B001EYUO4S",
+      "B001EYUU2O",
+      "B001ELJDY8",
+      "B0000E331N",
+      "B0007SL1ZI",
+      "B001DLVIFQ",
+      "B000CFKXYQ",
+      "B00004UFRD",
+      "B0000ARQMW",
+      "B001EYUU38",
+      "B001EYUXZI",
+      "B00EO03O0A",
+      "B07BY1MB34",
+      "B07WS71SBW",
+      "B074W9FQC2",
+      "B0719KC7HN"
+    ],
+    "Last Bought Item": "B07N5LL4YW"
+  },
+  {
+    "user_id": "AGDSEYGSA5K664EUHWKV3ARDXO2Q",
+    "user_idx": 53,
+    "review_cnt": 8,
+    "Preference": "I generally prefer products that combine immersive, interactive experiences with high performance and ergonomic comfort, and that include customizable or programmable features and appealing aesthetics such as RGB lighting. I value functional quality over gimmicks, so I appreciate devices that deliver reliable audio, responsive controls, and durable construction. I dislike features that feel cheap or poorly executed—such as low‑quality wireless audio, accidental button presses, or cheesy mini‑games—and I am not fond of bulky designs that clash with non‑gaming contexts. Accessories that extend longevity and convenience, like durable battery covers, are also highly appreciated.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      6.78,
+      12.99
+    ],
+    "Current Needs": {
+      "product_name": "Controller Battery Pack",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Dimensions": {
+          "description": "5.5 x 3.5 x 1.7 cm",
+          "weight": 0.4
+        },
+        "Material": {
+          "description": "ABS plastic",
+          "weight": 0.3
+        },
+        "Battery Capacity": {
+          "description": "2 AA batteries",
+          "weight": 0.2
+        },
+        "Color": {
+          "description": "White",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for durable, compatible battery packs to extend the life of older Xbox 360 controllers for family gaming."
+    },
+    "Purchase History": [
+      "B005669IE2",
+      "B002I0HCNI",
+      "B07WDW8DD3",
+      "B0BD82JT3R",
+      "B08J5J6914",
+      "B08LPXBY93",
+      "B09TBN7DQ3"
+    ],
+    "Last Bought Item": "B09Z38HKRQ"
+  },
+  {
+    "user_id": "AGXHD5W7H56U5PYVKV677VFNYQRA",
+    "user_idx": 54,
+    "review_cnt": 9,
+    "Preference": "I generally prefer family‑friendly, music‑oriented games and accessories that are durable, easy to use, and deliver quick, reliable performance. I value products that keep kids engaged, are well‑built, and arrive promptly in good condition. I tend to dislike items that are difficult to handle or remove, such as connectors that require extra tools, and I am less inclined toward products that lack clear usability or durability features.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      9.95,
+      32.76
+    ],
+    "Current Needs": {
+      "product_name": "Drum Sticks",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Compatibility": {
+          "description": "Wii, PS2, PS3, Xbox 360",
+          "weight": 0.5
+        },
+        "Durability": {
+          "description": "Withstands heavy use, suitable for kids",
+          "weight": 0.3
+        },
+        "Condition": {
+          "description": "Brand new in packaging",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Seeking robust gaming drum sticks that work across multiple consoles and endure long‑term play."
+    },
+    "Purchase History": [
+      "B002DLOM6C",
+      "B01GWHPDEW",
+      "B07N2Z9VZX",
+      "B0040J1RIQ",
+      "B003RRTWSE",
+      "B001QCWSGU",
+      "B005ZBNYZ2",
+      "B001E91OLK"
+    ],
+    "Last Bought Item": "B002DZJPVK"
+  },
+  {
+    "user_id": "AEXGISIVX7WBUNI7UHHERVB3DF7Q",
+    "user_idx": 55,
+    "review_cnt": 11,
+    "Preference": "I generally prefer gaming accessories that combine high performance with ergonomic comfort and durability. I value clear, well‑designed construction—such as transparent or vibrant materials that showcase internal components—along with features that enhance gameplay, like precise sensors, responsive buttons, customizable RGB lighting, and long battery life. I also appreciate practical details such as long cables or detachable phone clips that allow comfortable play at a distance. Conversely, I’m less enthusiastic about items that feel thin or lack sufficient storage space, as these can compromise durability and convenience. Overall, I look for well‑built, feature‑rich gear that delivers reliable performance and comfort for extended use. ",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      9.99,
+      29.99
+    ],
+    "Current Needs": {
+      "product_name": "Wristband",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Length": {
+          "description": "12.5 inches",
+          "weight": 0.5
+        },
+        "Number of Pieces": {
+          "description": "4",
+          "weight": 0.3
+        },
+        "Size Options": {
+          "description": "2",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Seeking a comfortable, adjustable wrist accessory to enhance family gaming sessions."
+    },
+    "Purchase History": [
+      "B0BQN294S5",
+      "B0BXQH38S6",
+      "B087ZRQ44S",
+      "B09W56JJX2",
+      "B09LY2F7J4",
+      "B0C1W4WV2B",
+      "B08GS7MG3W",
+      "B0B73F6DWG",
+      "B0C6L9RG7G",
+      "B0BJ8NSWSZ"
+    ],
+    "Last Bought Item": "B0BGJ2TC1V"
+  },
+  {
+    "user_id": "AFTQN4MTJHHVFM4FEXY5KT76OY4A",
+    "user_idx": 56,
+    "review_cnt": 10,
+    "Preference": "I generally prefer well‑built, durable products that combine comfortable ergonomics, appealing aesthetics, and reliable performance—especially items that are family‑friendly, offer customization or high‑quality features, and provide good value for money. I value long‑lasting construction, secure connections, and clear, engaging functionality. I dislike products that break easily, feel cheap or poorly made, have unreliable software or hardware, or are unsuitable for young users.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      89.99,
+      199.25
+    ],
+    "Current Needs": {
+      "product_name": "Flight Stick",
+      "attribute_count": 6,
+      "precise_attributes": {
+        "Axes Count": {
+          "description": "8 axes for precise control",
+          "weight": 0.25
+        },
+        "Programmable Buttons Count": {
+          "description": "27 programmable buttons for custom controls",
+          "weight": 0.2
+        },
+        "Display Type": {
+          "description": "OLED display for clear on‑board information",
+          "weight": 0.15
+        },
+        "Throttle Levers Count": {
+          "description": "2 throttle levers for engine and flap control",
+          "weight": 0.15
+        },
+        "Cable Length": {
+          "description": "10 ft (3 m) USB‑C to USB‑A cable for flexibility",
+          "weight": 0.1
+        },
+        "Platform Compatibility": {
+          "description": "Compatible with Xbox Series X, Xbox Series S, Xbox One, Windows 10, Windows 11",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a high‑precision flight controller with extensive customization and robust connectivity for immersive simulation across multiple platforms."
+    },
+    "Purchase History": [
+      "B00JL6N3EO",
+      "B08GS7MG3W",
+      "B08RMLG19R",
+      "B0BWYFTJSM",
+      "B00HBUOVIO",
+      "B0C2DGG8BD",
+      "B09FJWRJJJ",
+      "B09ZQ4FG91",
+      "B0B2QVQ57R"
+    ],
+    "Last Bought Item": "B0BL56PRW2"
+  },
+  {
+    "user_id": "AH7AMQEZQSI4LHJMA5URES2W6L4Q",
+    "user_idx": 57,
+    "review_cnt": 15,
+    "Preference": "I generally prefer products that deliver high‑quality visuals, smooth performance, low lag, and immersive audio, with thoughtful gameplay and solid build quality. I value reliable performance, customization options, and clear, engaging storytelling. I dislike poor quality control, repetitive or verbose dialogue, lack of depth or emotional impact, and accessories that are unreliable or poorly built.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      19.97,
+      39.99
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 2,
+      "precise_attributes": {
+        "Frame Rate": {
+          "description": "60 FPS",
+          "weight": 0.7
+        },
+        "Gameplay Duration": {
+          "description": "35 hours",
+          "weight": 0.3
+        }
+      },
+      "vague_descriptions": "Looking for an immersive action RPG with high-quality graphics, smooth performance, and a substantial playtime that offers engaging combat and a rich, atmospheric world."
+    },
+    "Purchase History": [
+      "B07NRWW3F7",
+      "B002BSH3K4",
+      "B07X6KDQ98",
+      "B00017X22U",
+      "B008FPMBNG",
+      "B082VX16VJ",
+      "B08FC5TTBF",
+      "B07CBNNSQ4",
+      "B08Z6983W2",
+      "B07543W7XS",
+      "B0854FJ4RR",
+      "B08YNQWXC8",
+      "B0781VL8FW",
+      "B09N77RFYL"
+    ],
+    "Last Bought Item": "B09N77RFYL"
+  },
+  {
+    "user_id": "AE22CFXT3QZKUQJORVTGL3VQXAAA",
+    "user_idx": 58,
+    "review_cnt": 7,
+    "Preference": "I generally prefer high‑quality, story‑driven games—especially from the Zelda and Fire Emblem franchises—along with useful accessories that enhance portability and convenience. I value well‑made collectibles like amiibo and appreciate when a product includes essential accessories such as a charger. I’m less satisfied when packaging is damaged or when a system lacks preinstalled content.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      26.85,
+      49.99
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Platform": {
+          "description": "Nintendo Switch",
+          "weight": 0.35
+        },
+        "Format": {
+          "description": "Digital Code",
+          "weight": 0.25
+        },
+        "Release Date": {
+          "description": "2023-01-20",
+          "weight": 0.2
+        },
+        "Game Genre": {
+          "description": "Tactical Role-Playing Game",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Seeking new tactical RPGs on Nintendo Switch, especially digital releases with engaging storylines and strategic gameplay."
+    },
+    "Purchase History": [
+      "B00S1LRUVW",
+      "B017W1771Y",
+      "B00WOK8YX4",
+      "B07235W2WM",
+      "B08XD54VJY",
+      "B07TB1KW7S"
+    ],
+    "Last Bought Item": "B0BLZSM3JB"
+  },
+  {
+    "user_id": "AGPWCCRQX7E25VCWAHVZXXP5WMJQ",
+    "user_idx": 59,
+    "review_cnt": 7,
+    "Preference": "I generally prefer highly customizable, responsive, and ergonomically tailored gaming peripherals that offer durable build quality and efficient battery life, especially for users with small hands. I value wireless freedom but dislike excessive cabling, poor battery performance, unreliable connectivity, and high price points that don’t match the features. I appreciate devices that allow quick adjustments (DPI, weight, button mapping) and have intuitive software, while I am wary of products that are hard to fit or modify, such as grip tapes that don’t cut easily or devices that are too large for my small hands.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      15.38,
+      41.81
+    ],
+    "Current Needs": {
+      "product_name": "Gaming Keypad",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Key Count": {
+          "description": "32 programmable keys",
+          "weight": 0.3
+        },
+        "Thumbpad Directions": {
+          "description": "8-way directional thumbpad",
+          "weight": 0.25
+        },
+        "Switch Actuation Distance": {
+          "description": "0.1 mm optical actuation",
+          "weight": 0.2
+        },
+        "Programmable Key Count": {
+          "description": "32 keys fully programmable",
+          "weight": 0.15
+        },
+        "RGB Color Count": {
+          "description": "16.8 million colors",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a compact, highly programmable gaming keypad with ergonomic thumbpad and responsive optical switches, suitable for small hands and intensive gaming."
+    },
+    "Purchase History": [
+      "B09W5193NT",
+      "B07GQ6NN9M",
+      "B0BYPDQN2W",
+      "B092PKTLGW",
+      "B0B1PB5L93",
+      "B08MC268K6"
+    ],
+    "Last Bought Item": "B07ZHZBYCJ"
+  },
+  {
+    "user_id": "AEGYU6OM2X66SMZN6AF3TSQ3N5PQ",
+    "user_idx": 60,
+    "review_cnt": 5,
+    "Preference": "I generally prefer engaging, family‑friendly, interactive games that offer physical or motion‑based play, multi‑player options, and strong audio/visual quality. I value easy setup, portability, and multi‑platform compatibility, and I’m willing to pay a bit more for quality. I dislike high prices and comfort issues that arise over time, such as uncomfortable ear pads or inconvenient control placements.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      25.99,
+      491.61
+    ],
+    "Current Needs": {
+      "product_name": "Virtual Reality Headset",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Storage Capacity": {
+          "description": "128GB internal storage",
+          "weight": 0.4
+        },
+        "Display Pixel Density": {
+          "description": "50% higher pixel density than original Quest",
+          "weight": 0.3
+        },
+        "Number of Controllers": {
+          "description": "2 controllers included",
+          "weight": 0.15
+        },
+        "Color": {
+          "description": "White",
+          "weight": 0.1
+        },
+        "Age Rating": {
+          "description": "Suitable for ages 13 and up",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Seeking a portable VR headset with generous storage, superior visuals, and family-friendly features for immersive gaming experiences."
+    },
+    "Purchase History": [
+      "B001APM444",
+      "B0015HZLUQ",
+      "B07HF689D8",
+      "B08YHH5QDG"
+    ],
+    "Last Bought Item": "B09XM8MMYD"
+  },
+  {
+    "user_id": "AGYPJI2W4ZRQIEJSAIQCVRG7KIRA",
+    "user_idx": 61,
+    "review_cnt": 8,
+    "Preference": "I generally prefer ergonomic, comfortable gear that offers solid build quality, easy button placement, and flexible programming—especially for gaming peripherals and single‑player, narrative‑driven games. Affordability and reliable performance are key, while I dislike software that forces logins, poorly designed button layouts, thin or flimsy construction, and any performance glitches such as unresponsive clicks or subpar mic quality.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      12.99,
+      49.95
+    ],
+    "Current Needs": {
+      "product_name": "Gaming Mouse",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "DPI": {
+          "description": "Maximum DPI: 20,000",
+          "weight": 0.35
+        },
+        "Button Count": {
+          "description": "Programmable buttons: 8",
+          "weight": 0.3
+        },
+        "Switch Durability": {
+          "description": "Switch lifespan: 70 million clicks",
+          "weight": 0.2
+        },
+        "RGB Color Count": {
+          "description": "Color palette: 16.8 million colors",
+          "weight": 0.1
+        },
+        "Sensor Type": {
+          "description": "Optical sensor",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a high-performance gaming mouse with advanced sensor, multiple programmable buttons, durable switches, and vibrant RGB lighting for immersive gameplay."
+    },
+    "Purchase History": [
+      "B001DDO9X2",
+      "B00AAS888S",
+      "B001EYUQPA",
+      "B009XGZTKI",
+      "B0C5K4M7WJ",
+      "B0C23C5YP5",
+      "B0B1PB5L93"
+    ],
+    "Last Bought Item": "B0BG2DPCKM"
+  },
+  {
+    "user_id": "AFLBMDZDIPCHMWWA7CXQXITPBJKA",
+    "user_idx": 62,
+    "review_cnt": 11,
+    "Preference": "I generally prefer peripherals that are comfortable for long use, well‑built with durable materials, and deliver excellent sound or tactile feedback. I value high responsiveness, extensive customization options via software, ergonomic design that fits my hand or head comfortably, and good value for the price. I dislike items that have poor fit or lack sufficient grip, suffer from lag or connectivity problems, are overpriced for the features they offer, or lack the level of customization and ergonomic support I expect.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      11.99,
+      82.82
+    ],
+    "Current Needs": {
+      "product_name": "Game Controller",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Battery Life": {
+          "description": "Up to 40 hours of rechargeable battery life",
+          "weight": 0.45
+        },
+        "Connectivity Options": {
+          "description": "Supports Xbox Wireless, Bluetooth, and USB‑C connectivity",
+          "weight": 0.35
+        },
+        "Custom Profiles": {
+          "description": "Allows saving up to 3 custom profiles for different play styles",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Looking for a versatile gaming controller that offers extended battery life, multiple connectivity options, and the ability to store several custom profiles for different play styles."
+    },
+    "Purchase History": [
+      "B07FSYMKPD",
+      "B07NZX84HB",
+      "B0BYVN9ZK2",
+      "B0BDVKCFMS",
+      "B07V4FYHDJ",
+      "B09NY6Z348",
+      "B07XTXXQ5K",
+      "B0C1W4WV2B",
+      "B081QWQF3L",
+      "B0BG2DPCKM"
+    ],
+    "Last Bought Item": "B08LT6PT1X"
+  },
+  {
+    "user_id": "AE2BLXPEH643OUNYUROLEJOHCMWQ",
+    "user_idx": 63,
+    "review_cnt": 9,
+    "Preference": "I generally prefer family‑friendly, engaging games that are easy to pick up and play for all ages, especially those that offer character variety, good music or dance elements, and a workout or realistic control feel. I value games that provide multiple difficulty levels and a sense of progression, and I appreciate solid build quality and reasonable pricing. I dislike titles that feel boring or overpriced, lack multiplayer or realistic controls, have poor build quality or audio, or are too short or too hard for younger players.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Dependent",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      12.99,
+      24.99
+    ],
+    "Current Needs": {
+      "product_name": "Hard Shell Case",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Screen Protection Layer": {
+          "description": "0.5 mm polycarbonate screen guard",
+          "weight": 0.35
+        },
+        "Padding Thickness": {
+          "description": "10 mm",
+          "weight": 0.25
+        },
+        "Material": {
+          "description": "Polycarbonate",
+          "weight": 0.2
+        },
+        "Dimensions": {
+          "description": "45 x 25 x 15 cm",
+          "weight": 0.1
+        },
+        "Weight Capacity": {
+          "description": "5 kg",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a more protective, sturdy case with ample padding to safeguard the Switch and its accessories during travel."
+    },
+    "Purchase History": [
+      "B0002B90QC",
+      "B001EYUXDU",
+      "B001E91OLK",
+      "B0015HZLUQ",
+      "B001BJ68ZU",
+      "B005FKT70O",
+      "B008XXLKLE",
+      "B00MAM0ALA"
+    ],
+    "Last Bought Item": "B09W56JJX2"
+  },
+  {
+    "user_id": "AEM23L2CCYYG3VNTOYZVCLGCWWWQ",
+    "user_idx": 64,
+    "review_cnt": 5,
+    "Preference": "I generally prefer games that offer rich, emotionally engaging storylines with memorable characters, high-quality graphics, and immersive gameplay. I also value accessories that enhance comfort and personalization, such as ergonomic controller grips. I have not identified any strong dislikes in the products I have reviewed.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      17.15,
+      39.5
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Platform": {
+          "description": "Xbox One",
+          "weight": 0.35
+        },
+        "Estimated Gameplay Hours": {
+          "description": "40-50 hours",
+          "weight": 0.3
+        },
+        "Sound Options": {
+          "description": "Original and Rearranged",
+          "weight": 0.2
+        },
+        "Achievements": {
+          "description": "Xbox One Exclusive",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for a new immersive Xbox One game with substantial playtime, varied audio, and exclusive achievements to enhance the gaming experience."
+    },
+    "Purchase History": [
+      "B00X8WEZUI",
+      "B08VFQJHYB",
+      "B07H1DHWX8",
+      "B01M11LKCE"
+    ],
+    "Last Bought Item": "B07HGT7JC8"
+  },
+  {
+    "user_id": "AEEJZAUUPMWLRNQPXZCWVZN7OKUQ",
+    "user_idx": 65,
+    "review_cnt": 5,
+    "Preference": "I generally prefer durable, stylish protective accessories that keep my devices safe and look good. I enjoy games that are challenging, replayable, and family‑friendly, especially when they offer extra content and cooperative play. I value high‑quality displays with vivid colors, improved audio, and larger screens, and I appreciate wired connectivity options for better performance. I tend to favor products that combine practicality with visual and functional enhancements, and I am willing to invest in features that enhance durability, usability, and overall experience.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      27.59,
+      286.86
+    ],
+    "Current Needs": {
+      "product_name": "Gaming Console",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Screen Size": {
+          "description": "7-inch OLED display",
+          "weight": 0.4
+        },
+        "Display Type": {
+          "description": "OLED panel",
+          "weight": 0.35
+        },
+        "Internal Storage": {
+          "description": "64 GB internal memory",
+          "weight": 0.25
+        }
+      },
+      "vague_descriptions": "Looking for a high‑resolution, color‑rich gaming console with ample storage and reliable wired connectivity for immersive handheld and TV play."
+    },
+    "Purchase History": [
+      "B007IQ2Y2G",
+      "B072MQNKYV",
+      "B08F97Q8HS",
+      "B08B6PLXHC"
+    ],
+    "Last Bought Item": "B099M4RSVG"
+  },
+  {
+    "user_id": "AG7MYY4MQ4XVRCTZQ4P4JEMAREKQ",
+    "user_idx": 66,
+    "review_cnt": 5,
+    "Preference": "I generally prefer engaging, interactive games that evoke nostalgia and offer cooperative or online multiplayer experiences. I enjoy animal-themed titles that allow me to bond with virtual pets, as well as classic arcade games that bring back childhood memories. I value convenience features such as rechargeable batteries and accessories that enhance gameplay. I have not expressed any particular dislikes in my reviews.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      14.98,
+      40.79
+    ],
+    "Current Needs": {
+      "product_name": "Puzzle Game",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Number of Game Variations": {
+          "description": "The game offers six distinct puzzle variations, providing diverse gameplay experiences.",
+          "weight": 0.4
+        },
+        "Number of 3D Worlds": {
+          "description": "There are six different 3D worlds, each featuring evolving and animated backgrounds.",
+          "weight": 0.35
+        },
+        "Platform Compatibility": {
+          "description": "Compatible with the original Xbox console.",
+          "weight": 0.25
+        }
+      },
+      "vague_descriptions": "Looking for a fun, varied puzzle game with engaging 3D visuals and online multiplayer for the original Xbox."
+    },
+    "Purchase History": [
+      "B002I0J8RQ",
+      "B000WCQWR6",
+      "B00006IKCE",
+      "B000OYMYZQ"
+    ],
+    "Last Bought Item": "B00009B8DL"
+  },
+  {
+    "user_id": "AFBTEUJ64WBMX6OGWXMX3LYMTXOA",
+    "user_idx": 67,
+    "review_cnt": 8,
+    "Preference": "I generally prefer compact, ergonomic mechanical keyboards that offer tactile or linear switches, a comfortable wrist rest, and full‑key lighting (both primary and secondary characters illuminated). I value easy, customizable software and solid build quality, but dislike bulkiness, dim or stiff keys, and poor customer support. For mice, I look for a balanced weight and size that feels comfortable for extended use, responsive switches, and a smooth glide—too light or too small is a turn‑off. For headsets, I prioritize clear, immersive sound, a comfortable, adjustable fit, straightforward setup, and long battery life, while I’m wary of high price tags and non‑adjustable designs that cause discomfort. Overall, I favor products that combine usability, comfort, and reliable performance without unnecessary bulk or lack of customization.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      25.2,
+      95.0
+    ],
+    "Current Needs": {
+      "product_name": "Mechanical Keyboard",
+      "attribute_count": 7,
+      "precise_attributes": {
+        "Switch type": {
+          "description": "Linear switches for smooth, consistent key travel",
+          "weight": 0.25
+        },
+        "Actuation force": {
+          "description": "Actuation force of 45g for responsive typing",
+          "weight": 0.2
+        },
+        "Backlighting": {
+          "description": "RGB backlighting with customizable colors",
+          "weight": 0.2
+        },
+        "Keycap material": {
+          "description": "PBT keycaps for heat and wear resistance",
+          "weight": 0.1
+        },
+        "Key rollover": {
+          "description": "10-key rollover for reliable multi-key input",
+          "weight": 0.1
+        },
+        "Connectivity": {
+          "description": "Wired USB-C connection for stable performance",
+          "weight": 0.05
+        },
+        "Keycap profile": {
+          "description": "OEM keycap profile for comfortable typing",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a mechanical keyboard with smoother linear switches, customizable RGB lighting, and durable PBT keycaps for an enhanced gaming and typing experience."
+    },
+    "Purchase History": [
+      "B000VBB69M",
+      "B07YQN6HRQ",
+      "B0C3MZ128V",
+      "B08FQTK1RW",
+      "B0C1W61H6N",
+      "B0C5K4M7WJ",
+      "B0BC8J7Y3B"
+    ],
+    "Last Bought Item": "B0C5TH9MMR"
+  },
+  {
+    "user_id": "AFV2XM3OB66UQTLVQUASL3ARAZUQ",
+    "user_idx": 68,
+    "review_cnt": 5,
+    "Preference": "I generally prefer characters with strong attack and defense, powerful firepower, unique features such as turret guns, and good value, but I tend to dislike characters that lack flight or are not universally appealing.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      9.59,
+      47.12
+    ],
+    "Current Needs": {
+      "product_name": "Collectible Figures",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Number of Figures": {
+          "description": "2 Skylanders figures included",
+          "weight": 0.4
+        },
+        "Number of Trading Cards": {
+          "description": "2 trading cards included",
+          "weight": 0.25
+        },
+        "Number of Sticker Sheets": {
+          "description": "2 sticker sheets with secret codes",
+          "weight": 0.2
+        },
+        "Number of Traps": {
+          "description": "2 traps included",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking to expand their Skylanders collection with more figures, cards, and accessories for enhanced gameplay and display."
+    },
+    "Purchase History": [
+      "B005BPFC0C",
+      "B009VUHVY8",
+      "B009VUHVPM",
+      "B00800VJWU"
+    ],
+    "Last Bought Item": "B00JL6N3EO"
+  },
+  {
+    "user_id": "AHOSCGYXAR5K5FR4JPILL7KE4IQA",
+    "user_idx": 69,
+    "review_cnt": 10,
+    "Preference": "I generally prefer high‑quality, functional accessories that enhance gameplay—wired mice with responsive, tactile buttons, ergonomic controllers with good button responsiveness, and versatile streaming devices that work reliably. I value durability, clear tactile feedback, and practical features such as built‑in storage or charging options. I dislike laggy performance, unresponsive buttons, design flaws that hinder usability, and hardware limitations that cause long load times or freezes.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      9.99,
+      29.99
+    ],
+    "Current Needs": {
+      "product_name": "Controller",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Theme": {
+          "description": "Specific game-themed design (Legend of Zelda: Skyward Sword HD)",
+          "weight": 0.4
+        },
+        "Set Size": {
+          "description": "Number of Joy-Con controllers in the set",
+          "weight": 0.3
+        },
+        "Controller Type": {
+          "description": "Joy-Con controller",
+          "weight": 0.2
+        },
+        "Game Compatibility": {
+          "description": "Nintendo Switch platform",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a themed pair of Joy-Con controllers for Nintendo Switch, likely to enhance gameplay experience with decorative designs."
+    },
+    "Purchase History": [
+      "B00009WAUD",
+      "B002C5BMFI",
+      "B01798WKTY",
+      "B016XBGWAQ",
+      "B08L6L6KQL",
+      "B07SJVCKQW",
+      "B0BLFYF8K2",
+      "B086BVMVYW",
+      "B01GOK34SO"
+    ],
+    "Last Bought Item": "B09LTYGYY2"
+  },
+  {
+    "user_id": "AHJYOD56GVUHGUW6NV4US7JR6NDA",
+    "user_idx": 70,
+    "review_cnt": 5,
+    "Preference": "I generally prefer games and accessories that are non‑violent, educational, and engaging for children. I value bright, colorful graphics and simple, intuitive gameplay that keeps a young player’s attention without being overly complex. I enjoy titles that capture the spirit of beloved books or stories, incorporate whimsical activities, and offer clear, interactive challenges. Additionally, I appreciate features that support sensory needs—such as easy volume controls or user‑friendly accessories—so that the experience is comfortable and accessible for all players.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      22.17,
+      35.0
+    ],
+    "Current Needs": {
+      "product_name": "Gaming Headset",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Control Buttons Count": {
+          "description": "Three buttons for audio balance, volume, and mic control",
+          "weight": 0.4
+        },
+        "Audio Jack Type": {
+          "description": "3.5mm audio jack for headset connection",
+          "weight": 0.25
+        },
+        "Connector Standard": {
+          "description": "CTIA standard for headset compatibility",
+          "weight": 0.2
+        },
+        "Cable Type": {
+          "description": "Micro USB cable for adapter connection",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for a compact, easy-to-use gaming headset that offers quick volume and mic adjustments without bulk, enhancing comfort and accessibility for sensitive users."
+    },
+    "Purchase History": [
+      "B001BM7A5Y",
+      "B001CLG6RM",
+      "B001EYUT70",
+      "B003P9VWN2"
+    ],
+    "Last Bought Item": "B07KDPQMVT"
+  },
+  {
+    "user_id": "AFFPG5VDR63ZV7P247WXZRGMUMXA",
+    "user_idx": 71,
+    "review_cnt": 7,
+    "Preference": "I generally prefer immersive, well-crafted open‑world or narrative‑driven games that offer engaging mechanics such as hunting, crafting, exploration, and strong visuals, and that run smoothly with a polished interface and support for cooperative play. I dislike games that suffer from poor UI, bugs, tedious fetch quests, long‑winded or pedantic gameplay, lack of save or progression, and overall frustrating experiences.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 4
+    },
+    "Expected Price Range": [
+      17.15,
+      39.5
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Bug Count": {
+          "description": "Zero major bugs",
+          "weight": 0.4
+        },
+        "Platform": {
+          "description": "Xbox Series X",
+          "weight": 0.3
+        },
+        "Genre": {
+          "description": "Action-Adventure",
+          "weight": 0.2
+        },
+        "Game Length": {
+          "description": "30-50 hours",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a stable, immersive action-adventure game on Xbox Series X with a rich open world and minimal bugs."
+    },
+    "Purchase History": [
+      "B0166QDJDQ",
+      "B00O2OK4TM",
+      "B014R4KYMS",
+      "B07X649B77",
+      "B01GY35HKE",
+      "B01M6C7YE8"
+    ],
+    "Last Bought Item": "B087XRWHHL"
+  },
+  {
+    "user_id": "AFHJT45N6R4U54DBXUQI7CR6VP7A",
+    "user_idx": 72,
+    "review_cnt": 8,
+    "Preference": "I generally prefer games that are engaging and challenging without causing frustration, especially racing or multiplayer titles that benefit from improved controls or accessories. I value ergonomic controllers and comfortable play setups, and I enjoy experiences that promote relaxation and focus. I dislike games with poor remote or controller interfaces that lead to frustration, repetitive or unexciting tasks, and lack of responsiveness.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      11.96,
+      28.98
+    ],
+    "Current Needs": {
+      "product_name": "Controller Extension Cable",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Cable Length": {
+          "description": "Length of the cable in feet/meters.",
+          "weight": 0.6
+        },
+        "Warranty Period": {
+          "description": "Duration of warranty coverage in years.",
+          "weight": 0.3
+        },
+        "Pack Quantity": {
+          "description": "Number of cables included in the pack.",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a longer, durable controller extension to enjoy more comfortable gameplay from a distance."
+    },
+    "Purchase History": [
+      "B00BJH85SW",
+      "B001EYUQJG",
+      "B0088I6JEW",
+      "B006HZA6CE",
+      "B002JTX89A",
+      "B003QCIVUU",
+      "B09KQ2J9YP"
+    ],
+    "Last Bought Item": "B07PVFMMWN"
+  },
+  {
+    "user_id": "AFZQQASNDSBST4RDXXNIUVJEACOQ",
+    "user_idx": 73,
+    "review_cnt": 5,
+    "Preference": "I generally prefer games that are challenging and engaging, with good graphics and intuitive controls, especially those that encourage social interaction and physical activity. I dislike games that are too easy, boring, lack depth, or have difficult controls.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      17.79,
+      48.3
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Control Scheme": {
+          "description": "Responsive and intuitive controls with minimal learning curve",
+          "weight": 0.35
+        },
+        "Number of Tracks": {
+          "description": "At least 12 tracks for variety",
+          "weight": 0.25
+        },
+        "Multiplayer Mode": {
+          "description": "Supports both racing and freestyle battle modes",
+          "weight": 0.2
+        },
+        "Number of Peaks": {
+          "description": "At least 3 distinct peaks",
+          "weight": 0.1
+        },
+        "Audio Features": {
+          "description": "Dynamic music that intensifies with gameplay",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for an engaging, varied sports game with intuitive controls and multiplayer fun, preferably on a console platform."
+    },
+    "Purchase History": [
+      "B0006G4KR2",
+      "B000HE7KZC",
+      "B0009ENA2W",
+      "B0009VXBAQ"
+    ],
+    "Last Bought Item": "B000MF6X04"
+  },
+  {
+    "user_id": "AGLTXNHKNRY5SAZ62RG76WRBN75A",
+    "user_idx": 74,
+    "review_cnt": 5,
+    "Preference": "I generally prefer products that combine high‑quality sound, durable construction, and ergonomic comfort for long sessions, with responsive controls, minimal setup or software requirements, and visual features such as RGB lighting and adjustable DPI. I dislike overheating or lack of control over such features, and I value secure mounting or holder options.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      12.99,
+      49.95
+    ],
+    "Current Needs": {
+      "product_name": "Gaming Mouse",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "RGB Lighting Colors": {
+          "description": "7 backlight colors for customizable visual effect",
+          "weight": 0.35
+        },
+        "DPI Options": {
+          "description": "6 adjustable DPI levels (1000, 1500, 2500, 3000, 4000, 5500)",
+          "weight": 0.25
+        },
+        "Number of Buttons": {
+          "description": "6 buttons including side forward/back and DPI switch",
+          "weight": 0.2
+        },
+        "Click Lifespan": {
+          "description": "5 million clicks rated durability",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Seeking a high-performance gaming mouse with customizable DPI, vibrant RGB lighting, multiple buttons, and long-lasting durability for extended gaming sessions."
+    },
+    "Purchase History": [
+      "B00OHJY7C2",
+      "B01GTL4YSW",
+      "B0C5K2TWD8",
+      "B08SRS91MB"
+    ],
+    "Last Bought Item": "B08616DR2R"
+  },
+  {
+    "user_id": "AGVAFSJVSPGXMBKR4N6PEOAXNGFA",
+    "user_idx": 75,
+    "review_cnt": 10,
+    "Preference": "I generally prefer games that are easy to learn and play, with simple motion controls or a steering wheel, low difficulty, and no frustration. I enjoy titles that are relaxing, educational, realistic, and affordable, and that are accessible to seniors and children alike. I like games that allow continuous play with no strict rules or time limits, and that make good use of the Wii Remote and Nunchuk. I dislike games that are too hard, overly complex, or have poor graphics or unclear instructions.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      17.79,
+      48.3
+    ],
+    "Current Needs": {
+      "product_name": "Balance Board",
+      "attribute_count": 2,
+      "precise_attributes": {
+        "Maximum Weight Capacity": {
+          "description": "Supports up to 300 pounds",
+          "weight": 0.7
+        },
+        "Supported Surface Type": {
+          "description": "Designed for flat surfaces",
+          "weight": 0.3
+        }
+      },
+      "vague_descriptions": "Seeking a sturdy, precise balance board to support family fitness activities and accurately track weight for seniors."
+    },
+    "Purchase History": [
+      "B000IFRPLE",
+      "B001ECIU96",
+      "B000WINB56",
+      "B001G605ZM",
+      "B000V1OURC",
+      "B001QCWSA6",
+      "B000FQBWAG",
+      "B000IMWK2G",
+      "B002XVUT3M"
+    ],
+    "Last Bought Item": "B000VJRU44"
+  },
+  {
+    "user_id": "AEV5JTKAVZ6VOSTGSQUW7OYU2JEA",
+    "user_idx": 76,
+    "review_cnt": 9,
+    "Preference": "I generally prefer games that are fast, responsive, and offer a variety of activities or customization options, especially in multiplayer or family settings. I value clear, well‑tested gameplay with minimal glitches and a balanced difficulty curve. I dislike repetitive or overly simplistic content, excessive microtransactions, and games that feel like rehashed versions of older titles without meaningful updates.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      21.99,
+      59.91
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 6,
+      "precise_attributes": {
+        "Price": {
+          "description": "$40",
+          "weight": 0.25
+        },
+        "Platform": {
+          "description": "Nintendo 3DS",
+          "weight": 0.2
+        },
+        "Graphics Style": {
+          "description": "2D",
+          "weight": 0.15
+        },
+        "Game Length (hours)": {
+          "description": "12",
+          "weight": 0.15
+        },
+        "Genre": {
+          "description": "Action-Adventure",
+          "weight": 0.15
+        },
+        "Release Year": {
+          "description": "2014",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a new handheld adventure game with fresh content, reasonable price, and engaging gameplay."
+    },
+    "Purchase History": [
+      "B003QXLXVI",
+      "B0041G5EU0",
+      "B001RNO1HC",
+      "B00DOD52QW",
+      "B00DC7G2W8",
+      "B0053BCML6",
+      "B00SNS7TZA",
+      "B01IW7Z6J2"
+    ],
+    "Last Bought Item": "B07P5P43S6"
+  },
+  {
+    "user_id": "AGLSPEHOBLF4AZ43NUGAGMFPPT5Q",
+    "user_idx": 77,
+    "review_cnt": 8,
+    "Preference": "I generally prefer games that are fast‑paced, action‑heavy, and offer long, engaging playtime with solid graphics and a compelling storyline. I enjoy challenging puzzles and appreciate when a franchise continues to deliver consistent quality. I value good price and quick delivery, but I dislike games that feel overly complicated, too short, or lack features I expect (such as driving).",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      19.97,
+      39.99
+    ],
+    "Current Needs": {
+      "product_name": "Adventure Game",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Number of Puzzle Types": {
+          "description": "4",
+          "weight": 0.3
+        },
+        "Number of Countries Visited": {
+          "description": "5",
+          "weight": 0.25
+        },
+        "Game Length (hours)": {
+          "description": "10",
+          "weight": 0.2
+        },
+        "Number of Voice-Acted Characters": {
+          "description": "20",
+          "weight": 0.15
+        },
+        "Release Year": {
+          "description": "2015",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for immersive puzzle adventure games with rich historical settings and engaging storylines."
+    },
+    "Purchase History": [
+      "B003JVCA9Q",
+      "B00PJMJ924",
+      "B004LLHFAW",
+      "B00503E9FY",
+      "B004IWRNTC",
+      "B003ZRZW9O",
+      "B01BDK9PN8"
+    ],
+    "Last Bought Item": "B01M2761WL"
+  },
+  {
+    "user_id": "AHMJ3VLXQH4H3YVUJYQ2WUJMFO2A",
+    "user_idx": 78,
+    "review_cnt": 6,
+    "Preference": "I generally prefer products that deliver immersive, high‑quality experiences with solid build quality, customization options, and good value, while also offering reliable customer support and timely updates. I dislike poor customer service, buggy hardware, lack of firmware support, and any frustration that comes from having to chase fixes or replacements.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      12.59,
+      89.46
+    ],
+    "Current Needs": {
+      "product_name": "Arcade Fight Stick",
+      "attribute_count": 6,
+      "precise_attributes": {
+        "Compatibility": {
+          "description": "Compatible with PS4, Xbox One, Nintendo Switch, and Windows Direct/X-input",
+          "weight": 0.25
+        },
+        "Number of Buttons": {
+          "description": "8 action buttons plus 2 additional programmable buttons",
+          "weight": 0.2
+        },
+        "Joystick Type": {
+          "description": "8-way joystick",
+          "weight": 0.15
+        },
+        "Dimensions": {
+          "description": "15.75 x 9.84 x 3.15 inches",
+          "weight": 0.15
+        },
+        "Cable Length": {
+          "description": "3.28 feet",
+          "weight": 0.1
+        },
+        "Material": {
+          "description": "Metal base with non-slip foam",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for a versatile, high-performance arcade stick that offers extensive customization, reliable timing, and broad platform support for competitive fighting games."
+    },
+    "Purchase History": [
+      "B01BF9X9VQ",
+      "B002I0I85Y",
+      "B07PTMKYS7",
+      "B07L6MJ6LD",
+      "B07HNW68ZC"
+    ],
+    "Last Bought Item": "B08HFNSCMV"
+  },
+  {
+    "user_id": "AGAT223JYYC4N44BDQOUUSY67Z5A",
+    "user_idx": 79,
+    "review_cnt": 12,
+    "Preference": "I generally prefer products that are visually distinctive, lightweight, ergonomically comfortable, and offer long battery life or easy power solutions. I value compatibility across systems and intuitive, engaging gameplay. I dislike issues that affect precision such as joystick drift, excessive weight or strain, wobbling hinges, missing accessories, and minor quality inconsistencies.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      9.99,
+      29.99
+    ],
+    "Current Needs": {
+      "product_name": "Cooling Fan",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Voltage": {
+          "description": "Requires 5V power supply",
+          "weight": 0.4
+        },
+        "Current": {
+          "description": "Draws 0.21A current",
+          "weight": 0.3
+        },
+        "Power": {
+          "description": "Consumes 1.05W power",
+          "weight": 0.2
+        },
+        "Connector Type": {
+          "description": "Uses ZiF connector for plug-and-play installation",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a compatible, low-power fan replacement that plugs in easily for a quiet Nintendo Switch Lite."
+    },
+    "Purchase History": [
+      "B000VSDON6",
+      "B00281PFQI",
+      "B001EYUNV2",
+      "B00004TEYR",
+      "B001EYUNJE",
+      "B00L59D9HG",
+      "B00S1LRUVW",
+      "B001P1ZE68",
+      "B09WJQC91K",
+      "B0878JQGGC",
+      "B07ZVFNHJ2"
+    ],
+    "Last Bought Item": "B082FTTBNJ"
+  },
+  {
+    "user_id": "AHAI4X3YAVRMXXUR6USAT5L5WG3A",
+    "user_idx": 80,
+    "review_cnt": 6,
+    "Preference": "I generally prefer products that are engaging, family‑friendly, and reliable, with clear functionality and good value. I enjoy interactive games that kids love, straightforward activation, and reasonable pricing. I dislike items that fail to work properly or have poor audio quality, as they detract from the overall experience.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      16.87,
+      67.99
+    ],
+    "Current Needs": {
+      "product_name": "Gaming Headset",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Audio Balance": {
+          "description": "Balanced audio for clear hearing of all players",
+          "weight": 0.35
+        },
+        "Mic Quality": {
+          "description": "Noise‑cancelling mic for clear voice communication",
+          "weight": 0.25
+        },
+        "Noise Cancellation": {
+          "description": "Active noise cancellation to reduce background noise",
+          "weight": 0.2
+        },
+        "Driver Size": {
+          "description": "40mm driver for detailed sound reproduction",
+          "weight": 0.15
+        },
+        "In-line Controls": {
+          "description": "Volume and mute controls for quick adjustments",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Seeking a headset that delivers clear communication and immersive sound without audio dropouts."
+    },
+    "Purchase History": [
+      "B002I0H27E",
+      "B00DQNF3PU",
+      "B07FLJCNTX",
+      "B000N5Z2L4",
+      "B00HBUOVIO"
+    ],
+    "Last Bought Item": "B0B8T8B2WK"
+  },
+  {
+    "user_id": "AFQF56TAVIDU7QZEFYWSHYFJG6AA",
+    "user_idx": 81,
+    "review_cnt": 6,
+    "Preference": "I generally prefer games that combine realistic or engaging gameplay mechanics with a variety of modes or creative challenges, offering a balanced difficulty that feels rewarding but not frustrating. I enjoy cooking and simulation titles that let me experiment, compete with others, and progress through increasingly complex tasks, as well as platformers that provide a good challenge without being too easy or too hard. I value high‑quality graphics, sound, and well‑designed interfaces, and I appreciate when a collection includes a range of content and options. However, I dislike it when key features or beloved options are omitted—such as missing pet‑adoption in a simulation game or a classic title missing from a retro collection—because it feels like a missed opportunity to enhance the experience.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      19.96,
+      59.89
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 7,
+      "precise_attributes": {
+        "Platform": {
+          "description": "The console or system the game is designed for.",
+          "weight": 0.25
+        },
+        "Genre": {
+          "description": "The style or category of gameplay.",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "The year the game was originally released.",
+          "weight": 0.15
+        },
+        "Game Length": {
+          "description": "Estimated total playtime in hours.",
+          "weight": 0.15
+        },
+        "Number of Players": {
+          "description": "Maximum simultaneous players supported.",
+          "weight": 0.1
+        },
+        "Game Rating": {
+          "description": "Official age rating for the game.",
+          "weight": 0.05
+        },
+        "Game Size": {
+          "description": "Digital storage requirement in megabytes.",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a nostalgic adventure game to gift, likely on classic console, with a single-player experience and moderate playtime."
+    },
+    "Purchase History": [
+      "B000KUHR8S",
+      "B002JCMYW4",
+      "B001EYUWYU",
+      "B00005LOW5",
+      "B00Z0DNVZ8"
+    ],
+    "Last Bought Item": "B00U0MA43Q"
+  },
+  {
+    "user_id": "AG34ENGYP3CFBFCKRCJES3QQZ5SA",
+    "user_idx": 82,
+    "review_cnt": 5,
+    "Preference": "I generally prefer family‑friendly, character‑driven games that offer engaging, open‑world or creative gameplay, large rosters, and multiplayer options. I enjoy titles that are fun for both kids and adults, feature beloved franchises, and are considered the best or most addictive versions.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      23.4,
+      62.98
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Number of Characters": {
+          "description": "80 characters",
+          "weight": 0.35
+        },
+        "Platform": {
+          "description": "Wii U",
+          "weight": 0.25
+        },
+        "Genre": {
+          "description": "Fighting",
+          "weight": 0.25
+        },
+        "Game Length": {
+          "description": "10-12 hours",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Seeking a Wii U fighting game featuring a large roster and online multiplayer, similar to Super Smash Bros., to enjoy competitive battles with friends."
+    },
+    "Purchase History": [
+      "B00SZ1DQFM",
+      "B00KXAI45K",
+      "B008LQPI0M",
+      "B00WUZUP3U"
+    ],
+    "Last Bought Item": "B07DPK5NPD"
+  },
+  {
+    "user_id": "AFEKJ4FQZO7BWJLE4XZ2C2XOAV5A",
+    "user_idx": 83,
+    "review_cnt": 6,
+    "Preference": "I generally prefer games that are creative, immersive, and offer deep, varied content that keeps me engaged for long periods. I value strong character variety, thoughtful combat mechanics, and high production quality. I dislike games that are too short, overly difficult for casual players, suffer from performance problems, or feel repetitive or slow.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      26.85,
+      49.99
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Number of Characters": {
+          "description": "50 characters",
+          "weight": 0.35
+        },
+        "Multiplayer Support": {
+          "description": "Co-op up to 2 players",
+          "weight": 0.3
+        },
+        "Platform": {
+          "description": "Nintendo Switch",
+          "weight": 0.25
+        },
+        "Genre": {
+          "description": "Fighting",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Seeking a vibrant anime-style brawler with many heroes, team battles, and immersive visuals for the Switch."
+    },
+    "Purchase History": [
+      "B00E3C4CIM",
+      "B005FYJA52",
+      "B08D3XL1KF",
+      "B07DG77KPX",
+      "B07QKVKCT6"
+    ],
+    "Last Bought Item": "B07R4C77H9"
+  },
+  {
+    "user_id": "AF4Q4WW7CEA6AAZA3Q74GIYDJBXA",
+    "user_idx": 84,
+    "review_cnt": 6,
+    "Preference": "I generally prefer games that are fun, kid-friendly, and offer good value for money.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      19.97,
+      39.99
+    ],
+    "Current Needs": {
+      "product_name": "VR Game",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Platform": {
+          "description": "Must be compatible with PlayStation 4",
+          "weight": 0.35
+        },
+        "VR Compatibility": {
+          "description": "Requires PlayStation VR headset",
+          "weight": 0.35
+        },
+        "Game Length": {
+          "description": "Minimum 50 hours of gameplay",
+          "weight": 0.2
+        },
+        "Number of Add-ons": {
+          "description": "Includes at least three official expansions",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for immersive, expansive virtual adventures that offer deep exploration and rich storytelling on a familiar console platform."
+    },
+    "Purchase History": [
+      "B000E2D3LC",
+      "B07R7F4XDZ",
+      "B002I0J8RQ",
+      "B00DB2BI00",
+      "B00005LABK"
+    ],
+    "Last Bought Item": "B07YBXFDYN"
+  },
+  {
+    "user_id": "AHDZ2HWIO4U6XMDHUCC64NN663IA",
+    "user_idx": 85,
+    "review_cnt": 6,
+    "Preference": "No discernible preferences identified from the provided reviews.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      23.12,
+      39.97
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Platform": {
+          "description": "PlayStation 5",
+          "weight": 0.35
+        },
+        "Genre": {
+          "description": "First-Person Shooter",
+          "weight": 0.3
+        },
+        "Multiplayer Modes": {
+          "description": "Online, Co-op, Battle Royale",
+          "weight": 0.25
+        },
+        "Release Year": {
+          "description": "2022",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for an engaging, multiplayer-focused first-person shooter on PlayStation 5 with recent release and robust online modes."
+    },
+    "Purchase History": [
+      "B09WL5QLJF",
+      "0375869026",
+      "B01GKFPFZS",
+      "B01M6C7YE8",
+      "B08N7VJBH6"
+    ],
+    "Last Bought Item": "B0CCZWKKV3"
+  },
+  {
+    "user_id": "AG5ZHK6XUYHCHSDTU7ZTNQ4T3BHA",
+    "user_idx": 86,
+    "review_cnt": 55,
+    "Preference": "I generally prefer games that are fun, casual, and offer variety or new experiences, with good value and quality. I appreciate features like noise cancellation, comfort, and physical copies. I dislike games that are too weird or not for everyone, that cause frustration from losing, or that require extra purchases like DLCs or platinum.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      6.99,
+      25.04
+    ],
+    "Current Needs": {
+      "product_name": "RPG",
+      "attribute_count": 7,
+      "precise_attributes": {
+        "Graphics Style": {
+          "description": "3D Remake",
+          "weight": 0.25
+        },
+        "Number of Characters": {
+          "description": "6",
+          "weight": 0.2
+        },
+        "Party Size": {
+          "description": "3",
+          "weight": 0.15
+        },
+        "Combat System": {
+          "description": "Turn-based",
+          "weight": 0.15
+        },
+        "Game Genre": {
+          "description": "Role-Playing Game",
+          "weight": 0.1
+        },
+        "Platform": {
+          "description": "PC",
+          "weight": 0.1
+        },
+        "Supported OS": {
+          "description": "Windows 7",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for immersive, party-based RPGs with rich storytelling and engaging combat, preferably on PC with modern graphics and a strong soundtrack."
+    },
+    "Purchase History": [
+      "B07YBWT3PK",
+      "B011JGTTJQ",
+      "B07R7F4XDZ",
+      "B00YQM1PNY",
+      "B00PDRZCNU",
+      "B006P5RWCS",
+      "B00QKLN4OW",
+      "B07P8S76BH",
+      "B00CYA732W",
+      "B01DW8AGLO",
+      "B01IPARS7Y",
+      "B017GY070A",
+      "B009XGZTKI",
+      "B07YBX6T95",
+      "B00E369SDM",
+      "B007W8S2MG",
+      "B07R4C3X97",
+      "B07YBXFDYN",
+      "B00DDILSBG",
+      "B00Z9TK8X6",
+      "B07N9HYZYK",
+      "B08MBKQWHB",
+      "B00Z9TIM3Y",
+      "B077GG9D5D",
+      "B016Y3CTJQ",
+      "B074GYQTLY",
+      "B071CK7P1L",
+      "B0719KC7HN",
+      "B001G7PRM2",
+      "B0756K26JG",
+      "B072MQNKYV",
+      "B07X35GXG3",
+      "B077YDJYRY",
+      "B07B5Y8RS7",
+      "B074F693NN",
+      "B01GY35YXO",
+      "B087NN2K41",
+      "B075B5751Q",
+      "B0BFT941YQ",
+      "B07R4DMYZB",
+      "B07R5CC51G",
+      "B08BKCKQHT",
+      "B07WLT1C27",
+      "B07YBX7Y3P",
+      "B07WSXXYDC",
+      "B07SJ2P1XC",
+      "B0BYVN9ZK2",
+      "B07VV5YYVL",
+      "B07WMSTPBS",
+      "B08JS7SJZY",
+      "B00BT9DURQ",
+      "B01GY35HKE",
+      "B0749TZ4BZ",
+      "B00DDILSBG"
+    ],
+    "Last Bought Item": "B07XC7XV6L"
+  },
+  {
+    "user_id": "AHEIZFKLEU26DWWBE77L67MM25DQ",
+    "user_idx": 87,
+    "review_cnt": 16,
+    "Preference": "I generally prefer games that are long‑lasting, immersive, and open‑world with high‑quality graphics and sound, offering replayability and simple, intuitive controls. I value customization, multiplayer options, and stealth or non‑violent approaches. I dislike overly complex controls, excessive options, steep learning curves, poor interface design, and technical issues such as frequent crashes or hardware fit problems.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      11.99,
+      82.82
+    ],
+    "Current Needs": {
+      "product_name": "Gaming Controller",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Battery Cover Compatibility": {
+          "description": "Compatible with standard battery cover design for secure fit",
+          "weight": 0.35
+        },
+        "Battery Life": {
+          "description": "Up to 40 hours of rechargeable battery life",
+          "weight": 0.3
+        },
+        "Custom Profiles": {
+          "description": "Supports up to 3 custom profiles",
+          "weight": 0.2
+        },
+        "Connectivity": {
+          "description": "Supports Xbox Wireless, Bluetooth, and USB-C",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for a controller with reliable battery cover fit, long battery life, and versatile connectivity for competitive gaming."
+    },
+    "Purchase History": [
+      "B07YBXFDYN",
+      "B007CSDEWO",
+      "B0000AHOOY",
+      "B001EHD96U",
+      "B001EYUWRC",
+      "B000P297JS",
+      "B0BQGYB74T",
+      "B07WS6ZFTG",
+      "B071WNSD3Q",
+      "B07YBWT3PK",
+      "B07X3ZWL7X",
+      "B00CX8VY4S",
+      "B01GKFPFZS",
+      "B07R9PBHP2",
+      "B091PJJG69"
+    ],
+    "Last Bought Item": "B08LT6PT1X"
+  },
+  {
+    "user_id": "AFAADDKPIOTWBKSKKY5ITZ76SX7A",
+    "user_idx": 88,
+    "review_cnt": 6,
+    "Preference": "I generally prefer games that evoke nostalgia, run smoothly without excessive memory usage, and offer quick, engaging gameplay similar to classic versions. I dislike titles that consume too much memory, suffer performance issues on handheld devices, feel uninteresting or \"lame\", or come with accessories that are difficult to use or remove.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 4
+    },
+    "Expected Price Range": [
+      10.99,
+      30.0
+    ],
+    "Current Needs": {
+      "product_name": "Protective Case",
+      "attribute_count": 6,
+      "precise_attributes": {
+        "Console Back Case Count": {
+          "description": "Number of console back cases included",
+          "weight": 0.05
+        },
+        "Face Plate Count": {
+          "description": "Number of face plates included",
+          "weight": 0.15
+        },
+        "Back Cover Count": {
+          "description": "Number of back covers included",
+          "weight": 0.15
+        },
+        "Tempered Glass Screen Protector Count": {
+          "description": "Number of tempered glass screen protectors included",
+          "weight": 0.05
+        },
+        "Silicone Cap Count": {
+          "description": "Number of silicone caps included",
+          "weight": 0.2
+        },
+        "Screen Protector Material": {
+          "description": "Material of the screen protector",
+          "weight": 0.4
+        }
+      },
+      "vague_descriptions": "Looking for a durable, dock-compatible protective case with comprehensive accessories for a Nintendo Switch, ensuring easy handling and full protection during play and travel."
+    },
+    "Purchase History": [
+      "B07F6WPGN5",
+      "B087SLTR2B",
+      "B07J6ZZ83K",
+      "B08NVS6Z8L",
+      "B07CDJ34P4"
+    ],
+    "Last Bought Item": "B08Y5DN2FX"
+  },
+  {
+    "user_id": "AE4NJ32BCSI3T3W7YQHLKLIPOZCA",
+    "user_idx": 89,
+    "review_cnt": 6,
+    "Preference": "I generally prefer products that are well packaged, include all necessary accessories, and perform better than previous versions. I value quick shipping, good customer service, ergonomic and stylish designs that reduce physical strain, and durable components that stay secure without rattling. I appreciate items that are easy to upgrade or repair with minimal effort, and I am less tolerant of parts that require extensive disassembly or have calibration issues. Games that are difficult to adjust for co‑op are also less appealing to me.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      27.59,
+      286.86
+    ],
+    "Current Needs": {
+      "product_name": "Controller",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Material": {
+          "description": "soft TPU",
+          "weight": 0.15
+        },
+        "Button Size": {
+          "description": "enlarged ZL/ZR triggers",
+          "weight": 0.2
+        },
+        "Grip Design": {
+          "description": "ergonomic",
+          "weight": 0.35
+        },
+        "Grip Fit": {
+          "description": "fits all hand sizes",
+          "weight": 0.25
+        },
+        "Grip Count": {
+          "description": "3 pairs of interchangeable grips",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a comfortable, ergonomic controller with large buttons and durable protection for extended gaming sessions."
+    },
+    "Purchase History": [
+      "B073858Q9X",
+      "B079635YCQ",
+      "B07R7XQZXK",
+      "B09MZ5WHJ5",
+      "B07MRJ12HX"
+    ],
+    "Last Bought Item": "B082B4HBZ8"
+  },
+  {
+    "user_id": "AG73BVBKUOH22USSFJA5ZWL7AKXA",
+    "user_idx": 90,
+    "review_cnt": 70,
+    "Preference": "I generally prefer high‑quality, durable gaming peripherals that offer extensive customization—mechanical keyboards with RGB lighting, tactile switches, and detachable palm rests; lightweight, ergonomic mice with high DPI and programmable buttons; and wireless headsets with long battery life, comfortable memory foam, detachable mics, and good sound. I value solid build quality, software customization, and cross‑platform compatibility. I dislike products that suffer from reliability issues, poor build quality, or lack of support, such as devices that break easily, have noisy operation, or require refunds or complicated setup.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      25.99,
+      491.61
+    ],
+    "Current Needs": {
+      "product_name": "Virtual Reality Headset",
+      "attribute_count": 6,
+      "precise_attributes": {
+        "Resolution": {
+          "description": "2160x2400 per eye",
+          "weight": 0.25
+        },
+        "Battery Life": {
+          "description": "Up to 2 hours",
+          "weight": 0.2
+        },
+        "Storage": {
+          "description": "128 GB",
+          "weight": 0.15
+        },
+        "Weight": {
+          "description": "503 g",
+          "weight": 0.15
+        },
+        "Audio": {
+          "description": "3D positional audio",
+          "weight": 0.15
+        },
+        "Processor": {
+          "description": "Snapdragon XR2",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a high-performance VR headset with immersive visuals, comfortable fit, and excellent audio for extended gaming sessions."
+    },
+    "Purchase History": [
+      "B00CXTX2YW",
+      "B00I6E6SH6",
+      "B00M796R1I",
+      "B00ENRTB10",
+      "B00KTQCA9Y",
+      "B07YBWT3PK",
+      "B00YQ74LVM",
+      "B08MBMNBNY",
+      "B09VYJWTDN",
+      "B01GWHPDEW",
+      "B001G7PS6C",
+      "B00Z9TIM3Y",
+      "B06XMRQ68B",
+      "B09BXPRNY9",
+      "B06XSGZJTT",
+      "B01MS9CY8U",
+      "B01GW3H3U8",
+      "B072V478NR",
+      "B072V478NR",
+      "B00DBDPOZ4",
+      "B072V478NR",
+      "B074FD2WQJ",
+      "B074FCGH65",
+      "B089QYP649",
+      "B071WQ28YV",
+      "B072V478NR",
+      "B08VFQCWD9",
+      "B07H2BHLGX",
+      "B09W5193NT",
+      "B07DD7QTBM",
+      "B07GRSVQ48",
+      "B00Z8EBXSQ",
+      "B07DD7T1CS",
+      "B07DML9W41",
+      "B0BJ6XP2VW",
+      "B07M9XQ9LW",
+      "B0C3MZ128V",
+      "B07R6NYNBJ",
+      "B0BQMX92RN",
+      "B07DF22DYM",
+      "B092PKTLGW",
+      "1438011032",
+      "B0BYVN9ZK2",
+      "B00DDIRERI",
+      "B00Z9TIB4Y",
+      "B09C4DLF4P",
+      "B07S372VSB",
+      "B07S4BX3L1",
+      "B07S5VYZ61",
+      "B09NY6Z348",
+      "B07XTXXQ5K",
+      "B07XV8JN31",
+      "B08SM7Z661",
+      "B0829V2HHF",
+      "B08XQLWT9V",
+      "B0BG2DPCKM",
+      "B083GM38LQ",
+      "B082R1GMV2",
+      "B0C1W4WV2B",
+      "B0B7BSBCSC",
+      "B0C5K2TWD8",
+      "B079Y44LDC",
+      "B07SW1PC5K",
+      "B08GS7MG3W",
+      "B0BZVZVS72",
+      "B0B839Q9H1",
+      "B09C4FG1N1",
+      "B0BKQPPD4T",
+      "B09GWRD24S"
+    ],
+    "Last Bought Item": "B09XM8MMYD"
+  },
+  {
+    "user_id": "AGUWKEITESK4XURMJ6OFRLAT6RCA",
+    "user_idx": 91,
+    "review_cnt": 11,
+    "Preference": "I generally prefer well‑built, high‑performance gaming accessories and systems that offer extensive game libraries, portability, and convenience such as wireless charging, large storage, and high‑resolution connectivity. I value solid construction, compatibility across platforms, and features that enhance gameplay like streaming backlogs and easy battery replacement. I am less inclined toward expensive accessories that provide little added value beyond basic functionality.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      12.99,
+      39.99
+    ],
+    "Current Needs": {
+      "product_name": "HDMI Cable",
+      "attribute_count": 9,
+      "precise_attributes": {
+        "Resolution": {
+          "description": "4096x2160 @ 60Hz",
+          "weight": 0.25
+        },
+        "Length": {
+          "description": "15 feet",
+          "weight": 0.2
+        },
+        "Bandwidth": {
+          "description": "18 Gbps",
+          "weight": 0.15
+        },
+        "Cable Standard": {
+          "description": "HDMI 2.0",
+          "weight": 0.1
+        },
+        "HDR Support": {
+          "description": "HDR10",
+          "weight": 0.1
+        },
+        "FreeSync Support": {
+          "description": "FreeSync over HDMI",
+          "weight": 0.05
+        },
+        "Cable Material": {
+          "description": "Nylon braided",
+          "weight": 0.05
+        },
+        "Cable Management Strap": {
+          "description": "Integrated strap",
+          "weight": 0.05
+        },
+        "Warranty": {
+          "description": "1 year replacement",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a high-performance HDMI cable that supports 4K HDR gaming with low latency and reliable connectivity for modern consoles and PCs."
+    },
+    "Purchase History": [
+      "B0088MVPFQ",
+      "B00JFCA6V2",
+      "B00KUYZ7I6",
+      "B00DBDPOZ4",
+      "B09Y97GZG5",
+      "B00CM1KU82",
+      "B01LPZM7VI",
+      "B0C3KYVDWT",
+      "B08TKH1F8B",
+      "B07WNV98X5"
+    ],
+    "Last Bought Item": "B01KS5NFTO"
+  },
+  {
+    "user_id": "AGIFTJN3ZPLCLP247OUNGV27CASQ",
+    "user_idx": 92,
+    "review_cnt": 8,
+    "Preference": "I generally prefer highly detailed, cute, family‑friendly Nintendo‑themed collectibles that bring characters to life in real life and provide in‑game extras across multiple systems. I value realistic craftsmanship, character authenticity, and non‑violent, wholesome content. I dislike violent or overly mature games and prefer family‑friendly experiences.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      16.38,
+      59.26
+    ],
+    "Current Needs": {
+      "product_name": "Collectible Figure",
+      "attribute_count": 7,
+      "precise_attributes": {
+        "Material": {
+          "description": "plastic",
+          "weight": 0.2
+        },
+        "Dimensions": {
+          "description": "4.5 x 2.5 x 2.5 inches",
+          "weight": 0.18
+        },
+        "Weight": {
+          "description": "0.5 pounds",
+          "weight": 0.15
+        },
+        "Language": {
+          "description": "Japanese",
+          "weight": 0.13
+        },
+        "Color": {
+          "description": "red",
+          "weight": 0.12
+        },
+        "Packaging": {
+          "description": "original packaging included",
+          "weight": 0.12
+        },
+        "Region compatibility": {
+          "description": "region free",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a high-quality, authentic collectible figure with original packaging, region-free compatibility, and Japanese language support, matching the Dr. Mario amiibo style."
+    },
+    "Purchase History": [
+      "B071K9MTPY",
+      "B016XIA2FK",
+      "B011I4APHY",
+      "B071D523Z9",
+      "B09VYJWTDN",
+      "B071D523Z9",
+      "B0118GJKIW"
+    ],
+    "Last Bought Item": "B011I4AQWI"
+  },
+  {
+    "user_id": "AF4GOH53GNCDGAGNGQZORZFBD5RQ",
+    "user_idx": 93,
+    "review_cnt": 8,
+    "Preference": "I generally prefer high‑quality, fun, action‑packed games that are part of a larger franchise or collection, with multiple expansions or a full series, and I enjoy immersive, cinematic experiences.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      6.99,
+      25.04
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Number of Locations": {
+          "description": "50 unique locations",
+          "weight": 0.35
+        },
+        "Number of Weapons": {
+          "description": "6 distinct weapons",
+          "weight": 0.25
+        },
+        "Number of Multiplayer Modes": {
+          "description": "1 multiplayer mode",
+          "weight": 0.2
+        },
+        "Number of Ships": {
+          "description": "1 ship",
+          "weight": 0.15
+        },
+        "Release Year": {
+          "description": "2013",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for another immersive, open-world adventure with rich exploration and multiplayer fun."
+    },
+    "Purchase History": [
+      "B01KK2NFU4",
+      "B074MMGR8F",
+      "B014R4KYMS",
+      "B00HM1XPN4",
+      "B013HMN66M",
+      "B00HGLLRV2",
+      "B00J5C3Z10"
+    ],
+    "Last Bought Item": "B00BN5T30E"
+  },
+  {
+    "user_id": "AFVQFT7ZN37LWO6GVF26ASNWUQ6Q",
+    "user_idx": 94,
+    "review_cnt": 16,
+    "Preference": "I generally prefer games that offer expansive, creative gameplay with high freedom, good graphics, and value for money—especially when on sale. I enjoy multiplayer and online features, and I appreciate titles that provide learning tools or educational value. I tend to dislike buggy or poorly optimized games, and I’m wary of titles that feel overpriced or lack sufficient content.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      9.92,
+      24.97
+    ],
+    "Current Needs": {
+      "product_name": "Remote Control",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Button Layout": {
+          "description": "D-pad, A, B, X, Y, numeric buttons",
+          "weight": 0.35
+        },
+        "Backlighting": {
+          "description": "Motion-activated backlighting",
+          "weight": 0.25
+        },
+        "Texture": {
+          "description": "Soft rubberized texture",
+          "weight": 0.15
+        },
+        "TV Control Buttons": {
+          "description": "Volume, channel, mute controls",
+          "weight": 0.15
+        },
+        "Battery Type": {
+          "description": "2 AAA batteries",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a versatile, responsive gaming console remote with intuitive controls and convenient TV functions, prioritizing ergonomic button layout and clear backlighting for nighttime use."
+    },
+    "Purchase History": [
+      "B0013RATNM",
+      "B001SEQWXQ",
+      "B000N5Z2L4",
+      "B0053BCO00",
+      "B003O6E800",
+      "B002I092MM",
+      "B07HYW4XMP",
+      "B0099OUMAQ",
+      "B002TK1Q3Y",
+      "B07DPK5NPD",
+      "B00DB2BI8M",
+      "B00KIFM28A",
+      "B00KTORA0K",
+      "B07WZS4CTC",
+      "B00DB2BI8M"
+    ],
+    "Last Bought Item": "B01GOK34SO"
+  },
+  {
+    "user_id": "AEPOFH4MIESDZJXNU4XZ5OERPXAA",
+    "user_idx": 95,
+    "review_cnt": 6,
+    "Preference": "I generally prefer games that are fun, enjoyable, and engaging, often featuring adventure, puzzles, and multiplayer options. I appreciate titles that provide a good overall experience and are suitable as gifts. I have not expressed any strong dislikes in the reviews provided.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      26.44,
+      67.27
+    ],
+    "Current Needs": {
+      "product_name": "Video Game",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Platform": {
+          "description": "Must be playable on Sony PSP.",
+          "weight": 0.5
+        },
+        "Genre": {
+          "description": "Must be a skateboarding game.",
+          "weight": 0.3
+        },
+        "Release Year": {
+          "description": "Must have been released in 2007.",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Looking for a new skateboarding experience on handheld consoles, likely seeking realistic gameplay and varied missions."
+    },
+    "Purchase History": [
+      "B0009XSMNA",
+      "B003QP30OO",
+      "B0009EK534",
+      "B0000DI6BB",
+      "B001ELJECE"
+    ],
+    "Last Bought Item": "B000GAC2I2"
+  },
+  {
+    "user_id": "AFXYZGPP646R4EHD4WEYB3V564GQ",
+    "user_idx": 96,
+    "review_cnt": 6,
+    "Preference": "I generally prefer immersive, high‑stakes action experiences that feature advanced technology, cinematic storytelling, and cooperative gameplay. I value games that deliver cutting‑edge graphics, realistic combat mechanics, and a sense of urgency or global stakes. I have no recurring dislikes; all reviewed items met or exceeded my expectations for quality and excitement.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      17.15,
+      39.5
+    ],
+    "Current Needs": {
+      "product_name": "Racing Game",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Number of Cars": {
+          "description": "350+ cars",
+          "weight": 0.35
+        },
+        "Game Modes": {
+          "description": "4-player online co-op",
+          "weight": 0.3
+        },
+        "Platform": {
+          "description": "Xbox One",
+          "weight": 0.25
+        },
+        "Open World Location": {
+          "description": "Australia",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a new racing adventure with many cars, online multiplayer, and an expansive open world on Xbox One."
+    },
+    "Purchase History": [
+      "B003XF2SYK",
+      "B008VQ8HBO",
+      "B002BSH3KE",
+      "B0088TN5FM",
+      "B07WDGB9P5"
+    ],
+    "Last Bought Item": "B01GW3LRD2"
+  },
+  {
+    "user_id": "AH2QTWYHUUR7D6I6ZCNYSR4XACBQ",
+    "user_idx": 97,
+    "review_cnt": 16,
+    "Preference": "I generally prefer products that are functional, well‑made, and offer good value. I enjoy games that are creative, imaginative, and replayable, especially those with strong story or multiplayer elements. Convenience, portability, and ease of use are important to me. I dislike items that are buggy, non‑functional, or have poor online support, and I’m disappointed when essential accessories are not included with the system.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      14.02,
+      55.12
+    ],
+    "Current Needs": {
+      "product_name": "Desk Mount",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Assembly Time": {
+          "description": "Approximately 30 minutes to assemble and mount",
+          "weight": 0.35
+        },
+        "Material": {
+          "description": "Aluminum body frame",
+          "weight": 0.3
+        },
+        "Adjustment Range": {
+          "description": "Adjustable from -30 to +30 degrees",
+          "weight": 0.2
+        },
+        "Clamp Force": {
+          "description": "91N force clamp",
+          "weight": 0.1
+        },
+        "Finish": {
+          "description": "Anodized surface",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a sturdy, easy-to-install desk mount that supports heavy flight sim controllers and offers smooth adjustment for an immersive cockpit experience."
+    },
+    "Purchase History": [
+      "B001EYUNYY",
+      "B000RC51Q4",
+      "B002B1TDV8",
+      "B003LJSJXW",
+      "B00LV8HZH6",
+      "B00L59D9HG",
+      "B00BGAA3S2",
+      "B00PGLFZIA",
+      "B009AOFNU4",
+      "B00Z9TJHEC",
+      "B001CXWN8Q",
+      "B013J4LA66",
+      "B01IANW08I",
+      "B06X3WTK4X",
+      "B06Y2FNRQP"
+    ],
+    "Last Bought Item": "B07KJCC4Q7"
+  },
+  {
+    "user_id": "AGMXTCJYJAYKEIDLXK3R5DZWOZRA",
+    "user_idx": 98,
+    "review_cnt": 6,
+    "Preference": "I generally prefer portable, battery‑long, and affordable devices that offer practical features such as easy charging, pause/resume, and useful accessories. I value functional cameras and controllers, and I enjoy gameplay that is engaging even if graphics are modest. I dislike when a product requires extra steps or internet access to unlock features, or when it lacks conveniences such as low‑light camera performance or glow lighting.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      15.07,
+      22.72
+    ],
+    "Current Needs": {
+      "product_name": "Controller Charger",
+      "attribute_count": 6,
+      "precise_attributes": {
+        "Number of Ports": {
+          "description": "4 simultaneous charging slots",
+          "weight": 0.4
+        },
+        "Play Time per Battery": {
+          "description": "25 hours of playtime per battery",
+          "weight": 0.2
+        },
+        "Power Cable Length": {
+          "description": "6 feet power cable",
+          "weight": 0.15
+        },
+        "Battery Type Compatibility": {
+          "description": "NiMH rechargeable batteries",
+          "weight": 0.15
+        },
+        "Color Options Count": {
+          "description": "4 color options",
+          "weight": 0.05
+        },
+        "Grip Material": {
+          "description": "Rubberized grip for better hold",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a versatile controller charging solution that supports multiple devices, offers long battery life, and features a durable, comfortable design."
+    },
+    "Purchase History": [
+      "B002I096AA",
+      "B004EW2PC6",
+      "B005NJVQ60",
+      "B008U2XJNA",
+      "B008U2XGUQ"
+    ],
+    "Last Bought Item": "B00DOD52QW"
+  },
+  {
+    "user_id": "AGY2HRYNTH35UB3TD4YII3R5LOAA",
+    "user_idx": 99,
+    "review_cnt": 24,
+    "Preference": "I generally prefer games that are fun, challenging, and well-crafted, with good graphics, sound, and story, and that offer replayability and unique gameplay. I dislike games that are buggy, glitchy, low quality, repetitive, lacking depth, or have poor controls or low value.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      26.85,
+      49.99
+    ],
+    "Current Needs": {
+      "product_name": "Video Game Collector Edition",
+      "attribute_count": 7,
+      "precise_attributes": {
+        "Included Extras": {
+          "description": "4 physical items: sticker sheets, a 3D keychain, trading cards, and a special box",
+          "weight": 0.25
+        },
+        "Collector Value": {
+          "description": "High collector value due to limited edition packaging and exclusive collectibles",
+          "weight": 0.2
+        },
+        "Difficulty Balance": {
+          "description": "Balanced difficulty that matches the original game’s challenge level",
+          "weight": 0.15
+        },
+        "Graphics Quality": {
+          "description": "HD graphics with updated visuals",
+          "weight": 0.15
+        },
+        "Control Responsiveness": {
+          "description": "Improved control responsiveness for smoother gameplay",
+          "weight": 0.1
+        },
+        "Edition Type": {
+          "description": "Collector's Edition with special packaging",
+          "weight": 0.1
+        },
+        "Physical Media Format": {
+          "description": "Game cartridge format",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a high-quality, collectible physical game that faithfully recreates a classic platformer with balanced difficulty, enhanced graphics, and valuable bonus items."
+    },
+    "Purchase History": [
+      "B08GR4SWCM",
+      "B08GLMDQJN",
+      "B08F5TV8X7",
+      "B08CJ2SX9T",
+      "B09JJGRNN3",
+      "B09TWW9VQX",
+      "B09W94TCF6",
+      "B09V1K5GNV",
+      "B08HF7H7BS",
+      "B0CCBS58VL",
+      "B0B9R3DDXD",
+      "B09P2B6VSS",
+      "B0BQPXQ1JP",
+      "B096TTDMLX",
+      "B09MR23FYM",
+      "B09G6K3WHD",
+      "B08TS8LYHB",
+      "B0B1NR1YYX",
+      "B09J4PC3G2",
+      "B0B3NK4Y33",
+      "B0B7FMVDXZ",
+      "B0B4GP2XQQ",
+      "B09VD39NDS"
+    ],
+    "Last Bought Item": "B0BK2W68YS"
+  }
+]

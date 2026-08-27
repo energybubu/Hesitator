@@ -1,0 +1,8 @@
+qdrant_db/
+__pycache__/
+trees/
+.pytest_cache/
+.coverage
+.env
+.vscode/
+results/

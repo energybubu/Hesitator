@@ -1,0 +1,5217 @@
+[
+  {
+    "user_id": "AFZUK3MTBIBEDQOPAK3OATUOUKLA",
+    "user_idx": 0,
+    "review_cnt": 15,
+    "Preference": "I generally prefer classic, family‑friendly entertainment that offers strong storytelling, engaging characters, and high production values such as vivid special effects or memorable music. I value content that can be streamed or downloaded to any device, avoiding the need for physical media, and I appreciate films that are suitable for a wide age range, including my grandchildren. I enjoy action and adventure with clear stakes, as well as heartfelt dramas that feature relatable, well‑acted protagonists. I tend to dislike works that feel derivative, lack originality, or have weak plots, as well as content that is overly complex or too short to develop its ideas fully. Overall, I gravitate toward well‑crafted, accessible stories that can be enjoyed repeatedly and shared with family, while steering clear of low‑quality or unoriginal offerings.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      14.99,
+      26.22
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Genre": {
+          "description": "Action, Thriller, Drama, Adventure",
+          "weight": 0.5
+        },
+        "Runtime": {
+          "description": "92 minutes",
+          "weight": 0.25
+        },
+        "Format": {
+          "description": "UHD",
+          "weight": 0.15
+        },
+        "Rating": {
+          "description": "R",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for an engaging, high-energy film with strong storytelling and dynamic action sequences, avoiding predictable plots and excessive CGI."
+    },
+    "Purchase History": [
+      "B00NXPGVU2",
+      "B018HIZSIA",
+      "B00906FN2K",
+      "B009CGKW10",
+      "B00HMDD0VO",
+      "B00995118C",
+      "B079LVS8NH",
+      "B01N9OSWU1",
+      "B07WNYJV6C",
+      "B009EEQO08",
+      "B00BHU9CCO",
+      "B00901SNW2",
+      "B015SKC7KW",
+      "B0B5W6R5KW"
+    ],
+    "Last Bought Item": "B0B6NHYWP9"
+  },
+  {
+    "user_id": "AG7ZARYS7FRD6IELOUEOFC7HGPMQ",
+    "user_idx": 1,
+    "review_cnt": 5,
+    "Preference": "I generally prefer well-acted, visually engaging, and humorously entertaining content that is thoughtfully paced and deep, and I tend to dislike rushed or shallow storytelling.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      7.99,
+      7.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 6,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "104 minutes",
+          "weight": 0.25
+        },
+        "MPAA Rating": {
+          "description": "PG-13",
+          "weight": 0.2
+        },
+        "Format": {
+          "description": "DVD",
+          "weight": 0.2
+        },
+        "IMDb Rating": {
+          "description": "6.4",
+          "weight": 0.15
+        },
+        "Release Year": {
+          "description": "2012",
+          "weight": 0.1
+        },
+        "X-Ray": {
+          "description": "Includes X-Ray feature",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a family-friendly drama film with engaging storytelling and convenient DVD features for an enjoyable viewing experience."
+    },
+    "Purchase History": [
+      "B006O5Y0SS",
+      "B001D7TW8U",
+      "B001EJTQK6",
+      "B004GWL3FE"
+    ],
+    "Last Bought Item": "B007SSEU9O"
+  },
+  {
+    "user_id": "AHV3V3SLT35QHQX3NQOFUDBNV2RQ",
+    "user_idx": 2,
+    "review_cnt": 6,
+    "Preference": "I generally prefer humor that is bold and adult‑oriented, with strong comedic performances and a good cast, especially in movies or shows that feature action, heroism, or a sweet storyline that resolves positively. I enjoy content that is entertaining for a group or family setting, but I tend to dislike excessive or extreme language and content that is too explicit for younger audiences.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      22.19,
+      29.99
+    ],
+    "Current Needs": {
+      "product_name": "TV Series",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Target Age Group": {
+          "description": "13+",
+          "weight": 0.35
+        },
+        "Genre": {
+          "description": "Science Fiction, Drama, Action, Adventure",
+          "weight": 0.25
+        },
+        "Number of Episodes": {
+          "description": "22 episodes",
+          "weight": 0.2
+        },
+        "Rating": {
+          "description": "IMDb 7.5",
+          "weight": 0.15
+        },
+        "Release Year": {
+          "description": "2009",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a family-friendly TV series with engaging action and drama suitable for teens and younger viewers."
+    },
+    "Purchase History": [
+      "B00H9UYLKY",
+      "B0060V1WJ6",
+      "B00IKP5XNQ",
+      "B00EY7YKQK",
+      "B00M7UU91Q"
+    ],
+    "Last Bought Item": "B001G50QCK"
+  },
+  {
+    "user_id": "AEYE3LSUHQEX6BWG224MKVXX6XZQ",
+    "user_idx": 3,
+    "review_cnt": 9,
+    "Preference": "I generally prefer well-crafted, entertaining stories that are family-friendly, adventurous, or clever, with clear emotional beats or true-to-life drama, and I appreciate humor without profanity. I tend to avoid slow pacing, overly dark or morally ambiguous narratives, and heavy political or deeply complex themes.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      6.49,
+      12.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Genre": {
+          "description": "Comedy, Drama",
+          "weight": 0.4
+        },
+        "Runtime": {
+          "description": "1h 41min",
+          "weight": 0.25
+        },
+        "Rating": {
+          "description": "7.1",
+          "weight": 0.2
+        },
+        "MPAA Rating": {
+          "description": "PG",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for a heartfelt comedy‑drama that resonates emotionally and offers a similar vibe."
+    },
+    "Purchase History": [
+      "B01N9OSWU1",
+      "B01NBH6H8M",
+      "B0916PSH18",
+      "B006CO5J6I",
+      "B09DJ6HM8C",
+      "B09GR3G9JY",
+      "B007UQQ402",
+      "B09NS1B45H"
+    ],
+    "Last Bought Item": "B003UJ02K6"
+  },
+  {
+    "user_id": "AHH7JJFUFBWTGVPV6LZAD3LV5AQQ",
+    "user_idx": 4,
+    "review_cnt": 5,
+    "Preference": "I generally prefer engaging, story‑driven movies that offer strong character connections, emotional depth, and good value for money. I enjoy superhero and action films with compelling narratives, appreciate well‑told stories even if the visual effects are not perfect, and I like content that I can rewatch and that feels worthwhile at a reasonable price. I am less enthusiastic about generic or average fantasy stories that don’t offer a strong emotional or narrative hook.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      8.99,
+      20.49
+    ],
+    "Current Needs": {
+      "product_name": "Documentary",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "1 hour 29 minutes",
+          "weight": 0.5
+        },
+        "Rating": {
+          "description": "PG-13",
+          "weight": 0.3
+        },
+        "Year": {
+          "description": "2021",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Looking for insightful, emotionally resonant films that explore real-life stories and human experiences, especially those highlighting personal journeys and cultural backgrounds."
+    },
+    "Purchase History": [
+      "B00GK5WKFM",
+      "B07PPK1BXZ",
+      "B09LP27BW3",
+      "B009EEOM7K"
+    ],
+    "Last Bought Item": "B09NSGJ52S"
+  },
+  {
+    "user_id": "AHU2GG5RF6YAEWUFNLH3QH5RHDNQ",
+    "user_idx": 5,
+    "review_cnt": 21,
+    "Preference": "I generally prefer high‑quality, entertaining content that is clear and engaging, especially family‑friendly shows or movies with strong action or sci‑fi elements that I can rewatch or purchase again. I dislike low‑quality or poorly received titles, especially those that feel like a waste of money or lack key actors I enjoy.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      14.99,
+      14.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "2 hours 23 minutes",
+          "weight": 0.4
+        },
+        "IMDb Rating": {
+          "description": "6.8",
+          "weight": 0.3
+        },
+        "Release Year": {
+          "description": "2018",
+          "weight": 0.2
+        },
+        "MPAA Rating": {
+          "description": "PG-13",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a recent, moderately rated action-adventure film suitable for family viewing."
+    },
+    "Purchase History": [
+      "B005C2UCV8",
+      "B00A2KJN4W",
+      "B005RUUUAI",
+      "B003B4QZPQ",
+      "B00ARN0XGG",
+      "B005YVNFLG",
+      "B008Y6OQSO",
+      "B003EVWDR0",
+      "B00YGO1FQE",
+      "B0031O471K",
+      "B00WG1B1CW",
+      "B00NTT3286",
+      "B004R0WUMA",
+      "B004NS6XJM",
+      "B00LLHKCZ4",
+      "B01MRWUGPA",
+      "B01HDR2AOG",
+      "B01IG0G9G4",
+      "B009ZRCGVU",
+      "B07KMJ38NX"
+    ],
+    "Last Bought Item": "B07PPK1BXZ"
+  },
+  {
+    "user_id": "AHBCXD3IW2OEP3JZXKKEWCAQWYRQ",
+    "user_idx": 6,
+    "review_cnt": 25,
+    "Preference": "I generally prefer movies that are fast‑paced, high‑energy, and keep me guessing. I enjoy strong action sequences, good special effects, and solid performances, especially when a familiar franchise gets a fresh, suspenseful twist. I also appreciate humor and well‑crafted storytelling. I’m less drawn to films that feel too long, slow, or rely on predictable tropes, and I dislike over‑exposition or repetitive character types.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      9.99,
+      26.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Genre": {
+          "description": "Science Fiction, Suspense, Horror",
+          "weight": 0.4
+        },
+        "Runtime": {
+          "description": "106 minutes",
+          "weight": 0.3
+        },
+        "IMDb Rating": {
+          "description": "6.6",
+          "weight": 0.2
+        },
+        "Format": {
+          "description": "X-Ray HDR UHD R",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Seeking a horror thriller with a 70s feel, similar runtime, and comparable genre mix, aiming for a straightforward, atmospheric film."
+    },
+    "Purchase History": [
+      "B008ODZOI8",
+      "B00B4GO4EM",
+      "B00IXDZPWY",
+      "B00HYTNBU6",
+      "B00NW8K0RA",
+      "B00K1WIN7O",
+      "B00N1QITDA",
+      "B00NTT27YQ",
+      "B00MN680R4",
+      "B00T484DKC",
+      "B00RVBY8KO",
+      "B012FJ3096",
+      "B013JPD8ZG",
+      "B018SSYENE",
+      "B01G7TXCMK",
+      "B01IURHTBC",
+      "B01LQ5YG16",
+      "B019YHGHX8",
+      "B06Y1H48K7",
+      "B01M32TSOS",
+      "B075Z7VTW4",
+      "B01LR15OWO",
+      "B076T9RS5F",
+      "B07J2TBSTX"
+    ],
+    "Last Bought Item": "B09J1LVQY6"
+  },
+  {
+    "user_id": "AHPOHKN4PU4W3V5PGFL7AGTAD2AA",
+    "user_idx": 7,
+    "review_cnt": 10,
+    "Preference": "I generally prefer high‑budget disaster and sci‑fi movies that feature realistic acting, strong family themes, and impressive CGI, as well as light‑hearted, campy comedies that rely on clever humor and good chemistry. I enjoy shows with complex, nuanced plots and thoughtful character development, and I appreciate diverse settings that go beyond stereotypes. I tend to dislike overlong or plot‑hole‑laden films, weak acting or chemistry, stale reality‑TV drama, and overly silly or over‑the‑top storylines.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      13.99,
+      13.99
+    ],
+    "Current Needs": {
+      "product_name": "Action Figure",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Scale": {
+          "description": "1:6 scale to match the Ark ship's size",
+          "weight": 0.3
+        },
+        "Articulation points": {
+          "description": "15 articulation points for dynamic poses",
+          "weight": 0.25
+        },
+        "Material": {
+          "description": "High-quality plastic for durability",
+          "weight": 0.2
+        },
+        "Color scheme": {
+          "description": "Navy blue and white to match the Ark ship",
+          "weight": 0.15
+        },
+        "Height": {
+          "description": "12 inches tall for display prominence",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a highly detailed, collectible figure that captures the epic design and dynamic action of the film's Ark ships, suitable for display or play."
+    },
+    "Purchase History": [
+      "B00YGO1FQE",
+      "B019D68LXO",
+      "B01EXR5LAE",
+      "B005XN2ZUC",
+      "B000U63ZDS",
+      "B07FMBF47N",
+      "B01L3GMJG2",
+      "B074HNFD95",
+      "B000NDMRCS"
+    ],
+    "Last Bought Item": "B0035FQ1UU"
+  },
+  {
+    "user_id": "AFGLFLHKZQI35Z7UIJWNUCTFSGXQ",
+    "user_idx": 8,
+    "review_cnt": 5,
+    "Preference": "I generally prefer well-acted, musically engaging productions that stay true to the original story, with rich, informative content and compelling, authentic narratives that educate and entertain.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      15.79,
+      15.79
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "1 hour 35 minutes",
+          "weight": 0.35
+        },
+        "Rating": {
+          "description": "PG-13",
+          "weight": 0.25
+        },
+        "Release Year": {
+          "description": "2016",
+          "weight": 0.2
+        },
+        "Genre": {
+          "description": "Drama, Biography, Thriller",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for a compelling, inspiring film about real-life heroism with a moderate runtime and family-friendly rating."
+    },
+    "Purchase History": [
+      "B00ISJSPXY",
+      "B00V4JKT52",
+      "B00KY9AU8Y",
+      "B08DTS7JZQ"
+    ],
+    "Last Bought Item": "B01LW32XQV"
+  },
+  {
+    "user_id": "AEXF4PIJ3NXV3F4X6G4OLL2GNDFQ",
+    "user_idx": 9,
+    "review_cnt": 13,
+    "Preference": "I generally prefer films that are thoughtfully crafted, with strong writing, acting, and direction, and that use cinematography, music, and visual design to create an immersive, emotionally resonant experience. I enjoy stories that are intelligent, subtle, realistic, and that earn their thrills rather than rely on cheap scares or special effects. I value high production quality and clear presentation, and I dislike films that suffer from poor technical quality, distortion, or wasted money.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      9.99,
+      9.99
+    ],
+    "Current Needs": {
+      "product_name": "Self-Help Book",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Publication Year": {
+          "description": "Published within the last 5 years",
+          "weight": 0.4
+        },
+        "Page Count": {
+          "description": "200-300 pages",
+          "weight": 0.3
+        },
+        "Format": {
+          "description": "Hardcover",
+          "weight": 0.2
+        },
+        "Language": {
+          "description": "English",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a recent, comprehensive guide on managing bipolar disorder, preferably in a durable hardcover format."
+    },
+    "Purchase History": [
+      "B01GDH9WLG",
+      "B07BCZBJZF",
+      "B07H7CTNZ3",
+      "B07BPFB594",
+      "B07N41FKST",
+      "B07B4N19NX",
+      "B07CK21ZDZ",
+      "B07GQ67X5H",
+      "B08NSHKQ8F",
+      "B000GOUMPI",
+      "B09HNMD396",
+      "B09KJ8KNVF"
+    ],
+    "Last Bought Item": "B08CGVP4R5"
+  },
+  {
+    "user_id": "AFT6CEYQQYJYW2ZZH5ESK4F5UC7Q",
+    "user_idx": 10,
+    "review_cnt": 5,
+    "Preference": "I generally prefer stories that are clear, clean, and emotionally engaging—whether they’re simple love stories or crime dramas with balanced action. I value believable, relatable characters, good writing, and a pace that allows me to rewatch and enjoy the narrative. I’m drawn to spy or procedural shows that focus on character development and realistic, well‑executed plotlines. I tend to dislike content that is overly explicit, involving excessive sex, drugs, or alcohol, as well as stories that feel too dark or obsessive. Additionally, I’m put off by unrealistic or sloppy execution of covert operations, preferring a more credible approach to suspense and intrigue.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      9.99,
+      24.74
+    ],
+    "Current Needs": {
+      "product_name": "Streaming Device",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Resolution": {
+          "description": "4K Ultra HD",
+          "weight": 0.35
+        },
+        "Wi-Fi Standard": {
+          "description": "Wi-Fi 6",
+          "weight": 0.25
+        },
+        "Storage Capacity": {
+          "description": "8GB internal storage",
+          "weight": 0.2
+        },
+        "Remote Control Type": {
+          "description": "Voice-enabled remote",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Looking for a device to stream high-quality spy drama content with reliable connectivity and convenient control."
+    },
+    "Purchase History": [
+      "B00KW28CME",
+      "B00SH03SEK",
+      "B00IAXZ4XM",
+      "B00646UYSM"
+    ],
+    "Last Bought Item": "B00DZKQRKE"
+  },
+  {
+    "user_id": "AHQUSMRY7LHRNOXURSWYC7N7WH7Q",
+    "user_idx": 11,
+    "review_cnt": 5,
+    "Preference": "I generally prefer adventure and fantasy stories with immersive, nostalgic elements, especially Disney or Pirates, and I enjoy humor that feels natural and not forced. I dislike content that relies heavily on profanity, sexual references, disjointed plots, or forced comedy, and I prefer stories that are coherent and engaging without filler.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 4
+    },
+    "Expected Price Range": [
+      9.99,
+      24.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Genre": {
+          "description": "Comedy, Drama, Fantasy",
+          "weight": 0.4
+        },
+        "Runtime": {
+          "description": "1 hour 34 minutes",
+          "weight": 0.15
+        },
+        "Rating": {
+          "description": "PG-13",
+          "weight": 0.25
+        },
+        "Release Year": {
+          "description": "2022",
+          "weight": 0.1
+        },
+        "Format": {
+          "description": "X-Ray UHD",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a well-crafted comedy with engaging plot and solid humor, preferably recent and in high-definition format."
+    },
+    "Purchase History": [
+      "B000MD843U",
+      "B00Z9O0HYG",
+      "B071LJ2C26",
+      "B01N334AWZ"
+    ],
+    "Last Bought Item": "B0B72N8Q6D"
+  },
+  {
+    "user_id": "AHJYOD56GVUHGUW6NV4US7JR6NDA",
+    "user_idx": 12,
+    "review_cnt": 23,
+    "Preference": "I generally prefer shows that blend humor with creative or quirky elements, value strong character dynamics, and appreciate balanced storytelling over excessive weirdness or plot holes. I enjoy family‑friendly or wholesome content, good special effects for younger audiences, and narratives that handle sensitive topics with nuance. I dislike overly convoluted plots, gratuitous weirdness, and harsh or mean‑judging commentary.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      9.99,
+      24.45
+    ],
+    "Current Needs": {
+      "product_name": "Streaming Service",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Monthly Cost": {
+          "description": "Monthly subscription fee in USD",
+          "weight": 0.35
+        },
+        "Content Library Size": {
+          "description": "Total number of titles available",
+          "weight": 0.25
+        },
+        "HD Availability": {
+          "description": "Availability of 1080p/4K playback",
+          "weight": 0.2
+        },
+        "Offline Download": {
+          "description": "Option to download content for offline viewing",
+          "weight": 0.15
+        },
+        "Simultaneous Streams": {
+          "description": "Number of devices that can stream simultaneously",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Seeking a budget-friendly streaming platform with a vast library, high-definition options, and convenient offline viewing for multiple devices."
+    },
+    "Purchase History": [
+      "B00X5G1DFC",
+      "B07VNHCRX2",
+      "B07RXFXB3X",
+      "B07HMFRLKB",
+      "B004YLCI74",
+      "B006Z1GOC6",
+      "B00P4WED8O",
+      "B006MWMELI",
+      "B01HU4QX40",
+      "B000WDS04I",
+      "B00J1ZWX0K",
+      "B08F3Z78XL",
+      "B08MBXM47F",
+      "B006PT1ZG8",
+      "B019FXKNUE",
+      "B01N16Y2NI",
+      "B08THXX69N",
+      "B00QF1LDZY",
+      "B092ZRLD19",
+      "B08L5HQ3RY",
+      "B00VPZQG0C",
+      "B01GPFNIP2"
+    ],
+    "Last Bought Item": "B0B5N6LDVX"
+  },
+  {
+    "user_id": "AGWIU2DVVALEVN4DNKJ5CIBFU4JQ",
+    "user_idx": 13,
+    "review_cnt": 111,
+    "Preference": "I generally prefer content that blends humor with heartfelt family or romantic themes, often set against travel or historical/political backdrops. I enjoy action and thriller elements that feel realistic, and I appreciate visually striking or calming scenes. I tend to dislike material that lacks humor or fails to hold my attention, especially if it feels unmemorable or too serious without engaging elements.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      7.99,
+      13.54
+    ],
+    "Current Needs": {
+      "product_name": "Car GPS",
+      "attribute_count": 6,
+      "precise_attributes": {
+        "GPS Accuracy": {
+          "description": "Maximum positional error of ±3 meters",
+          "weight": 0.35
+        },
+        "Connectivity": {
+          "description": "Supports Bluetooth and Wi‑Fi for real‑time updates",
+          "weight": 0.25
+        },
+        "Screen Size": {
+          "description": "7‑inch diagonal display",
+          "weight": 0.2
+        },
+        "Display Resolution": {
+          "description": "800 x 480 pixels",
+          "weight": 0.1
+        },
+        "Battery Life": {
+          "description": "8 hours of continuous operation",
+          "weight": 0.05
+        },
+        "Map Update Frequency": {
+          "description": "Monthly map refreshes",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a reliable navigation device that offers accurate positioning, robust connectivity, and a clear display to enhance driving safety and convenience."
+    },
+    "Purchase History": [
+      "B000GT6O6O",
+      "B00ZW45TG4",
+      "B00F88GRSS",
+      "B019YHGHX8",
+      "B01KGRRXX8",
+      "B0733Y1TSM",
+      "B00XZ01E84",
+      "B010D60D3E",
+      "B008NWS8BU",
+      "B0765NR8MJ",
+      "B079SXXPRW",
+      "B00101XO1K",
+      "B06XWHFY5V",
+      "B00IA56DR6",
+      "B076HW35HD",
+      "B07CJR9D47",
+      "B01N07GSE0",
+      "B00MZN0BGI",
+      "B00KG2P7SM",
+      "B00HI48MU6",
+      "B000RVK3QS",
+      "B07361KW18",
+      "B079XZPTZX",
+      "B07KK4P7S6",
+      "B07H5SKXGX",
+      "B00FJTWK0U",
+      "B01H8AKTO6",
+      "B003PW12CK",
+      "B0088TP4ME",
+      "B07GZGC1XP",
+      "B07MWRX5KN",
+      "B005CNFC7G",
+      "B07NJ2CVXZ",
+      "B001TFK7M6",
+      "B07KFRWCTL",
+      "B01KU8J15G",
+      "B01MQH3MUU",
+      "B0763XZ367",
+      "B00X5FWTQU",
+      "B07NQVYYBQ",
+      "B07M6SH23K",
+      "B07HCT6B6C",
+      "B07DD16KB4",
+      "B07QC4R29X",
+      "B07SRW54YX",
+      "B079JZS4WS",
+      "B00X5FZ03Y",
+      "B07RD5JK3S",
+      "B0035FQ1UU",
+      "B000MF87P8",
+      "B003K05DQS",
+      "B00T9DLEZY",
+      "B079ZJPTQN",
+      "B07QPVMBLK",
+      "B001HMNEHG",
+      "B000VCLGBY",
+      "B000I8G5D0",
+      "B00819QUUQ",
+      "B000I9X4WY",
+      "B07Z8FDBPC",
+      "B001Q2U5B0",
+      "B000I8G58K",
+      "B00N4QLPIS",
+      "B009M1AA6W",
+      "B077KCFCXQ",
+      "B082M39WXN",
+      "B0814P841M",
+      "B00845PT18",
+      "B0844J5D4S",
+      "B000I9YXWE",
+      "B07HJPZTY1",
+      "B07VTRH6MM",
+      "B00GH1JJ0I",
+      "B00DR98H4C",
+      "B004128PFU",
+      "B07KCMN2Q9",
+      "B00I7SZZAW",
+      "B00ST1P4SU",
+      "B07FK176Y3",
+      "B07H3CLSVZ",
+      "B004LHH50G",
+      "B00ESNKFXM",
+      "B00X5FY7TC",
+      "B07M6MD1R6",
+      "B08CVSR32D",
+      "B08DSB6XJ7",
+      "B008AJP3FA",
+      "B01LYLQUNP",
+      "B07SJRJZC4",
+      "B004DCI1FM",
+      "B08VVJXF27",
+      "B08644BP1M",
+      "B002R5HR70",
+      "B094DS9VLC",
+      "B004JOVMDC",
+      "B004ZGI18S",
+      "B01IURSP7O",
+      "B000TS5CJW",
+      "B099JWPRWN",
+      "B00E9U8PIG",
+      "B07732572R",
+      "B09FKQZP6H",
+      "B005DD7MAK",
+      "B07B84ZTYK",
+      "B08M9K6PP2",
+      "B0045FPOSY",
+      "B01LY33V45",
+      "B0754LQJ9S",
+      "B001L528A8",
+      "B00T6MVL4W"
+    ],
+    "Last Bought Item": "B001PRC5P0"
+  },
+  {
+    "user_id": "AERQKUC42AIM3JX6Y23MGP3AW2KQ",
+    "user_idx": 14,
+    "review_cnt": 7,
+    "Preference": "I generally prefer family‑friendly, adventure and sci‑fi movies that feature strong casting, humor, and a sense of continuity with beloved originals. I enjoy films that appeal to both kids and adults, especially those with larger‑than‑life action and sweet love stories. I tend to dislike sequels that fall short of the first in quality or character development, or that feel less engaging or cute than their predecessors.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      4.99,
+      12.49
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "IMDb Rating": {
+          "description": "6.8",
+          "weight": 0.3
+        },
+        "Rating": {
+          "description": "PG",
+          "weight": 0.25
+        },
+        "Format": {
+          "description": "X-Ray HDR UHD",
+          "weight": 0.2
+        },
+        "Runtime": {
+          "description": "101 minutes",
+          "weight": 0.15
+        },
+        "Release Year": {
+          "description": "2019",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for family-friendly sci‑fi spy adventures with humor and action."
+    },
+    "Purchase History": [
+      "B000LJAE3I",
+      "B01IG0G9G4",
+      "B01HPA6W9U",
+      "B01HDR2AOG",
+      "B07KPR7C1F",
+      "B07982JFJ9"
+    ],
+    "Last Bought Item": "B084ZM666Q"
+  },
+  {
+    "user_id": "AE7MDCJDCSJV3O2LQTBTE2TINKGA",
+    "user_idx": 15,
+    "review_cnt": 5,
+    "Preference": "I generally prefer well-researched, unbiased content presented with quick pacing and effective use of visuals, especially in historical or detective contexts. I appreciate subtle, non-traditional storytelling with memorable lines and strong, relatable characters. I dislike clichéd dialogue, shallow character development, poor writing or direction, and unengaging or loathsome protagonists.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      9.99,
+      24.45
+    ],
+    "Current Needs": {
+      "product_name": "TV Series",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Rating": {
+          "description": "7.6",
+          "weight": 0.4
+        },
+        "Language": {
+          "description": "English",
+          "weight": 0.2
+        },
+        "Target Age": {
+          "description": "18+",
+          "weight": 0.15
+        },
+        "Number of Episodes": {
+          "description": "8",
+          "weight": 0.15
+        },
+        "Runtime per Episode": {
+          "description": "60 minutes",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a suspenseful series with higher ratings, suitable for adults, in English, with a moderate episode count and standard runtime."
+    },
+    "Purchase History": [
+      "B00IOGY2BU",
+      "B00QL2CLBM",
+      "B004FWPXNS",
+      "B01JTOX6KS"
+    ],
+    "Last Bought Item": "B01DT1HBRG"
+  },
+  {
+    "user_id": "AF6R3LIPXBFWYQ4LORVCRLABXEYQ",
+    "user_idx": 16,
+    "review_cnt": 6,
+    "Preference": "I generally prefer suspenseful, action‑packed, believable sci‑fi and dramas featuring strong, morally clear heroes and well‑developed supporting characters. I value underrated or realistic content and dislike cheesy, over‑the‑top Hollywood tropes, poorly executed films, and shows that focus too much on a single antagonist or lack depth in other characters.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      9.99,
+      15.99
+    ],
+    "Current Needs": {
+      "product_name": "Streaming Device",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Resolution": {
+          "description": "4K Ultra HD",
+          "weight": 0.3
+        },
+        "Storage Capacity": {
+          "description": "32GB internal storage",
+          "weight": 0.25
+        },
+        "Processor Speed": {
+          "description": "1.8 GHz quad‑core",
+          "weight": 0.2
+        },
+        "Connectivity": {
+          "description": "Wi‑Fi 802.11ac, Bluetooth 5.0",
+          "weight": 0.15
+        },
+        "Ports": {
+          "description": "2x HDMI 2.0, 1x USB‑C",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Seeking a high‑performance streaming device with fast connectivity and ample storage for smooth, high‑quality entertainment."
+    },
+    "Purchase History": [
+      "B004PYWRQC",
+      "B002ELIWNU",
+      "B00C8PJ1A0",
+      "B009ZQJ0ME",
+      "B00APE1NZW"
+    ],
+    "Last Bought Item": "B002QNGKHQ"
+  },
+  {
+    "user_id": "AG2ZGWAGJOGZN22KZ6CHW62URNOQ",
+    "user_idx": 17,
+    "review_cnt": 6,
+    "Preference": "I generally prefer stories that feature well-developed, relatable characters, engaging and layered plots with twists, a blend of humor and emotional depth, and strong performances. I appreciate when romance and personal growth are woven naturally, and when music or musical elements enhance the experience. I tend to dislike when a character’s potential feels underexplored or when a plot element feels underdeveloped, but these are minor compared to the overall enjoyment.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      9.99,
+      24.45
+    ],
+    "Current Needs": {
+      "product_name": "Musical Theater DVD",
+      "attribute_count": 6,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "1 hour 58 minutes",
+          "weight": 0.3
+        },
+        "Audio Quality": {
+          "description": "Stereo",
+          "weight": 0.25
+        },
+        "Video Resolution": {
+          "description": "720p",
+          "weight": 0.2
+        },
+        "Format": {
+          "description": "DVD",
+          "weight": 0.1
+        },
+        "Subtitles": {
+          "description": "English",
+          "weight": 0.1
+        },
+        "Language": {
+          "description": "English",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a high-quality, immersive musical theater experience to enjoy repeatedly at home."
+    },
+    "Purchase History": [
+      "B00LCHF4CO",
+      "B010AHPD36",
+      "B01JTOX6KS",
+      "B00SWALKVI",
+      "B07JQDFD7N"
+    ],
+    "Last Bought Item": "B07H6J83GW"
+  },
+  {
+    "user_id": "AHJ5TFM6ZND5IW63763B63LOXRTA",
+    "user_idx": 18,
+    "review_cnt": 5,
+    "Preference": "I generally prefer emotionally resonant, family‑oriented stories that blend humor—often dark or satirical—with strong acting and a memorable soundtrack. I value films that explore complex relationships, personal growth, and social themes in a way that feels authentic and engaging. Conversely, I tend to dislike movies that are poorly received or described as awful, as they usually lack the depth, quality, or entertainment value I seek. Overall, I gravitate toward well‑crafted, heartfelt, and cleverly humorous narratives while steering clear of low‑quality or unengaging content.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      7.99,
+      16.79
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Format": {
+          "description": "X-Ray HDR UHD R",
+          "weight": 0.3
+        },
+        "Rating": {
+          "description": "IMDb 7.7",
+          "weight": 0.25
+        },
+        "Genre": {
+          "description": "Suspense, Horror, Tense, Terrifying",
+          "weight": 0.2
+        },
+        "Bonus Content": {
+          "description": "Alternate Ending, Deleted Scenes",
+          "weight": 0.15
+        },
+        "Release Year": {
+          "description": "2017",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a thrilling horror film with high-quality visuals and engaging storyline, preferably with extra scenes and strong critical reception."
+    },
+    "Purchase History": [
+      "B07893YKZL",
+      "B071G9RQWQ",
+      "B00F4PP30S",
+      "B07Z8L41JQ"
+    ],
+    "Last Bought Item": "B06Y1RG674"
+  },
+  {
+    "user_id": "AEZIW242EBVLBV24LA7FKYVN7YUQ",
+    "user_idx": 19,
+    "review_cnt": 5,
+    "Preference": "I generally prefer well-acted, well-written stories with complex characters, especially in period or fantasy settings, and dislike poorly written or annoying characters, miscasting, and conspiracy tropes.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      12.99,
+      14.39
+    ],
+    "Current Needs": {
+      "product_name": "Book",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Format": {
+          "description": "Hardcover",
+          "weight": 0.4
+        },
+        "Page Count": {
+          "description": "350 pages",
+          "weight": 0.3
+        },
+        "Language": {
+          "description": "English",
+          "weight": 0.2
+        },
+        "Publication Year": {
+          "description": "2015",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Seeking a hardcover edition of the original novel to enjoy the full story in a tangible format."
+    },
+    "Purchase History": [
+      "B005G48Y58",
+      "B087YPQ4XV",
+      "B08S6HQ35R",
+      "B09C4DY7BD"
+    ],
+    "Last Bought Item": "B079NQLR1L"
+  },
+  {
+    "user_id": "AFCSFZKOVEGBS5XDBPI5CDC22O5Q",
+    "user_idx": 20,
+    "review_cnt": 5,
+    "Preference": "I generally prefer well-crafted, engaging movies that tell inspiring or historical stories, often with a family-friendly tone, and I don't have strong dislikes.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      9.49,
+      15.79
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "112 minutes",
+          "weight": 0.4
+        },
+        "Release Year": {
+          "description": "2014",
+          "weight": 0.25
+        },
+        "Rating": {
+          "description": "5.9 on IMDb",
+          "weight": 0.2
+        },
+        "Format": {
+          "description": "X-Ray HDR UHD R",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Seeking a gripping suspense drama with contemporary production quality."
+    },
+    "Purchase History": [
+      "B00TYBD6VQ",
+      "B00V4JGNV6",
+      "B00YORA25I",
+      "B007AL0WUK"
+    ],
+    "Last Bought Item": "B00PJW38BW"
+  },
+  {
+    "user_id": "AF2DKRVU35DSYPLWWGS56WIXFIZA",
+    "user_idx": 21,
+    "review_cnt": 5,
+    "Preference": "I generally prefer good movies, especially action, adventure, and fantasy films, and I appreciate classic titles that have stood the test of time. I don't have any particular dislikes expressed.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      8.99,
+      12.54
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "113 minutes",
+          "weight": 0.4
+        },
+        "Release Year": {
+          "description": "1968",
+          "weight": 0.35
+        },
+        "Rating": {
+          "description": "PG",
+          "weight": 0.25
+        }
+      },
+      "vague_descriptions": "Looking for classic suspenseful dramas with engaging plots and iconic performances."
+    },
+    "Purchase History": [
+      "B07C68THM4",
+      "B008Y5NFY6",
+      "B07WNYJV6C",
+      "B07VLNBZJ3"
+    ],
+    "Last Bought Item": "B0091W7K6K"
+  },
+  {
+    "user_id": "AGIQKHLMR6BUO5Q5L4MZ4G24QCUA",
+    "user_idx": 22,
+    "review_cnt": 6,
+    "Preference": "I generally prefer engaging, well‑developed dramas that offer deep character insight and fresh information, especially when they feature compelling conflict or drama. I tend to dislike content that feels shallow, rushed, or lacking new insights.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      14.69,
+      14.69
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "122 minutes",
+          "weight": 0.3
+        },
+        "Resolution": {
+          "description": "UHD",
+          "weight": 0.25
+        },
+        "IMDb Rating": {
+          "description": "7.4",
+          "weight": 0.2
+        },
+        "MPAA Rating": {
+          "description": "PG",
+          "weight": 0.15
+        },
+        "Release Year": {
+          "description": "2019",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Seeking another sophisticated period drama film with moderate length and high visual quality."
+    },
+    "Purchase History": [
+      "B07NQQN39X",
+      "B00I2TMNSI",
+      "B016V9AV4S",
+      "B01DO9HV3M",
+      "B07W4D6ZGN"
+    ],
+    "Last Bought Item": "B07XQKR6VW"
+  },
+  {
+    "user_id": "AHF5QOI5XOA52HGSADT4675RWEVQ",
+    "user_idx": 23,
+    "review_cnt": 6,
+    "Preference": "I generally prefer realistic, foundational stories with strong character-driven narratives that are engaging and not overly predictable, and I enjoy kid-friendly content that still offers depth. I dislike overly predictable plots and content that feels forced or too comedic.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      9.99,
+      16.29
+    ],
+    "Current Needs": {
+      "product_name": "Blu-ray Disc",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Duration": {
+          "description": "2 hours 22 minutes",
+          "weight": 0.4
+        },
+        "Rating": {
+          "description": "PG-13",
+          "weight": 0.3
+        },
+        "Format": {
+          "description": "UHD",
+          "weight": 0.3
+        }
+      },
+      "vague_descriptions": "Looking for a high-quality movie experience with immersive visuals and appropriate content rating for family viewing."
+    },
+    "Purchase History": [
+      "B003UOQ0LQ",
+      "B0041FZR80",
+      "B01N02H51Y",
+      "B00N8MBLCI",
+      "B001DLZU7S"
+    ],
+    "Last Bought Item": "B009GEBBNQ"
+  },
+  {
+    "user_id": "AHBDCC6PPJ6TDXHQOYIHKDNS3VHQ",
+    "user_idx": 24,
+    "review_cnt": 28,
+    "Preference": "I generally prefer well‑acted, engaging stories with clear sound and video, strong music or soundtrack, and good pacing that balances drama and action without excessive violence or silliness. I value production quality and appreciate films that feel grounded and substantive. I tend to dislike low‑budget or poorly produced movies, outdated or overly graphic content, and stories that feel too far‑fetched, too silly, or lacking depth.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      8.99,
+      19.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Genre": {
+          "description": "Preferred film genre(s)",
+          "weight": 0.4
+        },
+        "Runtime": {
+          "description": "Desired film runtime in minutes",
+          "weight": 0.3
+        },
+        "Rating": {
+          "description": "Acceptable film rating (e.g., PG-13, R)",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "Preferred release year or range",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Seeking a film that blends action with heartfelt moments, appropriate for adult audiences."
+    },
+    "Purchase History": [
+      "B00BRTV68S",
+      "B0099RFVXQ",
+      "B008BQG3RE",
+      "B005LLSZNM",
+      "B00412E2LG",
+      "B0093Q9QMK",
+      "B00BUCXVPI",
+      "B00H9UYLKY",
+      "B00GJ3TGMK",
+      "B00901SNW2",
+      "B009GEOX22",
+      "B00932DCS8",
+      "B00J2PEZAU",
+      "B00OH9B0YA",
+      "B00PJW38BW",
+      "B0168862OA",
+      "B00ANZZ12Y",
+      "B008Y5T4Z0",
+      "B01DOPMWBM",
+      "B01AB7GOD8",
+      "B01DEC7CQA",
+      "B01M0S0C8M",
+      "B001H20HT4",
+      "B01N64VQYT",
+      "B018RGY8F6",
+      "B0136LFQX0",
+      "B00PZAJC2C"
+    ],
+    "Last Bought Item": "B07KP6DQX6"
+  },
+  {
+    "user_id": "AFQTRWQCJBYHBUIH5IYQC53LXQ5Q",
+    "user_idx": 25,
+    "review_cnt": 6,
+    "Preference": "I generally prefer well-written, suspenseful dramas that feature strong acting, attractive female characters, and action elements such as guns, romance, and spy intrigue. I enjoy content that is engaging and polished, but I tend to dislike material that feels too weird or ends with a shocking twist that feels out of place.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      7.99,
+      16.79
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Format": {
+          "description": "UHD HDR R",
+          "weight": 0.4
+        },
+        "IMDb Rating": {
+          "description": "7.7",
+          "weight": 0.35
+        },
+        "Release Year": {
+          "description": "2017",
+          "weight": 0.25
+        }
+      },
+      "vague_descriptions": "Seeking intense, atmospheric horror films with strong social themes and unexpected twists."
+    },
+    "Purchase History": [
+      "B00APE1NZW",
+      "B00JJ20QR2",
+      "B00W63T6NQ",
+      "B00ZPT24PA",
+      "B00DZKQRKE"
+    ],
+    "Last Bought Item": "B06Y1RG674"
+  },
+  {
+    "user_id": "AH6ZFONXE2BNKUNRVJHNSMGXJRVA",
+    "user_idx": 26,
+    "review_cnt": 5,
+    "Preference": "I generally prefer action‑adventure films that are light‑hearted and suitable for family viewing, especially those with a touch of humor or wholesome themes. I tend to avoid darker, horror‑oriented or overly intense content, and I often choose titles that I can share with loved ones such as a spouse or grandchildren.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Dependent",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      21.69,
+      21.69
+    ],
+    "Current Needs": {
+      "product_name": "Blu-ray Disc",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Resolution": {
+          "description": "3840x2160",
+          "weight": 0.4
+        },
+        "Video Format": {
+          "description": "UHD",
+          "weight": 0.3
+        },
+        "Disc Type": {
+          "description": "Blu-ray",
+          "weight": 0.2
+        },
+        "Region Code": {
+          "description": "R",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for high-definition home entertainment media with advanced visual features."
+    },
+    "Purchase History": [
+      "B07H3M39V7",
+      "B01GPLDCPW",
+      "B0060CWYOW",
+      "B07L3BRZYJ"
+    ],
+    "Last Bought Item": "B07H7WPWBY"
+  },
+  {
+    "user_id": "AGEQ4OPPIMBE2SJ5YILW6L55FQCQ",
+    "user_idx": 27,
+    "review_cnt": 9,
+    "Preference": "I generally prefer engaging narratives that evoke strong emotions, whether inspirational, historical, or action-packed, and I appreciate content that delivers a satisfying experience.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      7.49,
+      12.49
+    ],
+    "Current Needs": {
+      "product_name": "Anime Film",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "101 minutes",
+          "weight": 0.35
+        },
+        "IMDb Rating": {
+          "description": "7.7",
+          "weight": 0.3
+        },
+        "Release Year": {
+          "description": "2019",
+          "weight": 0.2
+        },
+        "Age Rating": {
+          "description": "13+",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Seeking recent, high-energy anime movies with strong action and engaging storylines, suitable for mature audiences."
+    },
+    "Purchase History": [
+      "B06XFMBSV6",
+      "B074VSKMP1",
+      "B07H3JP65T",
+      "B07C48SVJX",
+      "B00BUCXVPI",
+      "B078KFN6P6",
+      "B007SSEU9O",
+      "B0093QDDUQ"
+    ],
+    "Last Bought Item": "B07PF3KRT5"
+  },
+  {
+    "user_id": "AHB67O7LBHNHB3ED7MHWDBHDWL6Q",
+    "user_idx": 28,
+    "review_cnt": 5,
+    "Preference": "I generally prefer content that is highly engaging, suspenseful, and action‑driven, with gripping plots that keep me hooked until the end. I value stories that feature constant twists, intense pacing, and a strong emotional core—especially when they involve music, iconic characters, or family connections. I appreciate high‑quality, well‑executed productions that deliver both excitement and depth, and I tend to avoid material that feels dull, unengaging, or lacking in emotional resonance.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      7.99,
+      7.99
+    ],
+    "Current Needs": {
+      "product_name": "Music CD",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Format": {
+          "description": "Compact Disc",
+          "weight": 0.15
+        },
+        "Genre": {
+          "description": "Rock",
+          "weight": 0.25
+        },
+        "Track Count": {
+          "description": "12 tracks",
+          "weight": 0.25
+        },
+        "Audio Quality": {
+          "description": "16-bit/44.1kHz",
+          "weight": 0.25
+        },
+        "Release Year": {
+          "description": "1975",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a classic rock album to enjoy with family, appreciating high-quality audio and a collection of iconic tracks."
+    },
+    "Purchase History": [
+      "B00B4GO4EM",
+      "B014CRQ4VA",
+      "B002ONV5E6",
+      "B008XBHBX2"
+    ],
+    "Last Bought Item": "B07K2KJQB9"
+  },
+  {
+    "user_id": "AHG467OARH57WFSWMRP4Y3LYFVFA",
+    "user_idx": 29,
+    "review_cnt": 6,
+    "Preference": "I generally prefer well‑made, realistic, engaging movies that offer good pacing and action, especially those with a nostalgic or heartwarming tone but not overly childish. I value high‑quality digital streaming and dislike technical issues such as skipping or poor download quality. I also appreciate content that feels authentic and has realistic plot conclusions, and I tend to favor films that are rewatchable and consistently enjoyable.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 4
+    },
+    "Expected Price Range": [
+      20.39,
+      20.39
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Genre": {
+          "description": "Science Fiction, Adventure, Frightening, Strange",
+          "weight": 0.4
+        },
+        "Runtime": {
+          "description": "3 hours 1 minute",
+          "weight": 0.3
+        },
+        "Rating": {
+          "description": "PG-13",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "2021",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for an engaging sci‑fi adventure with a fun, self‑aware hero, similar to a blockbuster game‑inspired film."
+    },
+    "Purchase History": [
+      "B0055ECHVG",
+      "B075XBSX1V",
+      "B07BMDP5YW",
+      "B07JGG5FNT",
+      "B07R4GGPRK"
+    ],
+    "Last Bought Item": "B09GR5W9G1"
+  },
+  {
+    "user_id": "AE7ANC7XTANTPTSFVTIGETC4ZSAQ",
+    "user_idx": 30,
+    "review_cnt": 9,
+    "Preference": "I generally prefer films that are engaging from start to finish, with strong emotional or comedic elements, good pacing, high production quality, and inclusive representation. I dislike films with poor audio, slow pacing, or lacking scares.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      9.59,
+      14.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "1 hour 55 minutes",
+          "weight": 0.35
+        },
+        "Format": {
+          "description": "X-Ray HDR UHD R",
+          "weight": 0.25
+        },
+        "Rating": {
+          "description": "IMDb 6.3",
+          "weight": 0.2
+        },
+        "Genre": {
+          "description": "Comedy, Romance",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Looking for a romantic comedy with a similar feel, runtime, and quality, featuring LGBTQ+ themes and engaging humor."
+    },
+    "Purchase History": [
+      "B08X1Y58QH",
+      "B08VWJ5K9S",
+      "B09GRDQRFP",
+      "B0884R8L1N",
+      "B005Y4CWJO",
+      "B09RQCZ1QH",
+      "B01M2C4NP8",
+      "B0B5XS3HM3"
+    ],
+    "Last Bought Item": "B0B6T29QTP"
+  },
+  {
+    "user_id": "AEYK47D76FVCDFD62KUV2M5PH5UQ",
+    "user_idx": 31,
+    "review_cnt": 5,
+    "Preference": "I generally prefer engaging, attention‑grabbing movies that offer depth, classic storytelling, and unique perspectives. I appreciate content that stays true to familiar themes and am less inclined to invest in new directions unless I am a hardcore fan.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      14.99,
+      14.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "116 minutes",
+          "weight": 0.25
+        },
+        "Genre": {
+          "description": "Science Fiction",
+          "weight": 0.4
+        },
+        "Rating": {
+          "description": "PG-13",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "2016",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for a thought-provoking sci-fi film with engaging storytelling and moderate length."
+    },
+    "Purchase History": [
+      "B00LPUSR3Q",
+      "B00MASEPTC",
+      "B019QXXHB0",
+      "B016Q1N8FK"
+    ],
+    "Last Bought Item": "B01M2C4NP8"
+  },
+  {
+    "user_id": "AG3T6TN7JKGHUWLJBUKPOJKK4DYQ",
+    "user_idx": 32,
+    "review_cnt": 5,
+    "Preference": "I generally prefer emotionally resonant, heartwarming stories that feature strong character dynamics and meaningful relationships—especially romance, loyalty, and friendship. I enjoy well‑acted, beautifully filmed narratives that blend fantasy or adventure with contemporary storytelling, and I appreciate the presence of animal companions or special, unique elements that add charm. I tend to favor Hallmark‑style movies that focus on personal growth and special moments, and I have no particular dislikes; I simply look for well‑made, engaging content that feels special and uplifting.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      14.99,
+      14.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "1 hour 58 minutes",
+          "weight": 0.4
+        },
+        "Rating": {
+          "description": "PG-13",
+          "weight": 0.3
+        },
+        "Release Year": {
+          "description": "2015",
+          "weight": 0.2
+        },
+        "Language": {
+          "description": "English",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a romantic drama film with a moderate length, suitable for family viewing, released in the mid-2010s."
+    },
+    "Purchase History": [
+      "B0774WSLHT",
+      "B009EEM8H6",
+      "B01605TTKA",
+      "B00HB11G68"
+    ],
+    "Last Bought Item": "B011PXGST2"
+  },
+  {
+    "user_id": "AENH6LSB6BM7XLPEYUL43WBOD6JA",
+    "user_idx": 33,
+    "review_cnt": 11,
+    "Preference": "I generally prefer stories that are atmospheric and psychologically driven, with strong performances and good cinematography. I value subtle, emotionally complex narratives that explore moral or familial dynamics, often with minimal gore or overt shock. I appreciate realistic or documentary‑style storytelling, minimalist art direction, and environmental or period themes that add depth. I dislike plots that feel over‑simplified, have weak or poorly set‑up twists, or rely on excessive gore or obvious scares. Overall, I gravitate toward well‑crafted, nuanced, and emotionally resonant works rather than surface‑level thrills.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      9.99,
+      19.99
+    ],
+    "Current Needs": {
+      "product_name": "TV Show",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Genre": {
+          "description": "Suspense, Horror, Drama",
+          "weight": 0.35
+        },
+        "Episode Count": {
+          "description": "10",
+          "weight": 0.25
+        },
+        "Runtime per Episode": {
+          "description": "45 minutes",
+          "weight": 0.15
+        },
+        "Release Year": {
+          "description": "2022",
+          "weight": 0.15
+        },
+        "Rating": {
+          "description": "7.7",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a suspenseful, supernatural drama that explores moral ambiguity and subtle dilemmas, blending horror elements with thoughtful storytelling and complex character dynamics."
+    },
+    "Purchase History": [
+      "B00FZK18JM",
+      "B0083GQKQG",
+      "B002AKDFCI",
+      "B00MEO4EX4",
+      "B01M34IWZX",
+      "B0026ATDT6",
+      "B005G48Y58",
+      "B07CPT295D",
+      "B018KDBQDI",
+      "B013B3AXI6"
+    ],
+    "Last Bought Item": "B0B1Q652J9"
+  },
+  {
+    "user_id": "AGADWSNI4D65TO2LXO2PYRFWGB3A",
+    "user_idx": 34,
+    "review_cnt": 18,
+    "Preference": "I generally prefer digital, high‑quality, family‑friendly content that is educational or nostalgic, with strong performances and faithful adaptations. I dislike poor casting or mismatched characters, and I’m not fond of titles that lack a convenient digital version.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      13.94,
+      14.64
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Genre": {
+          "description": "Comedy",
+          "weight": 0.4
+        },
+        "Runtime": {
+          "description": "1 hour 41 minutes",
+          "weight": 0.2
+        },
+        "IMDb Rating": {
+          "description": "6.2",
+          "weight": 0.2
+        },
+        "MPAA Rating": {
+          "description": "PG",
+          "weight": 0.1
+        },
+        "Release Year": {
+          "description": "1988",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for more lighthearted, family-friendly comedies with similar humor and moderate critical reception to add to holiday movie collection."
+    },
+    "Purchase History": [
+      "B0076SWWM8",
+      "B003Y60D5O",
+      "B008X5CMCS",
+      "B07X387B3G",
+      "B000O7TDE8",
+      "B079YJJZHT",
+      "B00HMK9Y9O",
+      "B009DBAC3W",
+      "B00AH71OWO",
+      "B07K8XTQG1",
+      "B009CG9LZI",
+      "B009IU78LM",
+      "B00AALX6WS",
+      "B09T3WPN85",
+      "B075SNF13B",
+      "B009CGCZ4C",
+      "B008ZXTFKA"
+    ],
+    "Last Bought Item": "B00901SNW2"
+  },
+  {
+    "user_id": "AHN5BDVB7HTQ57QHRD3O4HOYRGZQ",
+    "user_idx": 35,
+    "review_cnt": 7,
+    "Preference": "I generally prefer content that is engaging, well-written, and visually appealing, with strong performances and good pacing. I enjoy family-friendly, humorous, and cute shows for children, as well as action and creep factor in more mature titles. I value character development and clear storytelling, and I dislike poorly written, dull, or unrealistic plots, bad acting, and films that drag or lack research.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      8.99,
+      12.49
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "Under 90 minutes",
+          "weight": 0.4
+        },
+        "Resolution": {
+          "description": "1080p or higher",
+          "weight": 0.3
+        },
+        "Genre": {
+          "description": "Action or Thriller",
+          "weight": 0.2
+        },
+        "Rating": {
+          "description": "PG-13 or lower",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a fast, engaging thriller with strong writing and vivid visuals, preferably shorter runtime and high-definition quality."
+    },
+    "Purchase History": [
+      "B00CFNXSR2",
+      "B00L0Y5Y8I",
+      "B004I92ORG",
+      "B003EVJSBE",
+      "B004LQA6MQ",
+      "B00CDU6HZC"
+    ],
+    "Last Bought Item": "B07MGB86N8"
+  },
+  {
+    "user_id": "AEV7TXHVRU6MHZXLF5AFQJ7K6YGQ",
+    "user_idx": 36,
+    "review_cnt": 5,
+    "Preference": "I generally prefer films that feature strong, well‑cast performances and clear, engaging storytelling with good suspense and realistic premises. I value well‑structured plots, believable character motivations, and effective pacing. I dislike weak acting, poorly connected subplots, lack of suspense, slow pacing, unrealistic or absurd premises, and predictable twists.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      9.49,
+      15.79
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "135 minutes",
+          "weight": 0.3
+        },
+        "IMDb Rating": {
+          "description": "7.1",
+          "weight": 0.25
+        },
+        "Release Year": {
+          "description": "2011",
+          "weight": 0.2
+        },
+        "Language": {
+          "description": "English",
+          "weight": 0.15
+        },
+        "Genre": {
+          "description": "Science Fiction, Drama",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a fast‑paced, scientifically grounded sci‑fi film with engaging characters and a compelling plot, avoiding slow pacing and implausible premises."
+    },
+    "Purchase History": [
+      "B014R1U3D6",
+      "B00870YPHY",
+      "B012FJ3096",
+      "B00T8LOYXQ"
+    ],
+    "Last Bought Item": "B008I5BS6O"
+  },
+  {
+    "user_id": "AEGHDWJX4FS22WL6473PR62A25CQ",
+    "user_idx": 37,
+    "review_cnt": 5,
+    "Preference": "I generally prefer movies that are engaging, action-packed, and worth watching, especially in fantasy, horror, or thriller genres. I enjoy watching them with popcorn.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      9.99,
+      9.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "1 hour 41 minutes",
+          "weight": 0.35
+        },
+        "Rating": {
+          "description": "18+",
+          "weight": 0.25
+        },
+        "Release Year": {
+          "description": "2017",
+          "weight": 0.2
+        },
+        "IMDb Rating": {
+          "description": "3.9",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Seeking a suspenseful horror movie with intense action, dark themes, and a gripping storyline."
+    },
+    "Purchase History": [
+      "B002QBZHMC",
+      "B004D2DMBU",
+      "B00CWVB94Q",
+      "B07H7WPWBY"
+    ],
+    "Last Bought Item": "B077VSGMCJ"
+  },
+  {
+    "user_id": "AECQQBG6YRYCOJL2NCB2H3V6LD6Q",
+    "user_idx": 38,
+    "review_cnt": 5,
+    "Preference": "I generally prefer shows that feature strong character chemistry, good acting, and ensemble casts that deliver humor and depth. I value content that is rewatchable, has staying power, and offers complex, well‑developed storylines. I dislike poorly chosen cast members, characters that feel annoying or underdeveloped, and a lack of depth in the narrative.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      9.99,
+      15.99
+    ],
+    "Current Needs": {
+      "product_name": "Streaming Service",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Monthly price": {
+          "description": "Monthly subscription cost in USD",
+          "weight": 0.35
+        },
+        "Content library size": {
+          "description": "Total number of available titles",
+          "weight": 0.25
+        },
+        "HD availability": {
+          "description": "Availability of high-definition streaming",
+          "weight": 0.2
+        },
+        "Simultaneous streams": {
+          "description": "Number of devices that can stream simultaneously",
+          "weight": 0.15
+        },
+        "Download availability": {
+          "description": "Availability of offline downloads",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Seeking a streaming platform that offers a broad selection of spy dramas, budget-friendly subscription, high-definition viewing, and offline download options."
+    },
+    "Purchase History": [
+      "B00CQ1YJKI",
+      "B005OP2928",
+      "B00V333JGK",
+      "B019DA0PKC"
+    ],
+    "Last Bought Item": "B06VWTT99V"
+  },
+  {
+    "user_id": "AEYYVSJ7EC5RPPADRT2DDCM6F44Q",
+    "user_idx": 39,
+    "review_cnt": 9,
+    "Preference": "I generally prefer engaging, well-acted, character-driven dramas—especially crime and psychological series—that are addictive and rewatchable. I also enjoy light-hearted comedies that can be watched repeatedly. I dislike slow, sad, or poorly executed content, weak acting, weak plots, and sequels that fall short of the original.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      9.99,
+      24.74
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "IMDb rating": {
+          "description": "7.0+",
+          "weight": 0.4
+        },
+        "Runtime": {
+          "description": "90-120 minutes",
+          "weight": 0.2
+        },
+        "Genre": {
+          "description": "Action",
+          "weight": 0.2
+        },
+        "Rating": {
+          "description": "PG-13",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Looking for a well-acted, engaging film with strong storytelling, preferably in the action or drama genre, and a higher overall rating."
+    },
+    "Purchase History": [
+      "B00EQ0QP4U",
+      "B002V04WTM",
+      "B006GLLUMO",
+      "B0078VVK8A",
+      "B002ICE0O0",
+      "B013B3AXI6",
+      "B006ORH1RS",
+      "B01HR14S52"
+    ],
+    "Last Bought Item": "B09HNSLGS9"
+  },
+  {
+    "user_id": "AHHV73XJB3XONWNMVV7OTFRGEXHA",
+    "user_idx": 40,
+    "review_cnt": 5,
+    "Preference": "I generally prefer well‑produced, visually rich content that offers authentic, informative footage and engaging storytelling. I value clear, high‑quality photography, well‑presented narratives, and material that is both entertaining and educational. I have not expressed any particular dislikes in the reviews provided.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      7.99,
+      7.99
+    ],
+    "Current Needs": {
+      "product_name": "Documentary",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "1 hour 30 minutes",
+          "weight": 0.4
+        },
+        "Rating": {
+          "description": "6.2",
+          "weight": 0.3
+        },
+        "Release Year": {
+          "description": "2016",
+          "weight": 0.2
+        },
+        "Age Rating": {
+          "description": "16+",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for more in-depth, medium-length documentaries about extraterrestrial phenomena and government secrecy."
+    },
+    "Purchase History": [
+      "B00RGI4J38",
+      "B01HITN9VC",
+      "B00YORDND6",
+      "B008COIF94"
+    ],
+    "Last Bought Item": "B01IGC37LM"
+  },
+  {
+    "user_id": "AFKSC3PUKR24CKOGRXYQUWN7TQNA",
+    "user_idx": 41,
+    "review_cnt": 5,
+    "Preference": "I generally prefer engaging, historically grounded or biographical content that is addictive and keeps me anticipating future episodes, especially when it encourages family‑friendly conversation or creative experimentation. I also enjoy crime and mystery dramas with strong characters. However, I dislike content that relies on excessive foul language or unnecessary profanity.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      12.99,
+      12.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Genre": {
+          "description": "Must be a drama with cerebral, downbeat, and mysterious elements similar to the last purchase.",
+          "weight": 0.35
+        },
+        "Runtime": {
+          "description": "Between 90 and 120 minutes to match the pacing of the previous film.",
+          "weight": 0.25
+        },
+        "Rating": {
+          "description": "13+ to ensure mature content appropriate for the viewer.",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "Released between 2010 and 2020 to maintain contemporary relevance.",
+          "weight": 0.15
+        },
+        "Language": {
+          "description": "English language with optional subtitles for accessibility.",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Seeking a compelling, introspective mystery film with a dark, thoughtful atmosphere."
+    },
+    "Purchase History": [
+      "B009ZQ8FQG",
+      "B004D1CRQW",
+      "B000HL2J0G",
+      "B00GR96FB6"
+    ],
+    "Last Bought Item": "B015P3OHK0"
+  },
+  {
+    "user_id": "AH7KGAL4N5MBRFAKADIA2AWA64RQ",
+    "user_idx": 42,
+    "review_cnt": 6,
+    "Preference": "I generally prefer classic, uplifting, and humorous content that offers social insight or educational value, especially when presented with clear visuals and narration, and I value good price and accessibility features like subtitles. I dislike content that lacks language support or subtitles, which makes it inaccessible and feels like a waste of money.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      4.99,
+      9.99
+    ],
+    "Current Needs": {
+      "product_name": "Boat Rental",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Width": {
+          "description": "6 feet",
+          "weight": 0.25
+        },
+        "Cabin Dimensions": {
+          "description": "12 feet x 8 feet",
+          "weight": 0.25
+        },
+        "Engine Power": {
+          "description": "150 horsepower",
+          "weight": 0.2
+        },
+        "Passenger Capacity": {
+          "description": "4 people",
+          "weight": 0.15
+        },
+        "Length": {
+          "description": "30 feet",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Seeking a spacious, reliable narrowboat for scenic canal exploration, prioritizing ample interior space and robust engine performance for a comfortable, accessible journey."
+    },
+    "Purchase History": [
+      "B001EYPUGA",
+      "B00RNV536K",
+      "B007HJ8G58",
+      "B00HAWAXW6",
+      "B003KM4BC8"
+    ],
+    "Last Bought Item": "B07NXQG5HB"
+  },
+  {
+    "user_id": "AFUSHNNLRNRO7Z45ICYGVQ5JU6EA",
+    "user_idx": 43,
+    "review_cnt": 6,
+    "Preference": "I generally prefer family-friendly movies that combine humor, action, and strong character relationships, especially sequels that bring back original cast. I enjoy light-hearted, entertaining stories that are easy for kids to follow, and I tend to dislike films that are overly musical, predictably plotted, or contain complex themes that may confuse younger viewers.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      19.99,
+      19.99
+    ],
+    "Current Needs": {
+      "product_name": "Blu-ray",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Format": {
+          "description": "Blu-ray",
+          "weight": 0.15
+        },
+        "Region Code": {
+          "description": "Region A",
+          "weight": 0.05
+        },
+        "Audio Language": {
+          "description": "English",
+          "weight": 0.25
+        },
+        "Subtitles": {
+          "description": "English, Spanish",
+          "weight": 0.2
+        },
+        "Special Features": {
+          "description": "Deleted Scenes, Commentary",
+          "weight": 0.35
+        }
+      },
+      "vague_descriptions": "Seeking a Star Wars Blu-ray with additional features, multiple audio tracks, and subtitles for a comprehensive viewing experience."
+    },
+    "Purchase History": [
+      "B014R1SWDY",
+      "B01HDR2AOG",
+      "B07817L9K9",
+      "B081NCJCY8",
+      "B009GEBBNQ"
+    ],
+    "Last Bought Item": "B082VY7C72"
+  },
+  {
+    "user_id": "AFIJLAW3HIOMRUFSWNH54IJ3XQAA",
+    "user_idx": 44,
+    "review_cnt": 10,
+    "Preference": "I generally prefer workouts that are high‑intensity, varied, and customizable, with clear instructor cues, good music, and minimal equipment. I value the ability to mix and match segments or choose different difficulty levels, and I appreciate when a DVD offers a range of options (premixes, full workouts, or short segments). I enjoy cardio‑kickboxing, strength training with dumbbells or bodyweight, and routines that keep the heart rate up while still providing a solid warm‑up and cool‑down. I dislike DVDs that lack detailed form instructions, are too slow or basic for my fitness level, or fail to provide enough challenge or variety. I also find it frustrating when a workout does not clearly explain equipment needs, modifications, or the number of sets, and when the pacing feels uneven or the instructor’s cues are vague. Overall, I look for engaging, well‑structured programs that can be tailored to my schedule and fitness goals.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      13.12,
+      39.98
+    ],
+    "Current Needs": {
+      "product_name": "Yoga Mat",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Thickness": {
+          "description": "0.5 cm (0.2 inches) for optimal cushioning",
+          "weight": 0.3
+        },
+        "Non-slip surface": {
+          "description": "Textured surface for secure grip",
+          "weight": 0.25
+        },
+        "Length": {
+          "description": "240 cm (94 inches) to accommodate tall practitioners",
+          "weight": 0.2
+        },
+        "Material": {
+          "description": "Eco-friendly natural rubber",
+          "weight": 0.15
+        },
+        "Width": {
+          "description": "60 cm (24 inches) for ample space",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a supportive, secure yoga mat that fits tall practitioners and aligns with eco-friendly values."
+    },
+    "Purchase History": [
+      "B0002DQW7U",
+      "B0007ZA5EE",
+      "B004KBJXG2",
+      "B004X75VAU",
+      "B006R111KY",
+      "B006R11CUI",
+      "B002E5CEWQ",
+      "B005JGVB8A",
+      "B002ZDIAAM"
+    ],
+    "Last Bought Item": "0976778408"
+  },
+  {
+    "user_id": "AGCBZP5ATQJELWVCX2GW5DXRFE6A",
+    "user_idx": 45,
+    "review_cnt": 5,
+    "Preference": "I generally prefer well-crafted, high-quality productions that feature engaging, well-written stories, strong acting, and good cinematography. I enjoy content that is both entertaining and emotionally resonant, whether it is historical, humorous, or family-friendly.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      9.99,
+      19.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Resolution": {
+          "description": "HDR UHD",
+          "weight": 0.4
+        },
+        "Runtime": {
+          "description": "123 minutes",
+          "weight": 0.25
+        },
+        "Rating": {
+          "description": "PG-13",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "2022",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Seeking a visually stunning, well-crafted movie with compelling narrative and high production quality."
+    },
+    "Purchase History": [
+      "B00366GELO",
+      "B07B84ZTYK",
+      "B00HX5ZK78",
+      "B08QGM6VTY"
+    ],
+    "Last Bought Item": "B09SVK5YCT"
+  },
+  {
+    "user_id": "AEPY3WJN3G2XOBDIUN3RXMU7YXAA",
+    "user_idx": 46,
+    "review_cnt": 8,
+    "Preference": "I generally prefer stories that are engaging, well-acted, and suspenseful, with strong characters and surprising twists. I enjoy genres such as action and zombie horror, and I value plots that are accessible and don’t require prior knowledge. I dislike films with weak storytelling, poor acting, or that feel like a waste of time.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Dependent",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      5.74,
+      12.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Genre": {
+          "description": "Suspense, Horror",
+          "weight": 0.4
+        },
+        "Runtime": {
+          "description": "93 minutes",
+          "weight": 0.25
+        },
+        "Rating": {
+          "description": "4.6",
+          "weight": 0.25
+        },
+        "Release Year": {
+          "description": "2012",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Seeking a suspenseful horror movie with a similar runtime and engaging plot, featuring strong performances and a compelling twist."
+    },
+    "Purchase History": [
+      "B013DS9MJU",
+      "B0028QE8ZW",
+      "B003SI5RKE",
+      "B0821PQ1L7",
+      "B0018BQFY0",
+      "B07WJ75JRC",
+      "B09QG1LL41"
+    ],
+    "Last Bought Item": "B009NPKMIS"
+  },
+  {
+    "user_id": "AFUZRBJDJCRJCPDNNRCLZZVC6PHQ",
+    "user_idx": 47,
+    "review_cnt": 9,
+    "Preference": "I generally prefer stories with a clear, engaging plot and strong character development, where acting and production quality enhance the experience. I enjoy twists and emotional depth, especially in low‑budget films that make the most of their resources. I tend to dislike narratives that become confusing or overcomplicated, have too many characters, lack momentum, or rely on unnecessary jump scares.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      8.69,
+      12.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "88 minutes",
+          "weight": 0.35
+        },
+        "Rating": {
+          "description": "PG-13",
+          "weight": 0.25
+        },
+        "Release Year": {
+          "description": "2010",
+          "weight": 0.2
+        },
+        "IMDb rating": {
+          "description": "5.0",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Looking for a suspenseful, cerebral drama with twists, similar to a 2010 PG-13 film featuring moderate runtime."
+    },
+    "Purchase History": [
+      "B00PCO76KG",
+      "B0853G49FV",
+      "B07QJD7M4F",
+      "B00K1WIN7O",
+      "B07NJ2CVXZ",
+      "B09BCMC9TJ",
+      "B003A3PWFW",
+      "B01C9MMX6K"
+    ],
+    "Last Bought Item": "B0040J2VQ8"
+  },
+  {
+    "user_id": "AFUWNEKUJP7PNPBMAXQFK5PH6PEA",
+    "user_idx": 48,
+    "review_cnt": 5,
+    "Preference": "I generally prefer visually engaging movies that offer strong special effects, eye candy, and a fun, classic feel. I appreciate films that are entertaining and visually appealing, and I don't seem to have any particular dislikes based on the reviews provided.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      10.64,
+      11.94
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "105 minutes",
+          "weight": 0.35
+        },
+        "Release Year": {
+          "description": "1984",
+          "weight": 0.25
+        },
+        "IMDb Rating": {
+          "description": "6.9",
+          "weight": 0.25
+        },
+        "Age Rating": {
+          "description": "16+",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for an exciting romantic adventure film with a strong storyline and engaging characters, suitable for mature audiences."
+    },
+    "Purchase History": [
+      "B01M2C4NP8",
+      "B07PPK1BXZ",
+      "B003LFG33O",
+      "B002PF361S"
+    ],
+    "Last Bought Item": "B00K1MBNF8"
+  },
+  {
+    "user_id": "AFKNVQBF5HIORN44VIN2QQTH6G3Q",
+    "user_idx": 49,
+    "review_cnt": 5,
+    "Preference": "I generally prefer shows that blend action, mystery, and strong character dynamics—especially family or team relationships—into a wholesome, suspenseful storyline that can be enjoyed by the whole family. I value well-crafted plots that keep me engaged, but I tend to dislike predictable or low‑quality productions.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      9.99,
+      17.49
+    ],
+    "Current Needs": {
+      "product_name": "TV Show",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Rating": {
+          "description": "The average viewer rating of the show.",
+          "weight": 0.4
+        },
+        "Episode Count": {
+          "description": "The total number of episodes in the series.",
+          "weight": 0.3
+        },
+        "Release Year": {
+          "description": "The year the series first premiered.",
+          "weight": 0.2
+        },
+        "Age Rating": {
+          "description": "The minimum recommended viewer age for the series.",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Seeking a historical drama series featuring espionage, strategic intrigue, and strong character dynamics, similar to a Revolutionary War spy narrative."
+    },
+    "Purchase History": [
+      "B005HFDBFY",
+      "B0044IAB8K",
+      "B000HL2J0G",
+      "B00EYYRP4M"
+    ],
+    "Last Bought Item": "B00J5UARN6"
+  },
+  {
+    "user_id": "AESQZRGZH34QOFRN2AXH4CG23BSA",
+    "user_idx": 50,
+    "review_cnt": 5,
+    "Preference": "I generally prefer emotionally driven, psychologically rich stories that explore family bonds, personal growth, and mystery, with a focus on character development and realistic settings, and I tend to avoid sci‑fi or overly fantastical elements.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      9.99,
+      24.45
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Genre": {
+          "description": "Genre: Horror",
+          "weight": 0.35
+        },
+        "Runtime": {
+          "description": "Runtime: 1 hour 55 minutes",
+          "weight": 0.25
+        },
+        "Video Format": {
+          "description": "Video Format: HDR UHD R",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "Release Year: 2022",
+          "weight": 0.1
+        },
+        "IMDb Rating": {
+          "description": "IMDb Rating: 6.5",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for more intense psychological horror films with immersive visuals and engaging storylines."
+    },
+    "Purchase History": [
+      "B001R6466A",
+      "B07K2KJQB9",
+      "B09GRDQRFP",
+      "B07X9P44SC"
+    ],
+    "Last Bought Item": "B0B6C484D1"
+  },
+  {
+    "user_id": "AHNM5TRS66Y25IPXQK432ERWCEPA",
+    "user_idx": 51,
+    "review_cnt": 6,
+    "Preference": "I generally prefer nostalgic, music-driven content with strong performances and realistic technical details, and I enjoy absurd humor and chiptune music. I dislike overused special effects, shaky camera work, tired tropes, and disrespectful retellings of real events.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 4
+    },
+    "Expected Price Range": [
+      10.49,
+      12.99
+    ],
+    "Current Needs": {
+      "product_name": "Camera Stabilizer",
+      "attribute_count": 6,
+      "precise_attributes": {
+        "Image Stabilization": {
+          "description": "Optical 5‑axis stabilization",
+          "weight": 0.35
+        },
+        "Resolution": {
+          "description": "4K 3840x2160 recording",
+          "weight": 0.25
+        },
+        "Battery Life": {
+          "description": "Up to 8 hours",
+          "weight": 0.15
+        },
+        "Weight": {
+          "description": "1.2 kg",
+          "weight": 0.1
+        },
+        "Size": {
+          "description": "200mm x 150mm x 100mm",
+          "weight": 0.1
+        },
+        "Lens Mount": {
+          "description": "Micro Four Thirds",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a camera that delivers smooth, high‑resolution footage with long battery life and manageable size for on‑the‑go shooting."
+    },
+    "Purchase History": [
+      "B002AEMWAA",
+      "B074JKK68Z",
+      "B00K1WIN7O",
+      "B08D6X37NG",
+      "B09GDZX261"
+    ],
+    "Last Bought Item": "B07CX2P52N"
+  },
+  {
+    "user_id": "AF4OCZTPFHXZKUTAGP6CAOCMWPAA",
+    "user_idx": 52,
+    "review_cnt": 5,
+    "Preference": "I generally prefer movies that are engaging and well-structured, featuring clear plots, humor, and emotional depth. I enjoy romantic comedies, adventure and fantasy elements, realistic or immersive scenes, and stories that end on a positive or satisfying note. I value good production quality and a sense of value for the price paid. Conversely, I dislike films that feel dull, lack a compelling storyline, or have uninteresting performances, as these detract from the overall experience.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      12.24,
+      13.27
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "Duration of the movie: 1 hour 31 minutes",
+          "weight": 0.35
+        },
+        "Rating": {
+          "description": "Minimum viewer age rating: 7+",
+          "weight": 0.25
+        },
+        "Availability": {
+          "description": "Streaming platform: Amazon Prime",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "Year the movie was released: 2015",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Looking for a heartfelt holiday film with a blend of romance and mystery, suitable for family viewing on a popular streaming service."
+    },
+    "Purchase History": [
+      "B0091W36XG",
+      "B00ZPT24PA",
+      "B09KGF77M4",
+      "B00CIS1OKW"
+    ],
+    "Last Bought Item": "B01M4HJIKG"
+  },
+  {
+    "user_id": "AGU772TE3ENSKHVGOOKNGXDSIOQA",
+    "user_idx": 53,
+    "review_cnt": 12,
+    "Preference": "I generally prefer humorous, action‑packed or comedic films, especially those with a strong cast, unique genres such as zombie or superhero, and I appreciate nostalgia or the return of original actors. I tend to dislike movies that lack humor, feel poorly executed, or seem like a waste of money.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      12.99,
+      14.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Genre": {
+          "description": "Science Fiction, Comedy, Fantasy, Adventure",
+          "weight": 0.4
+        },
+        "Runtime": {
+          "description": "123 minutes",
+          "weight": 0.2
+        },
+        "Rating": {
+          "description": "PG-13",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "2021",
+          "weight": 0.1
+        },
+        "Format": {
+          "description": "X-Ray HDR UHD",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Seeking a family-friendly sci‑fi adventure that blends nostalgia with modern production quality."
+    },
+    "Purchase History": [
+      "B000UIVRXG",
+      "B0018OFN4U",
+      "B012HPO8TE",
+      "B01BIKURCG",
+      "B003U6LNKW",
+      "B01KH23Z3O",
+      "B01M1XUQPR",
+      "B078KFN6P6",
+      "B075XBSX1V",
+      "B078GZXLM9",
+      "B07FK59TJK"
+    ],
+    "Last Bought Item": "B09LZ2BG1C"
+  },
+  {
+    "user_id": "AHTIN4UPR7A3N6F7H7CJHFMLNNPA",
+    "user_idx": 54,
+    "review_cnt": 5,
+    "Preference": "I generally prefer stories that are engaging and well‑crafted, with strong plots, twists, and action that keep me hooked from start to finish. I appreciate films that build on existing universes or fan lore, especially when they include special effects and a lively cast that brings quirky humor or dynamic characters to life. Family‑friendly classics that can be enjoyed by younger viewers also appeal to me. I tend to dislike content that feels too dependent on prior knowledge or fan familiarity, as it can make the experience less accessible to a broader audience.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      14.09,
+      14.09
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Format": {
+          "description": "X-Ray HDR UHD R",
+          "weight": 0.4
+        },
+        "Rating": {
+          "description": "IMDb 6.6",
+          "weight": 0.3
+        },
+        "Runtime": {
+          "description": "1 h 59 min",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "2019",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for an engaging, action-packed thriller with compelling twists and a strong storyline."
+    },
+    "Purchase History": [
+      "B0017M413M",
+      "B001EZ2T7W",
+      "B00B7FY16G",
+      "B071RNF4R3"
+    ],
+    "Last Bought Item": "B07T9PF84H"
+  },
+  {
+    "user_id": "AH6BYWMF6MTDCEZTEDMQ2JMF35GA",
+    "user_idx": 55,
+    "review_cnt": 5,
+    "Preference": "I generally prefer action-packed, hero-driven plots that feature strong physical or gross humor, along with original storytelling and well-acted casts. I tend to dislike weak storylines, a lack of originality, and sequels that fall short of the quality of the original film.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      9.99,
+      14.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Genre": {
+          "description": "Action, Suspense, Downbeat, Emotional",
+          "weight": 0.4
+        },
+        "Runtime": {
+          "description": "108 minutes",
+          "weight": 0.3
+        },
+        "Rating": {
+          "description": "16+",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "2015",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Seeking a high‑energy action thriller featuring a determined protagonist, intense conflict, and a revenge plot."
+    },
+    "Purchase History": [
+      "B00H9UYCOY",
+      "B00B19FQNK",
+      "B001TM5B16",
+      "B00S0X62I8"
+    ],
+    "Last Bought Item": "B00WG1B1CW"
+  },
+  {
+    "user_id": "AEY6CJRGQWNHC4XTHNXICWZVGG4A",
+    "user_idx": 56,
+    "review_cnt": 8,
+    "Preference": "I generally prefer fast‑paced, exciting, and sometimes horror‑oriented content that delivers clear action or revenge, especially when it resonates personally or inspires a strong emotional response. I dislike material that is overly depressing, intense, or slow, as well as excessive gore or heavy social drama that leaves me feeling uncomfortable or exhausted.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      9.99,
+      9.99
+    ],
+    "Current Needs": {
+      "product_name": "Horror Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "1 hour 37 minutes",
+          "weight": 0.25
+        },
+        "Rating": {
+          "description": "IMDb 4.4",
+          "weight": 0.4
+        },
+        "Release Year": {
+          "description": "2019",
+          "weight": 0.2
+        },
+        "Age Rating": {
+          "description": "18+",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for intense, revenge-driven horror films with strong emotional impact."
+    },
+    "Purchase History": [
+      "B017L2PC7K",
+      "B00BLCHZC2",
+      "B01MRBQU8M",
+      "B07PWDVK95",
+      "B07PM8ZWVK",
+      "B003SHYRGU",
+      "B08NBC2L2P"
+    ],
+    "Last Bought Item": "B081HVQB79"
+  },
+  {
+    "user_id": "AHDD2LTV2ZPW5UCCNIUBYNGAKVGQ",
+    "user_idx": 57,
+    "review_cnt": 5,
+    "Preference": "I generally prefer high‑quality, historically grounded content such as documentaries and period dramas, as well as fashion‑related material, and I tend to avoid animated children’s movies.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      11.34,
+      12.44
+    ],
+    "Current Needs": {
+      "product_name": "DVD",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Rating": {
+          "description": "IMDb rating of the movie",
+          "weight": 0.4
+        },
+        "Runtime": {
+          "description": "Total duration of the film in minutes",
+          "weight": 0.35
+        },
+        "Release Year": {
+          "description": "Year the movie was released",
+          "weight": 0.25
+        }
+      },
+      "vague_descriptions": "Seeking a historical crime drama with intense storytelling, period setting, and compelling characters."
+    },
+    "Purchase History": [
+      "B07HFMGXQC",
+      "B00J2PFPVI",
+      "B07YLCM6DS",
+      "B08MLCWF46"
+    ],
+    "Last Bought Item": "B00AE2J1PE"
+  },
+  {
+    "user_id": "AGOZSA4OBIJRCKQJERSK7LSLTBWA",
+    "user_idx": 58,
+    "review_cnt": 7,
+    "Preference": "I generally prefer suspenseful, action-packed thrillers that deliver a strong message or moral, with good pacing and engaging plot twists. I dislike predictable, boring, or subpar acting, and movies that are too easy to guess or lack depth.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 4
+    },
+    "Expected Price Range": [
+      9.49,
+      14.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "Duration of the film: 1 hour 39 minutes",
+          "weight": 0.35
+        },
+        "Format": {
+          "description": "Ultra High Definition (UHD) 4K resolution",
+          "weight": 0.25
+        },
+        "Rating": {
+          "description": "PG-13 rating for mature audiences",
+          "weight": 0.25
+        },
+        "Release Year": {
+          "description": "Year of release: 2021",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for intense, atmospheric thrillers that keep you on edge, with high-definition visuals and mature content suitable for adult audiences."
+    },
+    "Purchase History": [
+      "B082379BG9",
+      "B084HQ4D1P",
+      "B00ETILC9M",
+      "B086MHP19C",
+      "B09238VQ81",
+      "B095FJ2DR8"
+    ],
+    "Last Bought Item": "B095RWQX4B"
+  },
+  {
+    "user_id": "AESXZ2HAXCMBYQONLNPTQNJT2OCQ",
+    "user_idx": 59,
+    "review_cnt": 5,
+    "Preference": "I generally prefer classic, family‑friendly, music‑driven stories that evoke nostalgia and romance, with strong performances and emotional depth. I enjoy inspirational and heartwarming narratives, especially those featuring real‑life stories or female empowerment. I tend to dislike modern CGI‑heavy productions that feel out of place with the original charm, and I am less drawn to overly action‑oriented or overly modernized reinterpretations.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      12.99,
+      12.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Genre": {
+          "description": "Drama",
+          "weight": 0.3
+        },
+        "Runtime": {
+          "description": "1 h 48 min",
+          "weight": 0.25
+        },
+        "Release Year": {
+          "description": "2019",
+          "weight": 0.2
+        },
+        "IMDb Rating": {
+          "description": "6.8",
+          "weight": 0.15
+        },
+        "Format": {
+          "description": "X-Ray HDR UHD R",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for compelling, female-driven dramas that explore media industry challenges and personal ambition."
+    },
+    "Purchase History": [
+      "B01LYLQUNP",
+      "B07K2KJQB9",
+      "B00190KZVY",
+      "B016V9AV4S"
+    ],
+    "Last Bought Item": "B082M39WXN"
+  },
+  {
+    "user_id": "AFGROZSRMGMI6XNU2SDUOCJL4UWA",
+    "user_idx": 60,
+    "review_cnt": 10,
+    "Preference": "I generally prefer movies that are emotionally engaging, feature strong performances, and offer unique or profound storytelling—especially historical or character-driven narratives. I tend to avoid films that feel boring, uninteresting, or campy.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      9.99,
+      12.99
+    ],
+    "Current Needs": {
+      "product_name": "Historical Drama Film",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "97 minutes",
+          "weight": 0.35
+        },
+        "Rating": {
+          "description": "R",
+          "weight": 0.25
+        },
+        "Release Year": {
+          "description": "2017",
+          "weight": 0.2
+        },
+        "IMDb Rating": {
+          "description": "6.5",
+          "weight": 0.15
+        },
+        "Genre": {
+          "description": "Historical Drama",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a compelling political drama that delves into leadership challenges and historical events."
+    },
+    "Purchase History": [
+      "B000ID37RM",
+      "B00RVC3YKI",
+      "B00HYTNBU6",
+      "B00BP4X3W2",
+      "B000ID37SQ",
+      "B009GEOX22",
+      "B0018BQFY0",
+      "B078HLD83H",
+      "B00LDSQFXY"
+    ],
+    "Last Bought Item": "B0779MVGJS"
+  },
+  {
+    "user_id": "AHKZEE72OX2HALCLULQC7CD64SRQ",
+    "user_idx": 61,
+    "review_cnt": 5,
+    "Preference": "I generally prefer visually striking, high‑quality graphics and imagery that make a film enjoyable and entertaining, even if the plot is simple or not deeply developed. I appreciate films that are different and fun, and I value strong visual storytelling. I tend to dislike cheesy or low‑quality content, overly sentimental or shallow narratives, and films that feel lacking in depth or comprehensive storytelling.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      15.74,
+      16.79
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Resolution": {
+          "description": "3840x2160 UHD",
+          "weight": 0.5
+        },
+        "Runtime": {
+          "description": "123 minutes",
+          "weight": 0.3
+        },
+        "Release Year": {
+          "description": "2016",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Looking for an engaging fantasy adventure film with stunning visuals and a moderate length."
+    },
+    "Purchase History": [
+      "B00ESY7QXI",
+      "B06Y1H48K7",
+      "B081TMWTT6",
+      "B00A0SO4S6"
+    ],
+    "Last Bought Item": "B01GPLDCPW"
+  },
+  {
+    "user_id": "AHSL6SPJ3F6JQU4TG2UFMHVVQCKA",
+    "user_idx": 62,
+    "review_cnt": 18,
+    "Preference": "I generally prefer light‑hearted, family‑friendly films that blend humor, romance, and nostalgia, with strong, relatable characters and good acting. I enjoy classic and well‑written stories that are easy to follow, and I appreciate action or thriller elements when they are grounded in solid character development. I tend to dislike films that feel overly sentimental or cheesy, or that lose emotional depth in sequels, and I’m not a fan of movies that are too heavy or overly complex.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      4.99,
+      4.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "Duration of the film",
+          "weight": 0.25
+        },
+        "Release Year": {
+          "description": "Year the film was released",
+          "weight": 0.15
+        },
+        "Rating": {
+          "description": "Minimum viewer age rating",
+          "weight": 0.2
+        },
+        "Genre": {
+          "description": "Primary thematic categories of the film",
+          "weight": 0.35
+        },
+        "Language": {
+          "description": "Primary spoken language in the film",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Seeking classic detective movies with atmospheric drama, eerie settings, and engaging mysteries."
+    },
+    "Purchase History": [
+      "B008Y71NZM",
+      "B07H3L5CG5",
+      "B071GMSTYC",
+      "B009CG8SZM",
+      "B077YBQM33",
+      "B0047N2806",
+      "B08HSQXQLL",
+      "B008Y7GQ72",
+      "B088C3C954",
+      "B0095R6OUO",
+      "B01MRSLAAB",
+      "B095RWQX4B",
+      "B008ROGBRC",
+      "B00ZPWKKC6",
+      "B00HMDCYFC",
+      "B00Q2HIAIY",
+      "B0091X0YNA"
+    ],
+    "Last Bought Item": "B01DPIXSKC"
+  },
+  {
+    "user_id": "AEKCT775ISBK3VETIY7LLHNUDJSA",
+    "user_idx": 63,
+    "review_cnt": 5,
+    "Preference": "I generally prefer well‑produced, visually striking films and documentaries that are educational and concise, and I enjoy classic or vintage styles. I dislike technical issues such as poor sound, overly plot‑driven stories that lack character depth, and slow pacing.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      9.99,
+      15.99
+    ],
+    "Current Needs": {
+      "product_name": "TV Series",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Episode Count": {
+          "description": "Number of episodes in the series.",
+          "weight": 0.25
+        },
+        "IMDb Rating": {
+          "description": "Average rating on IMDb.",
+          "weight": 0.25
+        },
+        "Platform": {
+          "description": "Streaming service where the series is available.",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "Year the series first aired.",
+          "weight": 0.15
+        },
+        "Content Rating": {
+          "description": "Maturity rating assigned to the series.",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for a gripping, plot-driven drama series with suspenseful twists, gothic atmosphere, and complex characters, similar to a 2016 Australian mystery with mature content."
+    },
+    "Purchase History": [
+      "B00BSBT8M6",
+      "B009ZQ8FQG",
+      "B005IXTS48",
+      "B00MLYO05Y"
+    ],
+    "Last Bought Item": "B01KUCSFU4"
+  },
+  {
+    "user_id": "AG6PJ2A5RKQQVFJAIGNF63GK3MLQ",
+    "user_idx": 64,
+    "review_cnt": 7,
+    "Preference": "I generally prefer engaging, well-acted, thrilling or biographical films that keep me entertained, and I dislike movies that are boring, unfunny, or lack quality.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      9.99,
+      24.45
+    ],
+    "Current Needs": {
+      "product_name": "DVD",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Format": {
+          "description": "DVD",
+          "weight": 0.3
+        },
+        "Runtime": {
+          "description": "1h 40min",
+          "weight": 0.25
+        },
+        "Region Code": {
+          "description": "Region 1",
+          "weight": 0.2
+        },
+        "Audio Language": {
+          "description": "English",
+          "weight": 0.15
+        },
+        "Subtitles": {
+          "description": "English",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Seeking a drama movie with similar runtime and language options, compatible with their home entertainment system."
+    },
+    "Purchase History": [
+      "B00HYTNBU6",
+      "B00RVC3JDA",
+      "B001L528A8",
+      "B00M0HXSGY",
+      "B001MM4N2Q",
+      "B013WF2V1K"
+    ],
+    "Last Bought Item": "B00M7VAS16"
+  },
+  {
+    "user_id": "AF5VLEKLRBORZLW3COI352W2CNFQ",
+    "user_idx": 65,
+    "review_cnt": 7,
+    "Preference": "I generally prefer engaging, action‑packed, suspenseful stories with strong performances and a touch of humor, especially when set in futuristic or realistic scenarios. I tend to dislike films that feel shallow or lack focus on their subject matter.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      15.74,
+      16.79
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "Desired runtime: 123 minutes",
+          "weight": 0.3
+        },
+        "Rating": {
+          "description": "Desired IMDb rating: 6.7",
+          "weight": 0.25
+        },
+        "Format": {
+          "description": "Desired format: X-Ray HDR UHD",
+          "weight": 0.2
+        },
+        "Age Rating": {
+          "description": "Desired age rating: PG-13",
+          "weight": 0.15
+        },
+        "Release Year": {
+          "description": "Desired release year: 2016",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Seeking a fantasy action movie with comparable runtime, visual quality, and age rating, similar to the recently watched Warcraft."
+    },
+    "Purchase History": [
+      "B00OYWSQFG",
+      "B00AYB1OWI",
+      "B001DCGKWG",
+      "B00H9UYCOY",
+      "B019D68LXO",
+      "B018HIW658"
+    ],
+    "Last Bought Item": "B01GPLDCPW"
+  },
+  {
+    "user_id": "AE4SX2IMZGVQSS5SFWP6NEE2HQ4Q",
+    "user_idx": 66,
+    "review_cnt": 6,
+    "Preference": "I generally prefer well-crafted, character-driven series that offer engaging mysteries or unique plots, often set in small or distinct settings, with good production quality and a touch of humor but no excessive gore. I value strong, interesting characters and well-structured storylines, and I enjoy content that can serve as a pleasant way to pass time. I tend to dislike shows that feel overly ambitious or poorly paced, have weak plot setups, rely on heavy-handed marketing or elimination formats, or end abruptly after a single season.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      7.99,
+      14.99
+    ],
+    "Current Needs": {
+      "product_name": "Action Figure",
+      "attribute_count": 6,
+      "precise_attributes": {
+        "Size": {
+          "description": "6 inches tall",
+          "weight": 0.25
+        },
+        "Joint Count": {
+          "description": "4 joints",
+          "weight": 0.2
+        },
+        "Accessories": {
+          "description": "2 accessories",
+          "weight": 0.2
+        },
+        "Material": {
+          "description": "PVC plastic",
+          "weight": 0.15
+        },
+        "Color Scheme": {
+          "description": "Primary colors",
+          "weight": 0.1
+        },
+        "Packaging Type": {
+          "description": "Boxed",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a collectible superhero figure that captures the fun and action of the show, suitable for display or play."
+    },
+    "Purchase History": [
+      "B00NKQ66J0",
+      "B000I8HIR2",
+      "B00BMT9KOK",
+      "B07G2TCG4B",
+      "B0111NEHPI"
+    ],
+    "Last Bought Item": "B01N5W6WXD"
+  },
+  {
+    "user_id": "AGAKJNK6A6EYN7ZKCNWC7TAIHJTA",
+    "user_idx": 67,
+    "review_cnt": 5,
+    "Preference": "I generally prefer stories that are clear, engaging, and convey positive values such as honesty, kindness, and friendship. I enjoy well‑crafted adventures with cool characters and mythological elements, classic performances, and entertaining narratives. I dislike vague or poorly explained storylines, especially when adaptations fail to capture the depth of the source material.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      19.99,
+      19.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Genre": {
+          "description": "Animation",
+          "weight": 0.4
+        },
+        "Release Year": {
+          "description": "1940",
+          "weight": 0.3
+        },
+        "Runtime": {
+          "description": "1 hour 27 minutes",
+          "weight": 0.2
+        },
+        "Rating": {
+          "description": "G",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a classic animated family film with a similar runtime and family-friendly rating."
+    },
+    "Purchase History": [
+      "B00F6PKYX2",
+      "B007QJ83KM",
+      "B075XK6771",
+      "B009EE13R2"
+    ],
+    "Last Bought Item": "B01N63CXR6"
+  },
+  {
+    "user_id": "AE6U2ZCGCBRDU3TT3PVH44ITRLOA",
+    "user_idx": 68,
+    "review_cnt": 19,
+    "Preference": "I generally prefer well‑crafted, intellectually engaging content that balances strong, charismatic characters with clear, fast‑paced storytelling—whether it’s a mystery, period drama, or a travel feature. I value high production quality, vivid visuals, and educational value, especially when it offers practical insights (e.g., interior design, fitness routines). I appreciate humor and originality but dislike content that is overly graphic, choppy, or excessively light/“fluffy.”",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      8.34,
+      13.49
+    ],
+    "Current Needs": {
+      "product_name": "Historical Drama Film",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "95 minutes",
+          "weight": 0.25
+        },
+        "Release Year": {
+          "description": "2002",
+          "weight": 0.2
+        },
+        "Rating": {
+          "description": "18+",
+          "weight": 0.2
+        },
+        "IMDb Rating": {
+          "description": "7.4",
+          "weight": 0.2
+        },
+        "Language": {
+          "description": "English",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for a compelling WWII-era political drama with similar runtime, rating, and critical acclaim."
+    },
+    "Purchase History": [
+      "B004AWE618",
+      "B004A7UVLC",
+      "B008EJ0LH6",
+      "B0045XR7OA",
+      "B0057EWGGA",
+      "B0019TYQ38",
+      "B00HANI3Z4",
+      "B0013UIUBC",
+      "B00170M29Y",
+      "B004ZYBYSE",
+      "B00501XE2U",
+      "B00502BGMO",
+      "B004EMIG4M",
+      "B0094D3U9M",
+      "B00A2YAEIW",
+      "B003MUDS9A",
+      "B00S65TBHY",
+      "B000VNOG6A"
+    ],
+    "Last Bought Item": "B00ZHD0R4Y"
+  },
+  {
+    "user_id": "AH2BYBF2DDGCFAVDEKWG4IWURFRQ",
+    "user_idx": 69,
+    "review_cnt": 7,
+    "Preference": "I generally prefer films with well‑written, emotionally resonant stories that feature complex, humanized characters and strong performances. I appreciate unique, quirky styles and historical or social context, but I dislike weak scripts, melodramatic or unrealistic romance, disjointed narratives, lack of depth, and deceptive or inaccurate representations.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      14.09,
+      14.09
+    ],
+    "Current Needs": {
+      "product_name": "DVD",
+      "attribute_count": 7,
+      "precise_attributes": {
+        "Format": {
+          "description": "DVD format",
+          "weight": 0.15
+        },
+        "Region Code": {
+          "description": "Region 1",
+          "weight": 0.1
+        },
+        "Language": {
+          "description": "English audio",
+          "weight": 0.15
+        },
+        "Audio": {
+          "description": "Dolby Digital 5.1",
+          "weight": 0.15
+        },
+        "Subtitles": {
+          "description": "English subtitles",
+          "weight": 0.1
+        },
+        "Runtime": {
+          "description": "1h44min",
+          "weight": 0.1
+        },
+        "Release Year": {
+          "description": "1997",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for a classic historical drama DVD with clear audio and subtitles, suitable for a relaxed evening of storytelling."
+    },
+    "Purchase History": [
+      "B003MCOS56",
+      "B005H9B2CE",
+      "B0060CSX4C",
+      "B00L23RCPU",
+      "B009ZM76J2",
+      "B00EY8A87Y"
+    ],
+    "Last Bought Item": "B00E9U8PIG"
+  },
+  {
+    "user_id": "AE4WGU5VI77ASPRPBWSEOHZDUQFA",
+    "user_idx": 70,
+    "review_cnt": 6,
+    "Preference": "I generally prefer high‑quality, detailed productions that combine strong acting, impressive visual effects, and creative, positive storytelling—especially when they offer humor, stress relief, and the chance for sequels or behind‑the‑scenes insight. I dislike rushed or poorly tuned content, subscription fatigue, and a lack of follow‑up material.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      14.99,
+      21.19
+    ],
+    "Current Needs": {
+      "product_name": "TV Show",
+      "attribute_count": 8,
+      "precise_attributes": {
+        "Genre": {
+          "description": "Drama, Fantasy, Romance",
+          "weight": 0.25
+        },
+        "Setting": {
+          "description": "Elizabethan London",
+          "weight": 0.2
+        },
+        "Time Period": {
+          "description": "Elizabethan era",
+          "weight": 0.15
+        },
+        "Episode Count": {
+          "description": "14 episodes",
+          "weight": 0.1
+        },
+        "IMDb Rating": {
+          "description": "7.8",
+          "weight": 0.1
+        },
+        "Format": {
+          "description": "TV-MA",
+          "weight": 0.05
+        },
+        "Language": {
+          "description": "English",
+          "weight": 0.05
+        },
+        "Release Year": {
+          "description": "2021",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for immersive period fantasy dramas with romance and magical elements, featuring strong character arcs and historical settings."
+    },
+    "Purchase History": [
+      "B00V4JKT52",
+      "B00T9DLEZY",
+      "B0748PJSBJ",
+      "B008PUG2I6",
+      "B08R94DKKR"
+    ],
+    "Last Bought Item": "B08S6HQ35R"
+  },
+  {
+    "user_id": "AERG3R2E5PKPEMWE7IYLIJOV2G5A",
+    "user_idx": 71,
+    "review_cnt": 6,
+    "Preference": "I generally prefer original, inventive movies that feature strong humor, a great cast, and especially science‑fiction with impressive special effects and classic acting styles. I dislike formulaic, dull, or boring films that lack intrigue or originality.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      9.49,
+      21.11
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "111 minutes",
+          "weight": 0.4
+        },
+        "Release Year": {
+          "description": "2021",
+          "weight": 0.3
+        },
+        "IMDb Rating": {
+          "description": "6.3",
+          "weight": 0.3
+        }
+      },
+      "vague_descriptions": "Looking for a similar action-packed war film with a compelling storyline and moderate critical reception."
+    },
+    "Purchase History": [
+      "B00AMBK0X4",
+      "B01K5BV2KK",
+      "B01MSYI5FP",
+      "B003D0E3FM",
+      "B09K2DV8F3"
+    ],
+    "Last Bought Item": "B0B8MSYLJ2"
+  },
+  {
+    "user_id": "AFGI5XVA5EBVOE2EOS42KHQSULXA",
+    "user_idx": 72,
+    "review_cnt": 7,
+    "Preference": "I generally prefer well‑crafted, coherent narratives with solid acting, believable characters, and good special effects—especially in intelligent sci‑fi and action‑drama. I dislike poor audio quality, confusing or convoluted storytelling, and historical inaccuracies or misrepresentation.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 4
+    },
+    "Expected Price Range": [
+      10.64,
+      16.29
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "1 hour 58 minutes",
+          "weight": 0.3
+        },
+        "Rating": {
+          "description": "PG-13",
+          "weight": 0.25
+        },
+        "Release Year": {
+          "description": "2012",
+          "weight": 0.2
+        },
+        "Format": {
+          "description": "UHD",
+          "weight": 0.15
+        },
+        "Genre": {
+          "description": "Science Fiction, Suspense",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for engaging sci-fi action films with realistic storytelling and high-quality visuals."
+    },
+    "Purchase History": [
+      "B00DPHK9DS",
+      "B00L98WSBQ",
+      "B079KFVW9H",
+      "B07CTD98ZJ",
+      "B005HGK14C",
+      "B07DHBGX52"
+    ],
+    "Last Bought Item": "B00A0SJWQU"
+  },
+  {
+    "user_id": "AGNLI6FJ4OSO45UR2RVODSGQNEXQ",
+    "user_idx": 73,
+    "review_cnt": 10,
+    "Preference": "I generally prefer well‑written, well‑acted, logically grounded content that features authentic accents and realistic settings. I enjoy strong dialogue, interesting cases, and period pieces that avoid stereotypes. I dislike paranormal or pseudo‑scientific material, weak writing, repetitive or corny tropes, and low production quality.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 4
+    },
+    "Expected Price Range": [
+      9.99,
+      15.99
+    ],
+    "Current Needs": {
+      "product_name": "TV Series",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Genre": {
+          "description": "Crime Drama",
+          "weight": 0.35
+        },
+        "Episode Count": {
+          "description": "4 episodes",
+          "weight": 0.25
+        },
+        "Runtime per Episode": {
+          "description": "45 minutes",
+          "weight": 0.15
+        },
+        "Language": {
+          "description": "English",
+          "weight": 0.15
+        },
+        "Country of Origin": {
+          "description": "United Kingdom",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Seeking a British crime drama featuring a detective with a strong female partner, engaging writing, and stylish wardrobe."
+    },
+    "Purchase History": [
+      "B008LOOVHU",
+      "B009ZQ8FQG",
+      "B00C70XZJE",
+      "B01KUCSFU4",
+      "B077QNR8Q6",
+      "B07M73JRZ8",
+      "B07LCWVQ4T",
+      "B00YS485CE",
+      "B01A7IK1QM"
+    ],
+    "Last Bought Item": "B08YPB58HW"
+  },
+  {
+    "user_id": "AGKXGUX2HXCKQMJQI52MLGMKAW2Q",
+    "user_idx": 74,
+    "review_cnt": 15,
+    "Preference": "I generally prefer stories that combine engaging, twisty plots with strong character development, vivid visuals, and well-crafted dialogue, often in animated or fantasy settings, and I appreciate humor and action. I tend to dislike films that feel slow, underdeveloped, or contain awkward or forced plot details.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      7.99,
+      31.19
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "122 minutes",
+          "weight": 0.4
+        },
+        "Format": {
+          "description": "UHD",
+          "weight": 0.3
+        },
+        "IMDb Rating": {
+          "description": "6.5",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "2022",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for an entertaining, family-friendly sci‑fi adventure with engaging CGI and humor."
+    },
+    "Purchase History": [
+      "B01KUCSFU4",
+      "B078SPDR2M",
+      "B000N2MOX6",
+      "B083GLJT6P",
+      "B096XVKNRB",
+      "B00G2TAAVM",
+      "B000JCCNPE",
+      "B07169YX6W",
+      "B01FIW8A2O",
+      "B0014E3NEQ",
+      "B009EEGOJO",
+      "B00HMD82M6",
+      "B091YNDJN3",
+      "B08X22XHM4"
+    ],
+    "Last Bought Item": "B09ZRK3RR1"
+  },
+  {
+    "user_id": "AETJGD34YRB5BEQ3YZBV74FVCVMA",
+    "user_idx": 75,
+    "review_cnt": 5,
+    "Preference": "I generally prefer well-structured, closure-driven content that is simple, fun, and offers a guilty pleasure vibe, with well-told stories and shows that provide different takes on life. I tend to dislike overly artistic or poorly executed attempts that fail to deliver.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      9.99,
+      9.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Genre": {
+          "description": "Action, Drama, Dark, Enigmatic",
+          "weight": 0.4
+        },
+        "Runtime": {
+          "description": "Approximately 90-120 minutes",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "2010-2020",
+          "weight": 0.15
+        },
+        "Language": {
+          "description": "English",
+          "weight": 0.15
+        },
+        "Rating": {
+          "description": "IMDb 5.0-6.0",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a gripping, intense film with complex characters and a dark storyline, preferably recent and in English."
+    },
+    "Purchase History": [
+      "B00R15JYHW",
+      "B009CFZ9B4",
+      "B016Q1N8FK",
+      "B01CDTZDH0"
+    ],
+    "Last Bought Item": "B00E1BHOFI"
+  },
+  {
+    "user_id": "AGCEER26MXSJMVLCJVWLPKTLUW7Q",
+    "user_idx": 76,
+    "review_cnt": 9,
+    "Preference": "I generally prefer entertaining, well‑acted stories that blend historical or fantastical elements with strong visuals and engaging plots. I enjoy rewatching older films, appreciate high production quality, gorgeous settings, and surprising twists. I gravitate toward humor, romance, supernatural themes, mystery, and superhero action, and I value good special effects and a compelling narrative. I have not noted any strong dislikes in the reviews provided.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      9.99,
+      24.45
+    ],
+    "Current Needs": {
+      "product_name": "TV Series",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Number of Episodes": {
+          "description": "6 episodes",
+          "weight": 0.3
+        },
+        "IMDb Rating": {
+          "description": "8.1",
+          "weight": 0.4
+        },
+        "Release Year": {
+          "description": "2006",
+          "weight": 0.2
+        },
+        "Content Rating": {
+          "description": "TV-14",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a concise, well-rated mystery drama series with mature themes."
+    },
+    "Purchase History": [
+      "B000ICZD2K",
+      "B00BLCHZC2",
+      "B0099RFVXQ",
+      "B009CF7F8Y",
+      "B0095D7J98",
+      "B00AY7UGIU",
+      "B005C2UCV8",
+      "B008Y7HKBI"
+    ],
+    "Last Bought Item": "B01JTOX6KS"
+  },
+  {
+    "user_id": "AE52IYY3INTAPFLOZBD77LJC5OGA",
+    "user_idx": 77,
+    "review_cnt": 5,
+    "Preference": "I generally prefer shows that are engaging, with strong characters and compelling storylines, and I find them awesome or love them.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      8.39,
+      19.99
+    ],
+    "Current Needs": {
+      "product_name": "TV Series",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Number of Episodes": {
+          "description": "22 episodes",
+          "weight": 0.35
+        },
+        "IMDb Rating": {
+          "description": "8.3",
+          "weight": 0.3
+        },
+        "Genre": {
+          "description": "Suspense, Action, Drama",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "2006",
+          "weight": 0.1
+        },
+        "Content Rating": {
+          "description": "TV-14",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a gripping, well-rated action drama series with a substantial episode count, released in the mid-2000s, suitable for mature audiences."
+    },
+    "Purchase History": [
+      "B005CKPQ7A",
+      "B019D68LXO",
+      "B00ZPT24PA",
+      "B00APE1NZW"
+    ],
+    "Last Bought Item": "B000HSIEO4"
+  },
+  {
+    "user_id": "AEMDRVDPKSGPZ4VYULWYXICKEUVQ",
+    "user_idx": 78,
+    "review_cnt": 5,
+    "Preference": "I generally prefer shows with well-developed characters, engaging and suspenseful plots, strong drama, and intriguing storylines that keep me invested.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      9.99,
+      24.45
+    ],
+    "Current Needs": {
+      "product_name": "TV Series",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Genre": {
+          "description": "Drama",
+          "weight": 0.25
+        },
+        "Episode Count": {
+          "description": "23 episodes",
+          "weight": 0.25
+        },
+        "IMDb Rating": {
+          "description": "8.4",
+          "weight": 0.25
+        },
+        "Content Rating": {
+          "description": "TV-14",
+          "weight": 0.15
+        },
+        "Release Year": {
+          "description": "2011",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a compelling drama series with strong storytelling, mature themes, and a substantial episode run, suitable for adult viewers."
+    },
+    "Purchase History": [
+      "B00APE00H4",
+      "B00TQBDH7W",
+      "B00U1FMAXE",
+      "B00DZKQRKE"
+    ],
+    "Last Bought Item": "B005MLOKXA"
+  },
+  {
+    "user_id": "AEVGCSXLHZZKKW6FOR5TYNG543BQ",
+    "user_idx": 79,
+    "review_cnt": 5,
+    "Preference": "I generally prefer high‑quality, engaging entertainment that offers strong music, positive values, and plenty of content to keep me invested. I enjoy stories that are uplifting or inspirational and appreciate well‑executed production elements. Conversely, I dislike experiences that suffer from poor quality, negative or gritty themes that detract from enjoyment, or technical issues that limit the viewing experience. Overall, I look for well‑made, value‑driven content that keeps me wanting more, and I steer clear of low‑rated or technically flawed offerings.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      14.99,
+      14.99
+    ],
+    "Current Needs": {
+      "product_name": "Streaming Device",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Resolution Support": {
+          "description": "Supports at least 1080p resolution for smooth playback of HD content.",
+          "weight": 0.5
+        },
+        "Wi‑Fi Standard": {
+          "description": "Compatible with Wi‑Fi 6 (802.11ax) for higher bandwidth and reduced throttling.",
+          "weight": 0.3
+        },
+        "HDR Support": {
+          "description": "Supports HDR10 and Dolby Vision for enhanced color and contrast.",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Looking for a reliable streaming device that delivers high‑quality video without buffering or throttling."
+    },
+    "Purchase History": [
+      "B07CYK5NJV",
+      "B003V5CFV8",
+      "B0743LBTKV",
+      "B077FG3HZ5"
+    ],
+    "Last Bought Item": "B07B3PKBNN"
+  },
+  {
+    "user_id": "AEVLADZP6JZGALJVDISFY5MI4RJQ",
+    "user_idx": 80,
+    "review_cnt": 6,
+    "Preference": "I generally prefer engaging, visually appealing entertainment that offers an escape and guilty pleasure, especially reality shows with strong personalities and affordable options. I dislike content that falls short of its potential, has dull performances, or declines in quality.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 4
+    },
+    "Expected Price Range": [
+      4.99,
+      14.99
+    ],
+    "Current Needs": {
+      "product_name": "TV Show",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Number of Episodes": {
+          "description": "16 episodes",
+          "weight": 0.4
+        },
+        "Release Year": {
+          "description": "2021",
+          "weight": 0.35
+        },
+        "Rating": {
+          "description": "TV-14",
+          "weight": 0.25
+        }
+      },
+      "vague_descriptions": "Looking for engaging reality TV series with relatable drama and contemporary settings, similar to popular shows featuring lifestyle and interpersonal dynamics."
+    },
+    "Purchase History": [
+      "B00H9N22IO",
+      "B00JQAM9PO",
+      "B00ESY7QXI",
+      "B005PK57EO",
+      "B07FMW5BDY"
+    ],
+    "Last Bought Item": "B08L5HSK9C"
+  },
+  {
+    "user_id": "AHSYUBC7KXFTL5SEFQM26RLWAY3A",
+    "user_idx": 81,
+    "review_cnt": 5,
+    "Preference": "I generally prefer high-octane, action-packed adventures that feature strong family dynamics, thrilling plot twists, and intense, high-stakes storytelling.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Dependent",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      14.99,
+      14.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Genre": {
+          "description": "Sci-Fi, Suspense",
+          "weight": 0.35
+        },
+        "Runtime": {
+          "description": "1 hour 29 minutes",
+          "weight": 0.25
+        },
+        "Rating": {
+          "description": "IMDb 6.4",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "2014",
+          "weight": 0.15
+        },
+        "Format": {
+          "description": "UHD",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for an engaging, action-packed science fiction film with a strong female lead and thrilling plot twists."
+    },
+    "Purchase History": [
+      "B099Y4F898",
+      "B09DJ6HM8C",
+      "B09FKQZP6H",
+      "B09KFCHRRL"
+    ],
+    "Last Bought Item": "B08DJZGZBD"
+  },
+  {
+    "user_id": "AHVVAOBELZL2MVJYMN7XXBXYNX5A",
+    "user_idx": 82,
+    "review_cnt": 5,
+    "Preference": "I generally prefer engaging, well‑crafted stories—whether in film or book form—that are interesting, strange, and have a strong, coherent plot. I value depth and enjoy content that keeps me invested, such as Adam Carolla’s books. I tend to dislike movies that are boring, preachy, overly simplified, or have weak humor and plot.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Dependent",
+      "Pickiness": 5
+    },
+    "Expected Price Range": [
+      12.99,
+      12.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "1 hour 29 minutes",
+          "weight": 0.35
+        },
+        "Rating": {
+          "description": "IMDb rating 7.0",
+          "weight": 0.3
+        },
+        "Age Rating": {
+          "description": "18+",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "2015",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Seeking immersive, cerebral films that delve into psychological isolation and human resilience, with strong storytelling and compelling character studies."
+    },
+    "Purchase History": [
+      "B003UOL6G0",
+      "B00DU73U0W",
+      "B00GJ3TGMK",
+      "B00H2RSURE"
+    ],
+    "Last Bought Item": "B015DYNYNW"
+  },
+  {
+    "user_id": "AHJ3S3V3XBCJZFF7EE4RALKBJPPQ",
+    "user_idx": 83,
+    "review_cnt": 92,
+    "Preference": "I generally prefer well-acted, engaging stories with solid production values, whether they are family-friendly, comedic, historical, or action-oriented. I enjoy content that is entertaining and relatable, and I appreciate meta-humor or commentary on low-budget films. I dislike poorly written or acted pieces, low production quality, excessive green screen, repetitive or boring narratives, and content that relies heavily on profanity or overemphasizes a single character.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      9.99,
+      15.99
+    ],
+    "Current Needs": {
+      "product_name": "DVD",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Format": {
+          "description": "DVD",
+          "weight": 0.35
+        },
+        "Length": {
+          "description": "1h 14min",
+          "weight": 0.25
+        },
+        "Release Year": {
+          "description": "2017",
+          "weight": 0.2
+        },
+        "Rating": {
+          "description": "16+",
+          "weight": 0.15
+        },
+        "Region Code": {
+          "description": "Region 1",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Looking for a physical copy of the film with specific runtime, release year, and age rating, suitable for home viewing."
+    },
+    "Purchase History": [
+      "B004N51DB8",
+      "B001ONX8RO",
+      "B000JO9JE0",
+      "B000I9S65E",
+      "B001VLNIAQ",
+      "B005H9B2CE",
+      "B00FW1COG0",
+      "B00JH1J88I",
+      "B005HFB63S",
+      "B00FPGV3RS",
+      "B003KRJNBW",
+      "B0045XR7OA",
+      "B000O19EW0",
+      "B003EVJSBE",
+      "B0019U0OII",
+      "B001H4NXCK",
+      "B001547O7W",
+      "B00GBURF56",
+      "B00JMR8QQW",
+      "B004A8EI9M",
+      "B001EBV0NU",
+      "B00FXMGI0G",
+      "B00KAUGTUA",
+      "B00170GYDE",
+      "B00JWY9F5G",
+      "B005HEPS6A",
+      "B005HEQ4XQ",
+      "B005HEJ9Z6",
+      "B00KGRI5B8",
+      "B002NLU0AY",
+      "B000T4EDXC",
+      "B00TT3JOII",
+      "B00951293G",
+      "B009FBL0VS",
+      "B00ENJKLLC",
+      "B00UXHO5P6",
+      "B00TJZ2UO6",
+      "B00M0HXY5Y",
+      "B00XCBCPT8",
+      "B00HTJ6RZM",
+      "B001R2NPRA",
+      "B00T9DLXYQ",
+      "B00N8MCYM4",
+      "B011KKCQH8",
+      "B00KG2P7SM",
+      "B00X5G0YKW",
+      "B00D56912O",
+      "B013JPD8ZG",
+      "B000I3PA8Q",
+      "B0035LBCN0",
+      "B00870YPHY",
+      "B004H399CG",
+      "B004R63MWQ",
+      "B0046LY2DU",
+      "B01AB7GOD8",
+      "B00E3Z7UHO",
+      "B001IA0ESO",
+      "B00HI48MU6",
+      "B018HIW658",
+      "B001J2NR9E",
+      "B01FERY360",
+      "B00UFF8UKW",
+      "B017HPQE1Y",
+      "B004IFFFRG",
+      "B01FERY1BM",
+      "B00NKGD1LG",
+      "B002QBZHMC",
+      "B01LVTO1HQ",
+      "B000MFYKOU",
+      "B01BTD48A4",
+      "B01MQGVRNU",
+      "B013JPIZGI",
+      "B008W02CLU",
+      "B06XWLHDV4",
+      "B06VYHKZVC",
+      "B01MXLHLA6",
+      "B0069W2N12",
+      "B074SZ1ZD3",
+      "B0743VN7B5",
+      "B071PCXQ6B",
+      "B0792KH6H1",
+      "B01KU8J15G",
+      "B000I9YXWE",
+      "B01MR3H3SB",
+      "B075SQ8KG5",
+      "B01EKMGSPO",
+      "B079GCVQX6",
+      "B0091XRL0E",
+      "B074JKK68Z",
+      "B07BR7R42X",
+      "B06ZYKKMVT"
+    ],
+    "Last Bought Item": "B079YG8LMZ"
+  },
+  {
+    "user_id": "AFXFA4Z7D6VAQGO4LTGBHTCBQKSQ",
+    "user_idx": 84,
+    "review_cnt": 6,
+    "Preference": "I generally prefer entertaining, family-friendly movies that blend humor with adventure or heartwarming themes. I appreciate well-crafted comedic moments, lighthearted storytelling, and positive, uplifting content. I tend to enjoy titles that offer a mix of adventure, comedy, and wholesome narratives, and I have no particular dislikes noted.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      9.74,
+      13.24
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 3,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "118 minutes",
+          "weight": 0.4
+        },
+        "Rating": {
+          "description": "IMDb 7.2",
+          "weight": 0.35
+        },
+        "Release Year": {
+          "description": "1996",
+          "weight": 0.25
+        }
+      },
+      "vague_descriptions": "Seeking a well-rated, moderately long comedy film that offers entertaining storytelling and a balanced runtime for a relaxed viewing experience."
+    },
+    "Purchase History": [
+      "B0786T5LF5",
+      "B00TFRURCU",
+      "B00D8GZPKS",
+      "B002S30PS4",
+      "B00HLTQSB8"
+    ],
+    "Last Bought Item": "B00A2YAEIW"
+  },
+  {
+    "user_id": "AHOSO5AB2V3TPUIYV5QMPKOYCC6Q",
+    "user_idx": 85,
+    "review_cnt": 18,
+    "Preference": "I generally prefer well-crafted, high‑production‑value films that feature strong acting, directing, and cinematography—especially in action, adventure, sci‑fi, fantasy, and hero genres. I enjoy stories with compelling characters, clear plot twists, and rewatchability, and I appreciate family‑friendly content that can be enjoyed by a wide audience. I tend to dislike movies that feel derivative, overly gimmicky, or too similar to others, and I am wary of films that rely on weird or brazen elements at the expense of solid storytelling.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      9.99,
+      12.49
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "94 minutes",
+          "weight": 0.35
+        },
+        "Format": {
+          "description": "X-Ray UHD R",
+          "weight": 0.3
+        },
+        "Release Year": {
+          "description": "2020",
+          "weight": 0.2
+        },
+        "IMDb Rating": {
+          "description": "6.2",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for a suspenseful action film with a similar runtime and release period, featuring intense forest settings and a thriller vibe."
+    },
+    "Purchase History": [
+      "B00BSBT8M6",
+      "B00CL6B3JS",
+      "B00DP3IGJ6",
+      "B00DQJPQQU",
+      "B002BVOYBW",
+      "B00HQLFCIG",
+      "B007H7XRLI",
+      "B001AWF8U4",
+      "B009CGH8EY",
+      "B015IVGKG8",
+      "B0091W7K6K",
+      "B000ID1J5E",
+      "B000NUYTK4",
+      "B06XRMJVZF",
+      "B00UBXTKOS",
+      "B009CGADEQ",
+      "B07C5V9TFC"
+    ],
+    "Last Bought Item": "B08DD93TYT"
+  },
+  {
+    "user_id": "AER5D5TC5XKS5OXIDF765U4WVQQA",
+    "user_idx": 86,
+    "review_cnt": 49,
+    "Preference": "I generally prefer content that is rated highly and described positively, such as \"great\" or \"good\" shows. I tend to be neutral or indifferent toward content that I only rate as \"ok\" or have not yet formed an opinion about.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Dependent",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      9.99,
+      24.45
+    ],
+    "Current Needs": {
+      "product_name": "TV Show",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Episode Count": {
+          "description": "24 episodes",
+          "weight": 0.3
+        },
+        "Release Year": {
+          "description": "2018",
+          "weight": 0.25
+        },
+        "Genre": {
+          "description": "Comedy",
+          "weight": 0.2
+        },
+        "Rating": {
+          "description": "5.6",
+          "weight": 0.15
+        },
+        "Target Rating": {
+          "description": "PG",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a lighthearted, family-friendly comedy series with a moderate number of episodes released recently."
+    },
+    "Purchase History": [
+      "B00L9QW80O",
+      "B00HUFALRK",
+      "B003ULW626",
+      "B00U5UNQG0",
+      "B00HQNVR88",
+      "B00BLCHZC2",
+      "B00MBXOA2I",
+      "B00SH03LAQ",
+      "B00B2LHBDK",
+      "B00ZPT24PA",
+      "B00PHNERHC",
+      "B00D1NFIVO",
+      "B00DZKQRKE",
+      "B00PJW38BW",
+      "B00F4PP30S",
+      "B00Y7XX2E2",
+      "B012N5RFIE",
+      "B012S5EMNK",
+      "B00APE1NZW",
+      "B00LN7E30C",
+      "B00HZ72G5I",
+      "B006MWMELI",
+      "B00AHSRZXU",
+      "B007K2LX9I",
+      "B00UVO1OZA",
+      "B014P63EC0",
+      "B0095NWC36",
+      "B006EPSZR0",
+      "B01BC3BH78",
+      "B003YDL4BY",
+      "B01530383M",
+      "B00XWTC8WO",
+      "B004Q3XXEM",
+      "B004T0D9QY",
+      "B003OBA6M4",
+      "B00TGVU9RI",
+      "B00469RR16",
+      "B01H0JNSCK",
+      "B018WOF1X6",
+      "B005CKPQ7A",
+      "B00DTOYMGW",
+      "B0041CRC18",
+      "B06XPTQ2T9",
+      "B01FTZXIIG",
+      "B00IHUN8UE",
+      "B071LTSZV5",
+      "B073HWM82P",
+      "B000RYPN74"
+    ],
+    "Last Bought Item": "B075X26DCC"
+  },
+  {
+    "user_id": "AHXZR7HLPSKRUPHX35GKRLVTX3ZA",
+    "user_idx": 87,
+    "review_cnt": 7,
+    "Preference": "I generally prefer straightforward action and drama films with clear storytelling, minimal excessive CGI or overly artistic direction, and I enjoy well-executed action sequences. I dislike movies that overuse CGI, have confusing timelines, or try to be too artistic, and I tend to avoid films that don't meet my expectations for action or drama.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      9.99,
+      19.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "118 minutes",
+          "weight": 0.3
+        },
+        "Genre": {
+          "description": "Comedy, Fantasy, Adventure, Science Fiction",
+          "weight": 0.25
+        },
+        "Rating": {
+          "description": "PG-13",
+          "weight": 0.2
+        },
+        "Format": {
+          "description": "X-Ray UHD",
+          "weight": 0.15
+        },
+        "Release Year": {
+          "description": "2022",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a similar action-packed fantasy film with a moderate runtime and family-friendly rating, preferably in high-definition format."
+    },
+    "Purchase History": [
+      "B01N3XK61M",
+      "B01DAWJBYU",
+      "B07PPK1BXZ",
+      "B082VY7C72",
+      "B0947YJV3T",
+      "B09K2DV8F3"
+    ],
+    "Last Bought Item": "B0B75XLV6Q"
+  },
+  {
+    "user_id": "AG54MWKCXUQLZG374OGXIWTGVSZQ",
+    "user_idx": 88,
+    "review_cnt": 8,
+    "Preference": "I generally prefer engaging, immersive, and well‑paced stories that are intense, realistic, and feature strong performances or intellectual depth. I enjoy nostalgia and beloved characters. I dislike slow, predictable, overhyped, or low‑quality content that feels boring or poorly edited.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Dependent",
+      "Pickiness": 4
+    },
+    "Expected Price Range": [
+      10.79,
+      10.79
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "The total duration of the movie in minutes.",
+          "weight": 0.4
+        },
+        "Resolution": {
+          "description": "The video resolution, e.g., UHD (4K).",
+          "weight": 0.3
+        },
+        "Rating": {
+          "description": "The IMDb rating out of 10.",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "The year the movie was released.",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Seeking a thrilling horror film with intense suspense and modern visual quality."
+    },
+    "Purchase History": [
+      "B00Z61XDNO",
+      "B01AB7GOD8",
+      "B000I9TYEQ",
+      "B00BN4V2YA",
+      "B019G7X7QG",
+      "B01HDR2AOG",
+      "B01M2C4NP8"
+    ],
+    "Last Bought Item": "B076T9RS5F"
+  },
+  {
+    "user_id": "AF5BFXW2K27WQCEAMNVEUQW5465A",
+    "user_idx": 89,
+    "review_cnt": 17,
+    "Preference": "I generally prefer engaging, action‑packed or fantasy adventures that are entertaining and family‑friendly, with strong storytelling and good visuals. I also enjoy well‑produced documentaries that are informative and interesting. I tend to dislike content that is slow, boring, opinionated, or heavily religious reinterpretation, and I am sensitive to high price or lack of free streaming options.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      7.99,
+      14.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "90 minutes",
+          "weight": 0.25
+        },
+        "Rating": {
+          "description": "18+",
+          "weight": 0.2
+        },
+        "Genre": {
+          "description": "Suspense, Action",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "2022",
+          "weight": 0.2
+        },
+        "Format": {
+          "description": "X-Ray UHD",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for a thrilling, well-paced action suspense film with a modern release and high-definition quality."
+    },
+    "Purchase History": [
+      "B07C71RVS5",
+      "B0851Q27D7",
+      "B0828FDFC2",
+      "B002QBZHMC",
+      "B0045XIFQY",
+      "B01MFBQ0A6",
+      "B07SGZSX9S",
+      "B099JWPRWN",
+      "B08DFMK7C2",
+      "B07TXLXN8M",
+      "B07TJK374W",
+      "B078F1HCL6",
+      "B005RUORRK",
+      "B0032JZW04",
+      "B0B215H8Y3",
+      "B09MCHTM1V"
+    ],
+    "Last Bought Item": "B09VY9369T"
+  },
+  {
+    "user_id": "AFNJ6ZF52A7F2TRHCJXLZTFD4R7Q",
+    "user_idx": 90,
+    "review_cnt": 5,
+    "Preference": "I generally prefer entertaining content that balances humor, action, and strong character development, with clear storytelling and engaging music. I appreciate satire and comedic talent, enjoy action sequences, and value well‑structured plots that avoid confusion. I also enjoy complex, morally ambiguous characters and light, musical entertainment that doesn’t demand heavy thinking. I tend to dislike confusing narratives, lack of clear storyline, and overly complex or confusing character dynamics that leave me lost.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      9.49,
+      13.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Music Score": {
+          "description": "Louis, Bing, Frank",
+          "weight": 0.5
+        },
+        "Runtime": {
+          "description": "111 minutes",
+          "weight": 0.25
+        },
+        "Release Year": {
+          "description": "1956",
+          "weight": 0.15
+        },
+        "Rating": {
+          "description": "13+",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for a lighthearted, musical film featuring classic Hollywood stars and enjoyable entertainment."
+    },
+    "Purchase History": [
+      "B0090EIILU",
+      "B009GEBBNQ",
+      "B00DP3IGJ6",
+      "B005CKPQ7A"
+    ],
+    "Last Bought Item": "B002MFTEW6"
+  },
+  {
+    "user_id": "AHCZKF7BGNDSCAL2QFSH7FHEIMHA",
+    "user_idx": 91,
+    "review_cnt": 8,
+    "Preference": "I generally prefer educational, family‑friendly shows that combine engaging songs, clear learning themes, and good animation, with a light fantasy tone that avoids excessive violence, gore, or mature content. I appreciate content that is fun and informative for children, and I dislike forced mashups or attempts to blend too many different franchises in a way that feels overreaching.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      12.99,
+      14.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "123 minutes",
+          "weight": 0.35
+        },
+        "Rating": {
+          "description": "PG-13",
+          "weight": 0.25
+        },
+        "Release Year": {
+          "description": "2021",
+          "weight": 0.2
+        },
+        "Format": {
+          "description": "UHD",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Seeking a fun, family-oriented sci‑fi adventure that blends humor with supernatural elements."
+    },
+    "Purchase History": [
+      "B0092ME0HG",
+      "B001DCGKWG",
+      "B00DVFRPAO",
+      "B00NZC1TK0",
+      "B01M2C4NP8",
+      "B01GPLDCPW",
+      "B081KX5NCP"
+    ],
+    "Last Bought Item": "B09LZ2BG1C"
+  },
+  {
+    "user_id": "AFB2M27PMMFIDNHQVKICPDFNXMAQ",
+    "user_idx": 92,
+    "review_cnt": 5,
+    "Preference": "I generally prefer well-crafted, engaging stories with strong acting, twist endings, and good value for money. I enjoy spy, thriller, and drama genres that keep me entertained from start to finish. I dislike movies that drag, are too slow, or feel like a waste of money.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      10.49,
+      14.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Genre": {
+          "description": "Suspense, Horror, Cerebral, Eerie",
+          "weight": 0.4
+        },
+        "Runtime": {
+          "description": "109 minutes",
+          "weight": 0.3
+        },
+        "Rating": {
+          "description": "16+",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "2018",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Seeking a suspenseful, horror film with a slow-burning narrative and mature themes."
+    },
+    "Purchase History": [
+      "B016887FQY",
+      "B00URQVV6E",
+      "B017WWNGYA",
+      "B01M302KBU"
+    ],
+    "Last Bought Item": "B07KFQQ3PS"
+  },
+  {
+    "user_id": "AGSYP37K3WKNWP3RWSAHTYEBVISQ",
+    "user_idx": 93,
+    "review_cnt": 6,
+    "Preference": "I generally prefer action‑packed, character‑driven stories that feature strong dialogue, witty one‑liners, and evolving relationships. I enjoy dark, gritty themes with a sense of justice, whether it’s crime, legal, or western settings. Visually appealing casts and shoot‑em‑up elements also appeal to me, and I appreciate well‑developed characters and a compelling, sometimes tense atmosphere.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      9.99,
+      9.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "93 minutes",
+          "weight": 0.4
+        },
+        "Rating": {
+          "description": "R",
+          "weight": 0.3
+        },
+        "Format": {
+          "description": "HD",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "1993",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for gritty, action-packed Western films featuring intense shootouts and strong lead performances."
+    },
+    "Purchase History": [
+      "B00APE1NZW",
+      "B005MLOKXA",
+      "B00N8MCYM4",
+      "B00E3WN0TY",
+      "B00PJW38BW"
+    ],
+    "Last Bought Item": "B01FX4SY14"
+  },
+  {
+    "user_id": "AG3ZSNHO6LMEHCKAGEP27DF4IZ2Q",
+    "user_idx": 94,
+    "review_cnt": 5,
+    "Preference": "I generally prefer well-crafted, historically grounded stories with strong, engaging characters and settings, and I appreciate availability on streaming platforms. I value narrative depth and visual appeal, but I dislike overly tragic or depressing tones, single-actor focus, and unnecessary sequels.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Rational",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      9.99,
+      14.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "108 minutes",
+          "weight": 0.25
+        },
+        "Rating": {
+          "description": "16+",
+          "weight": 0.1
+        },
+        "Release Year": {
+          "description": "2015",
+          "weight": 0.15
+        },
+        "Genre": {
+          "description": "Action, Suspense",
+          "weight": 0.35
+        },
+        "Language": {
+          "description": "English",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Seeking an action-packed revenge thriller with a familiar lead, echoing the style of the recent Liam Neeson film."
+    },
+    "Purchase History": [
+      "B00H8XP4W6",
+      "B00366GELO",
+      "B00HQAHHQ2",
+      "B00HYTNBU6"
+    ],
+    "Last Bought Item": "B00WG1B1CW"
+  },
+  {
+    "user_id": "AFU3RKRGB4F23XUKA4P43AEHVSTA",
+    "user_idx": 95,
+    "review_cnt": 9,
+    "Preference": "I generally prefer movies that are action-packed, historically grounded, or feature strong, memorable characters—especially war dramas, classic Westerns, and adventure thrillers that evoke nostalgia and can be enjoyed repeatedly. I rarely find any aspects unappealing, as I enjoy rewatching films that deliver compelling storytelling, iconic performances, and emotional resonance.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      9.12,
+      14.62
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Genre": {
+          "description": "Science Fiction",
+          "weight": 0.4
+        },
+        "Runtime": {
+          "description": "96 minutes",
+          "weight": 0.25
+        },
+        "Rating": {
+          "description": "PG",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "1973",
+          "weight": 0.15
+        }
+      },
+      "vague_descriptions": "Looking for a sci-fi film with similar themes and length, suitable for family viewing."
+    },
+    "Purchase History": [
+      "B009EE49WI",
+      "B01KT9W0K4",
+      "B000OLTMPE",
+      "B000I3QU9O",
+      "B009CGADIW",
+      "B00KGJSMOQ",
+      "B0091W7K6K",
+      "B004LQGXLE"
+    ],
+    "Last Bought Item": "B007BJKK9Y"
+  },
+  {
+    "user_id": "AFW5HHLYG5F5HHJC7TTF6OD4M3KQ",
+    "user_idx": 96,
+    "review_cnt": 5,
+    "Preference": "I generally prefer well-crafted narratives with strong acting, engaging storylines, and high production quality. I enjoy suspenseful and mysterious plots that keep me guessing, as well as humor and comfort‑watching that I can revisit multiple times. I dislike stories that feel unclear or lack a clear purpose, which can leave me confused or disengaged.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Rational",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      12.99,
+      14.99
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "216 minutes",
+          "weight": 0.4
+        },
+        "Rating": {
+          "description": "PG-13",
+          "weight": 0.3
+        },
+        "Release Year": {
+          "description": "2013",
+          "weight": 0.2
+        },
+        "Format": {
+          "description": "Extended Edition",
+          "weight": 0.1
+        }
+      },
+      "vague_descriptions": "Looking for immersive fantasy films with extended runtimes and family-friendly ratings for long, comfortable viewing sessions."
+    },
+    "Purchase History": [
+      "B00N8MCYM4",
+      "B003A3PWFW",
+      "B008133O3S",
+      "B06XRMJVZF"
+    ],
+    "Last Bought Item": "B00OTM4LPU"
+  },
+  {
+    "user_id": "AF6PQLUTD5AAS55C56BD7ZX5QQEQ",
+    "user_idx": 97,
+    "review_cnt": 16,
+    "Preference": "I generally prefer well‑written, engaging stories that blend humor and drama, often set in historical or fantastical worlds, featuring strong, well‑developed characters—especially intelligent female leads—and high‑quality performances. I value shows and films that maintain good pacing and depth, and I appreciate original, unique concepts and behind‑the‑scenes insights. I tend to dislike content that feels slow, poorly acted, gimmicky, or rushed, as well as shows with short, under‑developed episodes or excessive commercial interruptions.",
+    "Personality": {
+      "Dialogue Openness": "Active",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 2
+    },
+    "Expected Price Range": [
+      8.74,
+      13.99
+    ],
+    "Current Needs": {
+      "product_name": "Video Disc",
+      "attribute_count": 6,
+      "precise_attributes": {
+        "Bonus features count": {
+          "description": "5 behind-the-scenes features",
+          "weight": 0.3
+        },
+        "Video format": {
+          "description": "Blu-ray",
+          "weight": 0.25
+        },
+        "Audio format": {
+          "description": "Dolby Digital 5.1",
+          "weight": 0.2
+        },
+        "Language options": {
+          "description": "English, Spanish",
+          "weight": 0.15
+        },
+        "Number of discs": {
+          "description": "2 discs",
+          "weight": 0.07
+        },
+        "Region code": {
+          "description": "Region A",
+          "weight": 0.03
+        }
+      },
+      "vague_descriptions": "Looking for a high-quality video collection with extensive behind-the-scenes content and multilingual audio to enjoy the show in detail."
+    },
+    "Purchase History": [
+      "B00HVNZHZW",
+      "B00IIJK9NS",
+      "B0010T75W6",
+      "B009CF7F8Y",
+      "B00RVC3YKI",
+      "B00QHEC5ME",
+      "B00KF7Q7IM",
+      "B015TQEZ0K",
+      "B00IPOWDHG",
+      "B014KMJZTU",
+      "B01J957MVG",
+      "B0764PD17D",
+      "B078HLD83H",
+      "B07BN7Q5ZM",
+      "B07HLXV1DP"
+    ],
+    "Last Bought Item": "B09KJXRHXM"
+  },
+  {
+    "user_id": "AGTSCMNOO6JQ56XLSGAORKWDWDNQ",
+    "user_idx": 98,
+    "review_cnt": 5,
+    "Preference": "I generally prefer classic, action-packed, adventure stories that are entertaining and well-made, often with a sense of epic scale or family-friendly humor. I don't express any particular dislikes, but I seem to favor high-quality, engaging narratives over less polished or niche content.",
+    "Personality": {
+      "Dialogue Openness": "Passive",
+      "Decision-making Style": "Dependent",
+      "Pickiness": 1
+    },
+    "Expected Price Range": [
+      16.29,
+      16.29
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 4,
+      "precise_attributes": {
+        "Runtime": {
+          "description": "Desired runtime: 96 minutes",
+          "weight": 0.35
+        },
+        "Format": {
+          "description": "Ultra High Definition (UHD)",
+          "weight": 0.25
+        },
+        "Rating": {
+          "description": "PG-13",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "2018",
+          "weight": 0.2
+        }
+      },
+      "vague_descriptions": "Looking for an engaging, adventure-themed film with a similar epic survival storyline and high-quality visual experience."
+    },
+    "Purchase History": [
+      "B07H7WPWBY",
+      "B0094K1IPI",
+      "B009IU78LM",
+      "B0095R3CCC"
+    ],
+    "Last Bought Item": "B07GJV8S5R"
+  },
+  {
+    "user_id": "AHLFFNQTVJ56HWAXIFEC34HXM2HA",
+    "user_idx": 99,
+    "review_cnt": 5,
+    "Preference": "I generally prefer high‑energy, rewatchable adventure and fantasy films with strong storytelling and memorable characters, and I tend to dislike scripts that feel generic or lack originality.",
+    "Personality": {
+      "Dialogue Openness": "Neutral",
+      "Decision-making Style": "Intuitive",
+      "Pickiness": 3
+    },
+    "Expected Price Range": [
+      15.79,
+      15.79
+    ],
+    "Current Needs": {
+      "product_name": "Movie",
+      "attribute_count": 5,
+      "precise_attributes": {
+        "IMDb Rating": {
+          "description": "8.4",
+          "weight": 0.35
+        },
+        "Runtime": {
+          "description": "115 minutes",
+          "weight": 0.25
+        },
+        "Format": {
+          "description": "UHD HDR",
+          "weight": 0.2
+        },
+        "Release Year": {
+          "description": "1981",
+          "weight": 0.15
+        },
+        "Rating": {
+          "description": "PG",
+          "weight": 0.05
+        }
+      },
+      "vague_descriptions": "Seeking a thrilling, high-rated adventure movie with similar runtime and premium visual quality for repeated viewing."
+    },
+    "Purchase History": [
+      "B000I9TYEQ",
+      "B000WSLDD8",
+      "B00F6PKYX2",
+      "B00OYWSQFG"
+    ],
+    "Last Bought Item": "B00GIWJXY8"
+  }
+]
